@@ -1,0 +1,77 @@
+﻿table,champ,type,description
+entrepots,id_entrepot,ENTIER,Identifiant de l'entrepôt
+entrepots,nom,TEXTE,Nom / raison sociale / libellé
+entrepots,localisation,TEXTE,Adresse fictive de l'entrepôt
+entrepots,ville,TEXTE,Ville
+entrepots,region,TEXTE,Région administrative du Maroc
+entrepots,latitude,DECIMAL,Latitude (degrés décimaux)
+entrepots,longitude,DECIMAL,Longitude (degrés décimaux)
+entrepots,capacite,ENTIER,Capacité de stockage (unités)
+vehicules,id_vehicule,ENTIER,Identifiant du véhicule
+vehicules,type,TEXTE,Type de véhicule
+vehicules,capacite,ENTIER,Capacité de charge (kg)
+vehicules,cout_km,DECIMAL,Coût d'exploitation (MAD par km)
+vehicules,disponibilite,BOOLEEN,Véhicule disponible (vrai/faux)
+vehicules,id_entrepot,ENTIER,Identifiant de l'entrepôt
+fournisseurs,id_fournisseur,ENTIER,Identifiant du fournisseur
+fournisseurs,nom,TEXTE,Nom / raison sociale / libellé
+fournisseurs,ville,TEXTE,Ville
+fournisseurs,delai,ENTIER,Délai de livraison du fournisseur (jours)
+fournisseurs,conditions,TEXTE,Conditions de paiement du fournisseur
+fournisseurs,delai_paiement_jours,ENTIER,Délai de paiement accordé (jours)
+fournisseurs,fiabilite,DECIMAL,Fiabilité simulée du fournisseur (0 à 1)
+produits,id_produit,ENTIER,Identifiant du produit
+produits,reference,TEXTE,Référence article (SKU)
+produits,nom,TEXTE,Nom / raison sociale / libellé
+produits,categorie,TEXTE,Catégorie du produit
+produits,prix,DECIMAL,Prix unitaire HT (MAD)
+produits,poids,DECIMAL,Poids unitaire (kg)
+produits,volume,DECIMAL,Volume unitaire (m3)
+produits,seuil_stock,ENTIER,Seuil de stock (point de commande)
+produits,id_fournisseur,ENTIER,Identifiant du fournisseur
+clients,id_client,ENTIER,Identifiant du client
+clients,nom,TEXTE,Nom / raison sociale / libellé
+clients,region,TEXTE,Région administrative du Maroc
+clients,ville,TEXTE,Ville
+clients,adresse,TEXTE,Adresse fictive
+clients,segment,TEXTE,Segment de clientèle
+clients,latitude,DECIMAL,Latitude (degrés décimaux)
+clients,longitude,DECIMAL,Longitude (degrés décimaux)
+clients,fenetre_debut,TEXTE,Début de la fenêtre horaire de livraison
+clients,fenetre_fin,TEXTE,Fin de la fenêtre horaire de livraison
+clients,id_entrepot,ENTIER,Identifiant de l'entrepôt
+stocks,id_entrepot,ENTIER,Identifiant de l'entrepôt
+stocks,id_produit,ENTIER,Identifiant du produit
+stocks,quantite,ENTIER,Quantité
+commandes,id_commande,ENTIER,Identifiant de la commande
+commandes,id_client,ENTIER,Identifiant du client
+commandes,id_entrepot,ENTIER,Identifiant de l'entrepôt
+commandes,date_commande,DATE,Date de la commande
+commandes,statut,TEXTE,Statut
+commandes,nb_lignes,ENTIER,Nombre de lignes de la commande
+commandes,quantite_totale,ENTIER,Quantité totale commandée
+commandes,montant_total,DECIMAL,Montant total HT de la commande (MAD)
+commandes,poids_total,DECIMAL,Poids total de la commande (kg)
+lignes_commande,id_ligne,ENTIER,Identifiant de la ligne de commande
+lignes_commande,id_commande,ENTIER,Identifiant de la commande
+lignes_commande,id_produit,ENTIER,Identifiant du produit
+lignes_commande,quantite,ENTIER,Quantité
+lignes_commande,prix_unitaire,DECIMAL,Prix unitaire HT au moment de la commande (MAD)
+livraisons,id_livraison,ENTIER,Identifiant de la livraison
+livraisons,id_commande,ENTIER,Identifiant de la commande
+livraisons,id_vehicule,ENTIER,Identifiant du véhicule
+livraisons,date_prevue,DATE,Date de livraison prévue
+livraisons,date_reelle,DATE,Date de livraison réelle (vide si en transit)
+livraisons,statut,TEXTE,Statut
+livraisons,distance_km,DECIMAL,"Distance (km, routière estimée)"
+livraisons,retard_jours,DECIMAL,Retard de livraison (jours)
+factures,id_facture,ENTIER,Identifiant de la facture
+factures,id_commande,ENTIER,Identifiant de la commande
+factures,id_client,ENTIER,Identifiant du client
+factures,montant,DECIMAL,Montant HT de la facture (MAD)
+factures,date_emission,DATE,Date d'émission de la facture
+factures,date_echeance,DATE,Date d'échéance de la facture
+factures,statut,TEXTE,Statut
+distances_entrepot_client,id_entrepot,ENTIER,Identifiant de l'entrepôt
+distances_entrepot_client,id_client,ENTIER,Identifiant du client
+distances_entrepot_client,distance_km,DECIMAL,"Distance (km, routière estimée)"

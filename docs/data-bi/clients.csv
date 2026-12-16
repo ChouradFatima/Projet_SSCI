@@ -1,0 +1,1001 @@
+﻿id_client,nom,region,ville,adresse,segment,latitude,longitude,fenetre_debut,fenetre_fin,id_entrepot
+1,Épicerie Lahlou,Casablanca-Settat,Casablanca,"149 Boulevard Allal Ben Abdellah, Casablanca",Épicerie,33.61433,-7.57311,14:00,18:00,1
+2,Épicerie Lahlou,Casablanca-Settat,Casablanca,"53 Avenue Moulay Youssef, Casablanca",Épicerie,33.5689,-7.60349,08:00,12:00,1
+3,Restaurant Cherkaoui,Casablanca-Settat,Casablanca,"68 Avenue Hassan II, Casablanca",Restaurant,33.51658,-7.59787,08:00,12:00,1
+4,Épicerie Berrada,Fès-Meknès,Fès,"117 Boulevard Moulay Youssef, Fès",Épicerie,33.94305,-5.0033,08:00,18:00,3
+5,Épicerie Sebti,Oriental,Nador,"174 Boulevard Abdelmoumen, Nador",Épicerie,35.12222,-2.88941,08:00,18:00,5
+6,Épicerie Naciri,Casablanca-Settat,Casablanca,"19 Boulevard Allal Ben Abdellah, Casablanca",Épicerie,33.57251,-7.5889,08:00,18:00,1
+7,Restaurant Kettani,Casablanca-Settat,Casablanca,"90 Avenue Ibn Sina, Casablanca",Restaurant,33.57112,-7.62687,14:00,18:00,1
+8,Supermarché Fassi,Marrakech-Safi,Marrakech,"175 Avenue Ibn Battouta, Marrakech",Supermarché,31.6485,-8.01698,08:00,18:00,4
+9,Supermarché Benkirane,Rabat-Salé-Kénitra,Rabat,"190 Avenue des FAR, Rabat",Supermarché,34.00442,-6.83742,09:00,17:00,1
+10,Épicerie Chraibi,Oriental,Oujda,"100 Avenue des FAR, Oujda",Épicerie,34.64816,-1.94248,08:00,12:00,5
+11,Épicerie Fassi,Tanger-Tétouan-Al Hoceïma,Tétouan,"138 Boulevard Omar Ibn Al Khattab, Tétouan",Épicerie,35.56611,-5.41527,08:00,12:00,2
+12,Grossiste El Fassi Distribution,Oriental,Oujda,"124 Boulevard Hassan II, Oujda",Grossiste,34.68241,-1.88953,09:00,17:00,5
+13,Épicerie Berrada,Fès-Meknès,Meknès,"152 Avenue Zerktouni, Meknès",Épicerie,33.90042,-5.52677,09:00,17:00,3
+14,Grossiste Sebti Distribution,Fès-Meknès,Fès,"156 Rue Abdelmoumen, Fès",Grossiste,34.00943,-5.01134,08:00,18:00,3
+15,Épicerie El Idrissi,Fès-Meknès,Meknès,"100 Avenue Ibn Sina, Meknès",Épicerie,33.92054,-5.53849,09:00,17:00,3
+16,Supermarché Zniber,Casablanca-Settat,Casablanca,"84 Boulevard Hassan II, Casablanca",Supermarché,33.55446,-7.58416,14:00,18:00,1
+17,Supermarché El Fassi,Casablanca-Settat,Casablanca,"102 Boulevard Zerktouni, Casablanca",Supermarché,33.54701,-7.57173,09:00,17:00,1
+18,Supermarché Sebti,Souss-Massa,Agadir,"113 Avenue Hassan II, Agadir",Supermarché,30.41153,-9.57996,14:00,18:00,4
+19,Épicerie Haddad,Casablanca-Settat,Casablanca,"128 Boulevard Moulay Youssef, Casablanca",Épicerie,33.60535,-7.66797,14:00,18:00,1
+20,Épicerie El Fassi,Rabat-Salé-Kénitra,Kénitra,"86 Rue Ibn Battouta, Kénitra",Épicerie,34.25702,-6.58741,08:00,12:00,1
+21,Épicerie Lahlou,Souss-Massa,Agadir,"173 Boulevard Allal Ben Abdellah, Agadir",Épicerie,30.40696,-9.58256,09:00,17:00,4
+22,Épicerie Amrani,Tanger-Tétouan-Al Hoceïma,Tétouan,"125 Avenue Al Massira, Tétouan",Épicerie,35.60628,-5.38071,08:00,12:00,2
+23,Épicerie El Idrissi,Rabat-Salé-Kénitra,Rabat,"41 Avenue Moulay Youssef, Rabat",Épicerie,34.08518,-6.84051,08:00,18:00,1
+24,Épicerie Sebti,Fès-Meknès,Fès,"25 Boulevard Zerktouni, Fès",Épicerie,34.03939,-4.97778,14:00,18:00,3
+25,Épicerie Naciri,Oriental,Oujda,"176 Rue Mohammed V, Oujda",Épicerie,34.71842,-1.90617,08:00,18:00,5
+26,Épicerie Naciri,Rabat-Salé-Kénitra,Rabat,"63 Boulevard Ibn Sina, Rabat",Épicerie,34.05198,-6.79636,08:00,18:00,1
+27,Épicerie Naciri,Fès-Meknès,Fès,"141 Boulevard Ibn Sina, Fès",Épicerie,34.01493,-4.96649,08:00,12:00,3
+28,Épicerie Bennani,Souss-Massa,Agadir,"128 Rue Allal Ben Abdellah, Agadir",Épicerie,30.4286,-9.60166,14:00,18:00,4
+29,Épicerie Kettani,Casablanca-Settat,El Jadida,"59 Boulevard Abdelmoumen, El Jadida",Épicerie,33.19312,-8.50664,08:00,12:00,1
+30,Épicerie Cherkaoui,Oriental,Oujda,"51 Rue Omar Ibn Al Khattab, Oujda",Épicerie,34.67525,-1.99411,08:00,18:00,5
+31,Épicerie Chraibi,Casablanca-Settat,Casablanca,"93 Avenue des FAR, Casablanca",Épicerie,33.55431,-7.5996,08:00,18:00,1
+32,Épicerie Skalli,Fès-Meknès,Fès,"28 Boulevard Allal Ben Abdellah, Fès",Épicerie,34.02101,-5.0409,14:00,18:00,3
+33,Épicerie Raji,Marrakech-Safi,Marrakech,"132 Avenue Omar Ibn Al Khattab, Marrakech",Épicerie,31.607,-7.97446,08:00,18:00,4
+34,Supermarché Ouazzani,Casablanca-Settat,Casablanca,"122 Rue Al Massira, Casablanca",Supermarché,33.56449,-7.58521,08:00,18:00,1
+35,Épicerie Naciri,Tanger-Tétouan-Al Hoceïma,Tanger,"175 Avenue Ibn Sina, Tanger",Épicerie,35.77547,-5.81312,08:00,18:00,2
+36,Restaurant Mansouri,Rabat-Salé-Kénitra,Rabat,"29 Rue Ibn Battouta, Rabat",Restaurant,34.01732,-6.7997,08:00,12:00,1
+37,Supermarché Kettani,Casablanca-Settat,Casablanca,"195 Avenue Al Massira, Casablanca",Supermarché,33.51717,-7.59059,08:00,12:00,1
+38,Restaurant Zniber,Fès-Meknès,Fès,"84 Rue Moulay Youssef, Fès",Restaurant,34.01072,-4.93189,08:00,18:00,3
+39,Supermarché Kettani,Casablanca-Settat,Casablanca,"125 Boulevard Ibn Sina, Casablanca",Supermarché,33.52752,-7.58283,09:00,17:00,1
+40,Épicerie Cherkaoui,Marrakech-Safi,Marrakech,"40 Rue Allal Ben Abdellah, Marrakech",Épicerie,31.63682,-8.02041,09:00,17:00,4
+41,Épicerie Raji,Casablanca-Settat,Casablanca,"120 Rue Omar Ibn Al Khattab, Casablanca",Épicerie,33.5882,-7.60666,08:00,12:00,1
+42,Supermarché Lahlou,Oriental,Oujda,"92 Boulevard Zerktouni, Oujda",Supermarché,34.6891,-1.91978,14:00,18:00,5
+43,Restaurant Slaoui,Casablanca-Settat,Casablanca,"31 Rue Moulay Youssef, Casablanca",Restaurant,33.54948,-7.57204,08:00,18:00,1
+44,Épicerie Zniber,Rabat-Salé-Kénitra,Kénitra,"108 Boulevard Abdelmoumen, Kénitra",Épicerie,34.26841,-6.60862,08:00,18:00,1
+45,Restaurant Haddad,Casablanca-Settat,Casablanca,"33 Rue Al Massira, Casablanca",Restaurant,33.559,-7.59874,14:00,18:00,1
+46,Épicerie Berrada,Fès-Meknès,Fès,"22 Rue Mohammed V, Fès",Épicerie,33.99895,-5.00513,14:00,18:00,3
+47,Restaurant Ouazzani,Rabat-Salé-Kénitra,Rabat,"105 Rue Al Massira, Rabat",Restaurant,34.04316,-6.85504,14:00,18:00,1
+48,Restaurant Kettani,Rabat-Salé-Kénitra,Rabat,"24 Boulevard Al Qods, Rabat",Restaurant,34.04544,-6.81726,09:00,17:00,1
+49,Épicerie Amrani,Fès-Meknès,Fès,"192 Rue Al Massira, Fès",Épicerie,34.06157,-4.98106,14:00,18:00,3
+50,Épicerie Lahlou,Fès-Meknès,Meknès,"91 Avenue Hassan II, Meknès",Épicerie,33.87525,-5.5123,08:00,18:00,3
+51,Épicerie Benkirane,Rabat-Salé-Kénitra,Kénitra,"43 Avenue Mohammed V, Kénitra",Épicerie,34.29638,-6.59013,09:00,17:00,1
+52,Épicerie Ouazzani,Rabat-Salé-Kénitra,Rabat,"79 Boulevard Moulay Youssef, Rabat",Épicerie,34.00609,-6.80552,09:00,17:00,1
+53,Restaurant Kettani,Casablanca-Settat,Casablanca,"87 Avenue Ibn Battouta, Casablanca",Restaurant,33.59271,-7.63072,14:00,18:00,1
+54,Épicerie Benali,Oriental,Oujda,"104 Avenue Ibn Battouta, Oujda",Épicerie,34.66607,-1.95025,14:00,18:00,5
+55,Épicerie El Idrissi,Marrakech-Safi,Marrakech,"32 Rue Zerktouni, Marrakech",Épicerie,31.62278,-8.01751,08:00,12:00,4
+56,Supermarché El Fassi,Casablanca-Settat,Casablanca,"64 Rue Hassan II, Casablanca",Supermarché,33.50046,-7.58952,09:00,17:00,1
+57,Épicerie Bennani,Oriental,Oujda,"175 Avenue des FAR, Oujda",Épicerie,34.67234,-1.87253,14:00,18:00,5
+58,Restaurant Cherkaoui,Fès-Meknès,Fès,"24 Avenue Al Qods, Fès",Restaurant,34.03583,-5.01836,14:00,18:00,3
+59,Supermarché Raji,Souss-Massa,Agadir,"106 Boulevard des FAR, Agadir",Supermarché,30.4155,-9.6124,14:00,18:00,4
+60,Grossiste Benjelloun Distribution,Tanger-Tétouan-Al Hoceïma,Tanger,"83 Boulevard Ibn Sina, Tanger",Grossiste,35.81219,-5.84048,08:00,18:00,2
+61,Restaurant Raji,Tanger-Tétouan-Al Hoceïma,Tanger,"16 Boulevard Mohammed V, Tanger",Restaurant,35.72463,-5.81682,14:00,18:00,2
+62,Supermarché Ouazzani,Casablanca-Settat,Casablanca,"57 Rue Al Massira, Casablanca",Supermarché,33.55619,-7.60413,14:00,18:00,1
+63,Supermarché Slaoui,Oriental,Oujda,"79 Rue Zerktouni, Oujda",Supermarché,34.65425,-1.9246,09:00,17:00,5
+64,Épicerie Chraibi,Casablanca-Settat,Casablanca,"185 Rue Ibn Battouta, Casablanca",Épicerie,33.55619,-7.63016,09:00,17:00,1
+65,Épicerie Ouazzani,Oriental,Oujda,"82 Avenue Zerktouni, Oujda",Épicerie,34.71234,-1.92575,08:00,18:00,5
+66,Supermarché Amrani,Oriental,Nador,"64 Rue Al Qods, Nador",Supermarché,35.21244,-2.89818,09:00,17:00,5
+67,Restaurant Cherkaoui,Oriental,Oujda,"183 Avenue Al Qods, Oujda",Restaurant,34.66038,-1.90587,14:00,18:00,5
+68,Épicerie El Idrissi,Casablanca-Settat,Casablanca,"129 Avenue Hassan II, Casablanca",Épicerie,33.55141,-7.612,08:00,12:00,1
+69,Restaurant Benkirane,Rabat-Salé-Kénitra,Rabat,"101 Boulevard Ibn Sina, Rabat",Restaurant,33.98619,-6.80452,08:00,12:00,1
+70,Restaurant Benali,Fès-Meknès,Fès,"174 Boulevard Al Massira, Fès",Restaurant,34.07229,-5.01786,08:00,12:00,3
+71,Restaurant Lahlou,Marrakech-Safi,Marrakech,"115 Boulevard Zerktouni, Marrakech",Restaurant,31.66313,-7.9385,08:00,12:00,4
+72,Épicerie Haddad,Rabat-Salé-Kénitra,Kénitra,"140 Boulevard Al Qods, Kénitra",Épicerie,34.25782,-6.53809,14:00,18:00,1
+73,Épicerie Bennani,Tanger-Tétouan-Al Hoceïma,Tanger,"167 Boulevard Omar Ibn Al Khattab, Tanger",Épicerie,35.71762,-5.83232,14:00,18:00,2
+74,Épicerie Benjelloun,Fès-Meknès,Meknès,"170 Rue Mohammed V, Meknès",Épicerie,33.8543,-5.59226,14:00,18:00,3
+75,Supermarché Guessous,Casablanca-Settat,Casablanca,"31 Rue des FAR, Casablanca",Supermarché,33.57822,-7.52111,09:00,17:00,1
+76,Épicerie Benkirane,Tanger-Tétouan-Al Hoceïma,Tanger,"102 Avenue Mohammed V, Tanger",Épicerie,35.77598,-5.82238,14:00,18:00,2
+77,Supermarché Benali,Casablanca-Settat,Casablanca,"137 Avenue Omar Ibn Al Khattab, Casablanca",Supermarché,33.51112,-7.59952,08:00,12:00,1
+78,Épicerie Haddad,Oriental,Oujda,"23 Rue Mohammed V, Oujda",Épicerie,34.67176,-1.87992,09:00,17:00,5
+79,Supermarché Haddad,Casablanca-Settat,Casablanca,"57 Boulevard Zerktouni, Casablanca",Supermarché,33.62165,-7.56873,08:00,12:00,1
+80,Épicerie El Idrissi,Rabat-Salé-Kénitra,Rabat,"88 Rue Ibn Sina, Rabat",Épicerie,34.01437,-6.80227,08:00,12:00,1
+81,Épicerie Kettani,Oriental,Oujda,"133 Boulevard des FAR, Oujda",Épicerie,34.72609,-1.92847,08:00,12:00,5
+82,Épicerie Mansouri,Fès-Meknès,Fès,"147 Avenue Hassan II, Fès",Épicerie,34.05257,-4.99075,08:00,12:00,3
+83,Grossiste Sebti Distribution,Casablanca-Settat,Casablanca,"145 Boulevard Moulay Youssef, Casablanca",Grossiste,33.54057,-7.62538,09:00,17:00,1
+84,Supermarché Lahlou,Casablanca-Settat,Casablanca,"19 Boulevard Ibn Battouta, Casablanca",Supermarché,33.56432,-7.56981,14:00,18:00,1
+85,Restaurant Fassi,Fès-Meknès,Fès,"45 Rue des FAR, Fès",Restaurant,34.02924,-5.00099,14:00,18:00,3
+86,Restaurant Naciri,Rabat-Salé-Kénitra,Rabat,"67 Boulevard des FAR, Rabat",Restaurant,33.99232,-6.83317,09:00,17:00,1
+87,Épicerie Naciri,Casablanca-Settat,Casablanca,"54 Rue Moulay Youssef, Casablanca",Épicerie,33.544,-7.59419,08:00,12:00,1
+88,Épicerie Tazi,Marrakech-Safi,Marrakech,"82 Boulevard Allal Ben Abdellah, Marrakech",Épicerie,31.6747,-7.98863,08:00,12:00,4
+89,Épicerie Chraibi,Rabat-Salé-Kénitra,Rabat,"50 Boulevard des FAR, Rabat",Épicerie,33.99158,-6.86765,14:00,18:00,1
+90,Supermarché Haddad,Marrakech-Safi,Marrakech,"124 Boulevard Omar Ibn Al Khattab, Marrakech",Supermarché,31.66185,-7.95739,08:00,18:00,4
+91,Épicerie Benkirane,Tanger-Tétouan-Al Hoceïma,Tanger,"173 Boulevard Allal Ben Abdellah, Tanger",Épicerie,35.74641,-5.78931,09:00,17:00,2
+92,Supermarché Chraibi,Casablanca-Settat,Casablanca,"13 Avenue Omar Ibn Al Khattab, Casablanca",Supermarché,33.57233,-7.6065,08:00,12:00,1
+93,Restaurant Chraibi,Casablanca-Settat,Casablanca,"198 Boulevard Moulay Youssef, Casablanca",Restaurant,33.58996,-7.57319,09:00,17:00,1
+94,Restaurant Benkirane,Rabat-Salé-Kénitra,Rabat,"115 Rue Mohammed V, Rabat",Restaurant,34.00294,-6.82863,08:00,12:00,1
+95,Restaurant Sebti,Casablanca-Settat,Casablanca,"10 Boulevard Omar Ibn Al Khattab, Casablanca",Restaurant,33.59014,-7.58956,08:00,12:00,1
+96,Épicerie Raji,Rabat-Salé-Kénitra,Rabat,"52 Avenue Zerktouni, Rabat",Épicerie,33.95951,-6.8874,09:00,17:00,1
+97,Épicerie Cherkaoui,Rabat-Salé-Kénitra,Kénitra,"50 Avenue Allal Ben Abdellah, Kénitra",Épicerie,34.27419,-6.61925,08:00,18:00,1
+98,Restaurant Slaoui,Fès-Meknès,Meknès,"139 Boulevard Hassan II, Meknès",Restaurant,33.81944,-5.57073,14:00,18:00,3
+99,Épicerie Tazi,Tanger-Tétouan-Al Hoceïma,Tanger,"93 Boulevard Abdelmoumen, Tanger",Épicerie,35.75269,-5.89817,08:00,18:00,2
+100,Supermarché Fassi,Marrakech-Safi,Marrakech,"158 Boulevard Mohammed V, Marrakech",Supermarché,31.65513,-7.93886,09:00,17:00,4
+101,Épicerie Chraibi,Marrakech-Safi,Marrakech,"194 Boulevard Abdelmoumen, Marrakech",Épicerie,31.64817,-7.97007,09:00,17:00,4
+102,Épicerie El Idrissi,Fès-Meknès,Meknès,"181 Rue Mohammed V, Meknès",Épicerie,33.85455,-5.5482,09:00,17:00,3
+103,Épicerie Cherkaoui,Rabat-Salé-Kénitra,Rabat,"132 Avenue Mohammed V, Rabat",Épicerie,33.98581,-6.90731,08:00,12:00,1
+104,Supermarché Kettani,Rabat-Salé-Kénitra,Rabat,"54 Boulevard Allal Ben Abdellah, Rabat",Supermarché,34.00024,-6.89632,09:00,17:00,1
+105,Épicerie Alaoui,Rabat-Salé-Kénitra,Rabat,"52 Avenue Al Qods, Rabat",Épicerie,34.02649,-6.84167,09:00,17:00,1
+106,Épicerie Tazi,Casablanca-Settat,Casablanca,"67 Boulevard Moulay Youssef, Casablanca",Épicerie,33.51214,-7.53069,09:00,17:00,1
+107,Supermarché Tazi,Rabat-Salé-Kénitra,Rabat,"32 Rue Abdelmoumen, Rabat",Supermarché,34.0205,-6.86256,08:00,12:00,1
+108,Supermarché Ouazzani,Fès-Meknès,Meknès,"18 Rue Al Qods, Meknès",Supermarché,33.90284,-5.52139,14:00,18:00,3
+109,Épicerie Skalli,Rabat-Salé-Kénitra,Kénitra,"88 Rue Zerktouni, Kénitra",Épicerie,34.25251,-6.5946,08:00,18:00,1
+110,Restaurant Lahlou,Casablanca-Settat,Casablanca,"37 Avenue Al Massira, Casablanca",Restaurant,33.58886,-7.58814,08:00,18:00,1
+111,Épicerie Slaoui,Fès-Meknès,Fès,"117 Boulevard Abdelmoumen, Fès",Épicerie,34.03981,-4.96386,08:00,12:00,3
+112,Épicerie Chraibi,Tanger-Tétouan-Al Hoceïma,Tanger,"14 Rue Ibn Sina, Tanger",Épicerie,35.74325,-5.84438,08:00,12:00,2
+113,Grossiste Haddad Distribution,Fès-Meknès,Fès,"116 Avenue Abdelmoumen, Fès",Grossiste,33.97501,-5.021,08:00,18:00,3
+114,Épicerie Ouazzani,Marrakech-Safi,Marrakech,"183 Boulevard Al Massira, Marrakech",Épicerie,31.6335,-7.93856,08:00,18:00,4
+115,Restaurant Amrani,Casablanca-Settat,Casablanca,"9 Boulevard Ibn Battouta, Casablanca",Restaurant,33.54451,-7.58843,14:00,18:00,1
+116,Épicerie Benkirane,Fès-Meknès,Meknès,"50 Rue des FAR, Meknès",Épicerie,33.87615,-5.51456,09:00,17:00,3
+117,Épicerie Guessous,Casablanca-Settat,El Jadida,"118 Boulevard Moulay Youssef, El Jadida",Épicerie,33.24597,-8.52126,14:00,18:00,1
+118,Supermarché Benali,Souss-Massa,Agadir,"152 Boulevard Mohammed V, Agadir",Supermarché,30.47032,-9.5559,14:00,18:00,4
+119,Supermarché Skalli,Souss-Massa,Agadir,"30 Boulevard Al Massira, Agadir",Supermarché,30.42666,-9.58989,08:00,18:00,4
+120,Restaurant Alaoui,Fès-Meknès,Fès,"42 Boulevard Al Massira, Fès",Restaurant,34.04972,-4.98726,14:00,18:00,3
+121,Grossiste Ouazzani Distribution,Rabat-Salé-Kénitra,Rabat,"30 Rue Zerktouni, Rabat",Grossiste,33.97757,-6.83765,08:00,12:00,1
+122,Restaurant Zniber,Casablanca-Settat,Casablanca,"127 Boulevard Abdelmoumen, Casablanca",Restaurant,33.58047,-7.60496,14:00,18:00,1
+123,Restaurant Ouazzani,Marrakech-Safi,Marrakech,"130 Boulevard Al Massira, Marrakech",Restaurant,31.6277,-7.98115,08:00,18:00,4
+124,Supermarché Lahlou,Casablanca-Settat,Casablanca,"68 Rue Mohammed V, Casablanca",Supermarché,33.60998,-7.60308,09:00,17:00,1
+125,Grossiste Lahlou Distribution,Oriental,Nador,"193 Rue Zerktouni, Nador",Grossiste,35.15189,-2.90471,08:00,12:00,5
+126,Épicerie Lahlou,Tanger-Tétouan-Al Hoceïma,Tanger,"72 Rue Abdelmoumen, Tanger",Épicerie,35.75225,-5.84009,08:00,12:00,2
+127,Grossiste Berrada Distribution,Tanger-Tétouan-Al Hoceïma,Tanger,"44 Rue Allal Ben Abdellah, Tanger",Grossiste,35.79126,-5.8789,08:00,18:00,2
+128,Supermarché Amrani,Rabat-Salé-Kénitra,Rabat,"29 Boulevard Al Massira, Rabat",Supermarché,34.01814,-6.89198,09:00,17:00,1
+129,Épicerie Sebti,Casablanca-Settat,El Jadida,"61 Rue Mohammed V, El Jadida",Épicerie,33.19833,-8.5525,14:00,18:00,1
+130,Grossiste Alaoui Distribution,Casablanca-Settat,Casablanca,"3 Avenue Al Massira, Casablanca",Grossiste,33.64965,-7.57126,08:00,18:00,1
+131,Grossiste El Idrissi Distribution,Casablanca-Settat,Casablanca,"17 Rue Ibn Sina, Casablanca",Grossiste,33.54074,-7.62435,08:00,12:00,1
+132,Épicerie Benjelloun,Casablanca-Settat,Casablanca,"85 Boulevard Ibn Sina, Casablanca",Épicerie,33.57116,-7.5808,08:00,12:00,1
+133,Épicerie Sebti,Souss-Massa,Agadir,"141 Boulevard Mohammed V, Agadir",Épicerie,30.4382,-9.594,08:00,18:00,4
+134,Épicerie Fassi,Casablanca-Settat,El Jadida,"100 Avenue Moulay Youssef, El Jadida",Épicerie,33.23963,-8.50264,14:00,18:00,1
+135,Restaurant Chraibi,Rabat-Salé-Kénitra,Rabat,"35 Avenue Hassan II, Rabat",Restaurant,34.01521,-6.82845,08:00,12:00,1
+136,Épicerie Zniber,Rabat-Salé-Kénitra,Kénitra,"189 Avenue Mohammed V, Kénitra",Épicerie,34.25546,-6.57545,14:00,18:00,1
+137,Épicerie Amrani,Rabat-Salé-Kénitra,Rabat,"101 Boulevard des FAR, Rabat",Épicerie,34.01385,-6.92289,08:00,12:00,1
+138,Épicerie Naciri,Marrakech-Safi,Marrakech,"55 Boulevard Al Massira, Marrakech",Épicerie,31.59602,-7.99081,08:00,18:00,4
+139,Épicerie Bennani,Casablanca-Settat,Casablanca,"50 Rue Ibn Battouta, Casablanca",Épicerie,33.63761,-7.57705,08:00,18:00,1
+140,Épicerie Bennani,Fès-Meknès,Fès,"143 Avenue des FAR, Fès",Épicerie,34.0265,-4.95109,08:00,18:00,3
+141,Épicerie Mansouri,Souss-Massa,Agadir,"52 Rue Abdelmoumen, Agadir",Épicerie,30.44571,-9.54751,09:00,17:00,4
+142,Restaurant Amrani,Fès-Meknès,Fès,"192 Rue Mohammed V, Fès",Restaurant,34.02306,-5.04119,09:00,17:00,3
+143,Restaurant Naciri,Rabat-Salé-Kénitra,Rabat,"112 Rue des FAR, Rabat",Restaurant,34.01026,-6.85209,08:00,18:00,1
+144,Restaurant Benjelloun,Fès-Meknès,Meknès,"189 Rue Ibn Sina, Meknès",Restaurant,33.87984,-5.59428,14:00,18:00,3
+145,Épicerie Berrada,Casablanca-Settat,El Jadida,"172 Avenue Al Massira, El Jadida",Épicerie,33.1851,-8.4551,14:00,18:00,1
+146,Épicerie Bennani,Fès-Meknès,Fès,"17 Boulevard Ibn Battouta, Fès",Épicerie,34.02828,-4.96991,08:00,12:00,3
+147,Grossiste Tazi Distribution,Marrakech-Safi,Marrakech,"16 Boulevard Hassan II, Marrakech",Grossiste,31.61729,-7.97058,14:00,18:00,4
+148,Restaurant Naciri,Oriental,Nador,"28 Avenue Zerktouni, Nador",Restaurant,35.20325,-2.92852,14:00,18:00,5
+149,Épicerie Chraibi,Rabat-Salé-Kénitra,Rabat,"170 Boulevard Hassan II, Rabat",Épicerie,33.985,-6.80018,09:00,17:00,1
+150,Épicerie Benjelloun,Fès-Meknès,Meknès,"117 Boulevard Al Qods, Meknès",Épicerie,33.87619,-5.51096,08:00,18:00,3
+151,Grossiste Benkirane Distribution,Rabat-Salé-Kénitra,Rabat,"46 Rue Zerktouni, Rabat",Grossiste,33.99395,-6.80686,08:00,12:00,1
+152,Épicerie Raji,Oriental,Oujda,"94 Avenue Hassan II, Oujda",Épicerie,34.72468,-1.8949,14:00,18:00,5
+153,Grossiste Fassi Distribution,Casablanca-Settat,Casablanca,"24 Avenue Ibn Battouta, Casablanca",Grossiste,33.54702,-7.60028,08:00,18:00,1
+154,Épicerie Alaoui,Rabat-Salé-Kénitra,Rabat,"119 Avenue Ibn Battouta, Rabat",Épicerie,34.03777,-6.81859,14:00,18:00,1
+155,Épicerie Cherkaoui,Fès-Meknès,Fès,"138 Boulevard Moulay Youssef, Fès",Épicerie,34.0622,-4.97582,08:00,12:00,3
+156,Épicerie Sebti,Fès-Meknès,Fès,"152 Avenue Al Qods, Fès",Épicerie,34.02872,-5.00602,14:00,18:00,3
+157,Supermarché Berrada,Fès-Meknès,Meknès,"123 Boulevard Abdelmoumen, Meknès",Supermarché,33.8522,-5.55784,14:00,18:00,3
+158,Restaurant Haddad,Casablanca-Settat,El Jadida,"59 Boulevard Mohammed V, El Jadida",Restaurant,33.19068,-8.4667,14:00,18:00,1
+159,Épicerie Tazi,Casablanca-Settat,Casablanca,"106 Boulevard Al Qods, Casablanca",Épicerie,33.59889,-7.53988,09:00,17:00,1
+160,Supermarché Sebti,Rabat-Salé-Kénitra,Rabat,"54 Avenue Allal Ben Abdellah, Rabat",Supermarché,33.98308,-6.86408,14:00,18:00,1
+161,Restaurant Naciri,Tanger-Tétouan-Al Hoceïma,Tanger,"87 Rue Al Qods, Tanger",Restaurant,35.77126,-5.8419,09:00,17:00,2
+162,Grossiste Lahlou Distribution,Fès-Meknès,Fès,"40 Avenue Ibn Battouta, Fès",Grossiste,34.03653,-4.98977,14:00,18:00,3
+163,Grossiste Skalli Distribution,Fès-Meknès,Fès,"151 Avenue Ibn Battouta, Fès",Grossiste,34.04441,-4.9857,14:00,18:00,3
+164,Épicerie Berrada,Fès-Meknès,Meknès,"3 Boulevard Allal Ben Abdellah, Meknès",Épicerie,33.90765,-5.56297,14:00,18:00,3
+165,Restaurant Benali,Oriental,Oujda,"164 Boulevard Al Qods, Oujda",Restaurant,34.65339,-1.85209,08:00,18:00,5
+166,Épicerie Bennani,Casablanca-Settat,Casablanca,"122 Boulevard Al Massira, Casablanca",Épicerie,33.54383,-7.57714,08:00,18:00,1
+167,Épicerie Slaoui,Tanger-Tétouan-Al Hoceïma,Tanger,"36 Avenue Zerktouni, Tanger",Épicerie,35.78095,-5.81806,08:00,18:00,2
+168,Supermarché Skalli,Marrakech-Safi,Marrakech,"148 Rue Moulay Youssef, Marrakech",Supermarché,31.61062,-7.92833,08:00,18:00,4
+169,Épicerie Bennani,Fès-Meknès,Fès,"1 Rue Ibn Battouta, Fès",Épicerie,33.9506,-5.01377,08:00,18:00,3
+170,Grossiste El Idrissi Distribution,Casablanca-Settat,Casablanca,"170 Boulevard Ibn Sina, Casablanca",Grossiste,33.59256,-7.59245,08:00,12:00,1
+171,Épicerie Berrada,Tanger-Tétouan-Al Hoceïma,Tanger,"103 Boulevard Ibn Sina, Tanger",Épicerie,35.72841,-5.8716,09:00,17:00,2
+172,Épicerie Guessous,Tanger-Tétouan-Al Hoceïma,Tanger,"149 Boulevard Allal Ben Abdellah, Tanger",Épicerie,35.77351,-5.83917,14:00,18:00,2
+173,Restaurant Amrani,Casablanca-Settat,Casablanca,"87 Rue Omar Ibn Al Khattab, Casablanca",Restaurant,33.61488,-7.63447,09:00,17:00,1
+174,Épicerie Guessous,Oriental,Oujda,"197 Boulevard Omar Ibn Al Khattab, Oujda",Épicerie,34.6819,-1.88616,14:00,18:00,5
+175,Épicerie Benjelloun,Rabat-Salé-Kénitra,Rabat,"70 Boulevard Al Massira, Rabat",Épicerie,34.05077,-6.829,08:00,12:00,1
+176,Restaurant Cherkaoui,Marrakech-Safi,Marrakech,"179 Rue Allal Ben Abdellah, Marrakech",Restaurant,31.63411,-7.98941,08:00,12:00,4
+177,Grossiste Cherkaoui Distribution,Fès-Meknès,Fès,"19 Rue Allal Ben Abdellah, Fès",Grossiste,34.08072,-5.00331,14:00,18:00,3
+178,Restaurant Benali,Fès-Meknès,Meknès,"110 Rue Abdelmoumen, Meknès",Restaurant,33.86164,-5.52446,08:00,18:00,3
+179,Restaurant Benali,Casablanca-Settat,Casablanca,"23 Boulevard Ibn Sina, Casablanca",Restaurant,33.57285,-7.62387,09:00,17:00,1
+180,Restaurant Slaoui,Casablanca-Settat,Casablanca,"76 Rue Omar Ibn Al Khattab, Casablanca",Restaurant,33.59329,-7.58367,09:00,17:00,1
+181,Grossiste Slaoui Distribution,Rabat-Salé-Kénitra,Rabat,"146 Rue Hassan II, Rabat",Grossiste,34.01519,-6.82061,14:00,18:00,1
+182,Épicerie Bennani,Tanger-Tétouan-Al Hoceïma,Tanger,"122 Boulevard Hassan II, Tanger",Épicerie,35.79407,-5.88747,09:00,17:00,2
+183,Supermarché Kettani,Rabat-Salé-Kénitra,Rabat,"45 Avenue Hassan II, Rabat",Supermarché,34.00794,-6.82105,08:00,12:00,1
+184,Épicerie Slaoui,Oriental,Oujda,"61 Rue Zerktouni, Oujda",Épicerie,34.74348,-1.95882,14:00,18:00,5
+185,Grossiste Slaoui Distribution,Rabat-Salé-Kénitra,Rabat,"143 Avenue Ibn Sina, Rabat",Grossiste,34.08457,-6.84513,08:00,18:00,1
+186,Épicerie Lahlou,Casablanca-Settat,Casablanca,"85 Avenue Hassan II, Casablanca",Épicerie,33.58156,-7.6247,14:00,18:00,1
+187,Restaurant Benkirane,Tanger-Tétouan-Al Hoceïma,Tanger,"23 Rue Ibn Battouta, Tanger",Restaurant,35.77608,-5.79106,08:00,18:00,2
+188,Supermarché Kettani,Oriental,Oujda,"144 Rue Ibn Sina, Oujda",Supermarché,34.71715,-1.94331,14:00,18:00,5
+189,Épicerie Slaoui,Fès-Meknès,Meknès,"82 Rue Abdelmoumen, Meknès",Épicerie,33.85788,-5.59681,08:00,18:00,3
+190,Épicerie Bennani,Oriental,Oujda,"188 Rue Mohammed V, Oujda",Épicerie,34.64204,-1.9046,08:00,12:00,5
+191,Épicerie Zniber,Marrakech-Safi,Marrakech,"54 Avenue Omar Ibn Al Khattab, Marrakech",Épicerie,31.66719,-7.99351,08:00,12:00,4
+192,Supermarché Benali,Oriental,Oujda,"68 Rue Al Massira, Oujda",Supermarché,34.68962,-1.95374,08:00,12:00,5
+193,Supermarché Berrada,Souss-Massa,Agadir,"1 Rue Zerktouni, Agadir",Supermarché,30.421,-9.58233,08:00,18:00,4
+194,Restaurant Benali,Rabat-Salé-Kénitra,Rabat,"123 Rue Al Massira, Rabat",Restaurant,34.02123,-6.90134,14:00,18:00,1
+195,Épicerie Skalli,Marrakech-Safi,Marrakech,"182 Boulevard Al Qods, Marrakech",Épicerie,31.55792,-8.01219,08:00,12:00,4
+196,Supermarché Benkirane,Oriental,Oujda,"104 Avenue Allal Ben Abdellah, Oujda",Supermarché,34.67568,-1.92586,08:00,18:00,5
+197,Supermarché Kettani,Rabat-Salé-Kénitra,Rabat,"41 Avenue des FAR, Rabat",Supermarché,33.99831,-6.81753,09:00,17:00,1
+198,Épicerie Lahlou,Souss-Massa,Agadir,"132 Boulevard Al Qods, Agadir",Épicerie,30.45534,-9.55924,14:00,18:00,4
+199,Supermarché Ouazzani,Fès-Meknès,Fès,"13 Avenue Abdelmoumen, Fès",Supermarché,34.06295,-4.96722,08:00,12:00,3
+200,Grossiste Amrani Distribution,Fès-Meknès,Fès,"130 Avenue Al Massira, Fès",Grossiste,34.0504,-5.0049,08:00,12:00,3
+201,Grossiste Naciri Distribution,Casablanca-Settat,Casablanca,"158 Avenue Ibn Sina, Casablanca",Grossiste,33.58496,-7.66262,09:00,17:00,1
+202,Épicerie Fassi,Souss-Massa,Agadir,"98 Rue Ibn Battouta, Agadir",Épicerie,30.38288,-9.58637,08:00,12:00,4
+203,Épicerie Alaoui,Fès-Meknès,Meknès,"140 Rue Omar Ibn Al Khattab, Meknès",Épicerie,33.91122,-5.50318,14:00,18:00,3
+204,Supermarché Benjelloun,Casablanca-Settat,Casablanca,"11 Avenue Al Qods, Casablanca",Supermarché,33.59198,-7.55279,08:00,12:00,1
+205,Épicerie Benkirane,Tanger-Tétouan-Al Hoceïma,Tanger,"5 Boulevard Omar Ibn Al Khattab, Tanger",Épicerie,35.79686,-5.82011,08:00,12:00,2
+206,Restaurant Skalli,Casablanca-Settat,Casablanca,"119 Rue des FAR, Casablanca",Restaurant,33.63665,-7.62549,14:00,18:00,1
+207,Épicerie Chraibi,Casablanca-Settat,Casablanca,"68 Boulevard Al Qods, Casablanca",Épicerie,33.52232,-7.60556,09:00,17:00,1
+208,Restaurant El Idrissi,Casablanca-Settat,El Jadida,"19 Rue Mohammed V, El Jadida",Restaurant,33.21995,-8.44269,14:00,18:00,1
+209,Épicerie Slaoui,Fès-Meknès,Fès,"15 Rue Mohammed V, Fès",Épicerie,34.01083,-5.0428,14:00,18:00,3
+210,Épicerie Cherkaoui,Tanger-Tétouan-Al Hoceïma,Tanger,"187 Boulevard Al Massira, Tanger",Épicerie,35.76468,-5.86844,08:00,18:00,2
+211,Épicerie Bennani,Rabat-Salé-Kénitra,Rabat,"62 Boulevard Al Qods, Rabat",Épicerie,34.0213,-6.81332,08:00,18:00,1
+212,Épicerie El Idrissi,Casablanca-Settat,El Jadida,"116 Boulevard Al Qods, El Jadida",Épicerie,33.22458,-8.51363,08:00,12:00,1
+213,Restaurant Bennani,Rabat-Salé-Kénitra,Rabat,"134 Avenue Moulay Youssef, Rabat",Restaurant,34.05173,-6.87705,14:00,18:00,1
+214,Supermarché Amrani,Oriental,Oujda,"58 Avenue Ibn Battouta, Oujda",Supermarché,34.64836,-1.86276,14:00,18:00,5
+215,Restaurant Benkirane,Rabat-Salé-Kénitra,Rabat,"76 Rue Al Qods, Rabat",Restaurant,33.98967,-6.82777,14:00,18:00,1
+216,Restaurant Bennani,Casablanca-Settat,Casablanca,"157 Boulevard Moulay Youssef, Casablanca",Restaurant,33.54237,-7.60125,08:00,18:00,1
+217,Épicerie Benkirane,Souss-Massa,Agadir,"157 Rue Zerktouni, Agadir",Épicerie,30.41699,-9.63247,08:00,12:00,4
+218,Épicerie Benali,Casablanca-Settat,Casablanca,"84 Rue des FAR, Casablanca",Épicerie,33.53624,-7.52838,09:00,17:00,1
+219,Épicerie Naciri,Souss-Massa,Agadir,"176 Rue Hassan II, Agadir",Épicerie,30.42634,-9.59883,08:00,18:00,4
+220,Épicerie Lahlou,Rabat-Salé-Kénitra,Rabat,"165 Boulevard Ibn Battouta, Rabat",Épicerie,34.01594,-6.79968,08:00,18:00,1
+221,Grossiste Guessous Distribution,Oriental,Oujda,"51 Boulevard des FAR, Oujda",Grossiste,34.6578,-1.88179,08:00,12:00,5
+222,Épicerie Skalli,Oriental,Oujda,"158 Boulevard Ibn Battouta, Oujda",Épicerie,34.70761,-1.92423,09:00,17:00,5
+223,Restaurant Fassi,Oriental,Oujda,"95 Rue Al Massira, Oujda",Restaurant,34.67961,-1.92399,09:00,17:00,5
+224,Épicerie Fassi,Casablanca-Settat,Casablanca,"177 Boulevard Mohammed V, Casablanca",Épicerie,33.60498,-7.54641,08:00,12:00,1
+225,Épicerie Benkirane,Souss-Massa,Agadir,"74 Rue Ibn Sina, Agadir",Épicerie,30.42195,-9.55422,08:00,12:00,4
+226,Grossiste Ouazzani Distribution,Casablanca-Settat,El Jadida,"128 Avenue Zerktouni, El Jadida",Grossiste,33.23087,-8.55701,14:00,18:00,1
+227,Épicerie Berrada,Rabat-Salé-Kénitra,Rabat,"87 Avenue des FAR, Rabat",Épicerie,34.00402,-6.82511,14:00,18:00,1
+228,Restaurant Naciri,Rabat-Salé-Kénitra,Rabat,"9 Rue Allal Ben Abdellah, Rabat",Restaurant,34.02069,-6.84524,14:00,18:00,1
+229,Supermarché Mansouri,Oriental,Nador,"87 Boulevard Abdelmoumen, Nador",Supermarché,35.18947,-2.9645,09:00,17:00,5
+230,Restaurant Kettani,Casablanca-Settat,Casablanca,"130 Rue Hassan II, Casablanca",Restaurant,33.56076,-7.58195,08:00,18:00,1
+231,Restaurant Skalli,Souss-Massa,Agadir,"92 Avenue Al Qods, Agadir",Restaurant,30.44335,-9.63859,14:00,18:00,4
+232,Restaurant El Idrissi,Oriental,Oujda,"29 Boulevard Zerktouni, Oujda",Restaurant,34.65702,-1.92259,08:00,18:00,5
+233,Épicerie Benali,Casablanca-Settat,Casablanca,"119 Rue Omar Ibn Al Khattab, Casablanca",Épicerie,33.59587,-7.61375,09:00,17:00,1
+234,Restaurant Benali,Marrakech-Safi,Marrakech,"109 Rue Ibn Sina, Marrakech",Restaurant,31.6121,-7.99609,08:00,12:00,4
+235,Épicerie Haddad,Marrakech-Safi,Marrakech,"71 Rue Ibn Battouta, Marrakech",Épicerie,31.65505,-7.98324,09:00,17:00,4
+236,Grossiste Benjelloun Distribution,Rabat-Salé-Kénitra,Rabat,"160 Boulevard Allal Ben Abdellah, Rabat",Grossiste,34.02273,-6.87207,14:00,18:00,1
+237,Supermarché Naciri,Fès-Meknès,Meknès,"112 Avenue Zerktouni, Meknès",Supermarché,33.93913,-5.5001,09:00,17:00,3
+238,Épicerie Raji,Casablanca-Settat,Casablanca,"118 Avenue Omar Ibn Al Khattab, Casablanca",Épicerie,33.53848,-7.575,08:00,18:00,1
+239,Épicerie Tazi,Tanger-Tétouan-Al Hoceïma,Tanger,"12 Rue Abdelmoumen, Tanger",Épicerie,35.71521,-5.78016,08:00,12:00,2
+240,Épicerie Slaoui,Fès-Meknès,Meknès,"176 Boulevard Allal Ben Abdellah, Meknès",Épicerie,33.87501,-5.5521,14:00,18:00,3
+241,Épicerie Slaoui,Casablanca-Settat,Casablanca,"91 Rue Ibn Sina, Casablanca",Épicerie,33.53156,-7.60626,09:00,17:00,1
+242,Restaurant Zniber,Oriental,Nador,"145 Avenue Zerktouni, Nador",Restaurant,35.12662,-2.88075,08:00,12:00,5
+243,Épicerie Mansouri,Casablanca-Settat,Casablanca,"25 Avenue des FAR, Casablanca",Épicerie,33.59175,-7.60714,14:00,18:00,1
+244,Grossiste Tazi Distribution,Fès-Meknès,Fès,"114 Avenue Abdelmoumen, Fès",Grossiste,34.03297,-5.00565,08:00,18:00,3
+245,Supermarché Tazi,Casablanca-Settat,Casablanca,"47 Rue Al Qods, Casablanca",Supermarché,33.55871,-7.5682,14:00,18:00,1
+246,Grossiste Benali Distribution,Souss-Massa,Agadir,"96 Boulevard Mohammed V, Agadir",Grossiste,30.41619,-9.63523,08:00,12:00,4
+247,Grossiste Kettani Distribution,Oriental,Nador,"25 Avenue Zerktouni, Nador",Grossiste,35.15018,-2.91216,08:00,12:00,5
+248,Épicerie Ouazzani,Fès-Meknès,Meknès,"178 Avenue Zerktouni, Meknès",Épicerie,33.94301,-5.5298,09:00,17:00,3
+249,Grossiste Tazi Distribution,Casablanca-Settat,El Jadida,"34 Avenue Moulay Youssef, El Jadida",Grossiste,33.20953,-8.46262,14:00,18:00,1
+250,Restaurant Bennani,Souss-Massa,Agadir,"117 Avenue Zerktouni, Agadir",Restaurant,30.38814,-9.5714,09:00,17:00,4
+251,Restaurant El Idrissi,Oriental,Oujda,"32 Rue Hassan II, Oujda",Restaurant,34.70528,-1.8696,09:00,17:00,5
+252,Épicerie Kettani,Fès-Meknès,Fès,"124 Boulevard Abdelmoumen, Fès",Épicerie,34.02663,-5.00361,08:00,18:00,3
+253,Épicerie Sebti,Rabat-Salé-Kénitra,Kénitra,"62 Rue Al Qods, Kénitra",Épicerie,34.32216,-6.60608,08:00,12:00,1
+254,Grossiste Zniber Distribution,Marrakech-Safi,Marrakech,"8 Avenue Allal Ben Abdellah, Marrakech",Grossiste,31.61371,-7.9178,08:00,12:00,4
+255,Épicerie Alaoui,Rabat-Salé-Kénitra,Kénitra,"167 Avenue des FAR, Kénitra",Épicerie,34.28638,-6.626,08:00,12:00,1
+256,Restaurant El Idrissi,Rabat-Salé-Kénitra,Rabat,"81 Boulevard Moulay Youssef, Rabat",Restaurant,34.05337,-6.8844,08:00,18:00,1
+257,Épicerie Alaoui,Fès-Meknès,Fès,"125 Avenue Zerktouni, Fès",Épicerie,34.01746,-4.98335,09:00,17:00,3
+258,Restaurant Naciri,Oriental,Oujda,"168 Avenue Mohammed V, Oujda",Restaurant,34.65911,-1.85985,08:00,12:00,5
+259,Supermarché Naciri,Casablanca-Settat,Casablanca,"76 Avenue Zerktouni, Casablanca",Supermarché,33.59534,-7.58411,09:00,17:00,1
+260,Supermarché Lahlou,Casablanca-Settat,Casablanca,"15 Rue Ibn Sina, Casablanca",Supermarché,33.59035,-7.55982,08:00,18:00,1
+261,Restaurant El Idrissi,Casablanca-Settat,El Jadida,"85 Rue Allal Ben Abdellah, El Jadida",Restaurant,33.18928,-8.56057,14:00,18:00,1
+262,Restaurant Lahlou,Tanger-Tétouan-Al Hoceïma,Tanger,"64 Rue Ibn Sina, Tanger",Restaurant,35.72565,-5.84899,08:00,12:00,2
+263,Restaurant Benkirane,Casablanca-Settat,Casablanca,"55 Rue Omar Ibn Al Khattab, Casablanca",Restaurant,33.49701,-7.64602,08:00,12:00,1
+264,Restaurant Bennani,Rabat-Salé-Kénitra,Rabat,"15 Avenue Al Qods, Rabat",Restaurant,34.03876,-6.81819,08:00,12:00,1
+265,Épicerie Cherkaoui,Tanger-Tétouan-Al Hoceïma,Tanger,"161 Avenue Moulay Youssef, Tanger",Épicerie,35.75165,-5.88042,08:00,18:00,2
+266,Épicerie Skalli,Marrakech-Safi,Marrakech,"152 Boulevard Al Massira, Marrakech",Épicerie,31.62464,-8.01943,08:00,12:00,4
+267,Supermarché Bennani,Tanger-Tétouan-Al Hoceïma,Tétouan,"159 Avenue Hassan II, Tétouan",Supermarché,35.52776,-5.35298,09:00,17:00,2
+268,Épicerie Slaoui,Casablanca-Settat,El Jadida,"122 Boulevard Hassan II, El Jadida",Épicerie,33.19866,-8.46885,09:00,17:00,1
+269,Épicerie Benjelloun,Marrakech-Safi,Marrakech,"3 Boulevard Al Qods, Marrakech",Épicerie,31.61516,-7.98587,14:00,18:00,4
+270,Restaurant Kettani,Souss-Massa,Agadir,"44 Boulevard Allal Ben Abdellah, Agadir",Restaurant,30.40763,-9.58099,14:00,18:00,4
+271,Supermarché Alaoui,Rabat-Salé-Kénitra,Rabat,"67 Rue Al Qods, Rabat",Supermarché,34.02444,-6.82547,08:00,18:00,1
+272,Supermarché Amrani,Fès-Meknès,Meknès,"27 Avenue Ibn Sina, Meknès",Supermarché,33.911,-5.55376,09:00,17:00,3
+273,Épicerie Zniber,Rabat-Salé-Kénitra,Rabat,"13 Boulevard Mohammed V, Rabat",Épicerie,34.08899,-6.87444,09:00,17:00,1
+274,Supermarché Kettani,Casablanca-Settat,Casablanca,"191 Rue Allal Ben Abdellah, Casablanca",Supermarché,33.5725,-7.57285,09:00,17:00,1
+275,Épicerie El Idrissi,Casablanca-Settat,El Jadida,"20 Avenue Al Qods, El Jadida",Épicerie,33.26506,-8.48231,08:00,12:00,1
+276,Épicerie Zniber,Fès-Meknès,Meknès,"18 Avenue Omar Ibn Al Khattab, Meknès",Épicerie,33.8686,-5.52048,14:00,18:00,3
+277,Épicerie Slaoui,Rabat-Salé-Kénitra,Rabat,"91 Rue des FAR, Rabat",Épicerie,33.97065,-6.83224,14:00,18:00,1
+278,Épicerie Cherkaoui,Souss-Massa,Agadir,"38 Rue Zerktouni, Agadir",Épicerie,30.41723,-9.63315,09:00,17:00,4
+279,Restaurant Chraibi,Fès-Meknès,Fès,"54 Rue Omar Ibn Al Khattab, Fès",Restaurant,33.98517,-4.97959,08:00,18:00,3
+280,Épicerie Raji,Rabat-Salé-Kénitra,Rabat,"120 Boulevard Zerktouni, Rabat",Épicerie,34.02134,-6.84164,08:00,12:00,1
+281,Épicerie Sebti,Rabat-Salé-Kénitra,Rabat,"88 Boulevard Mohammed V, Rabat",Épicerie,33.99749,-6.85608,08:00,18:00,1
+282,Épicerie El Idrissi,Casablanca-Settat,Casablanca,"72 Boulevard Ibn Sina, Casablanca",Épicerie,33.51447,-7.59864,14:00,18:00,1
+283,Supermarché Bennani,Marrakech-Safi,Marrakech,"177 Rue Allal Ben Abdellah, Marrakech",Supermarché,31.68158,-8.00181,08:00,12:00,4
+284,Épicerie Slaoui,Tanger-Tétouan-Al Hoceïma,Tanger,"179 Rue Ibn Battouta, Tanger",Épicerie,35.74337,-5.80733,14:00,18:00,2
+285,Restaurant Chraibi,Fès-Meknès,Fès,"9 Rue Al Qods, Fès",Restaurant,33.98397,-5.04284,08:00,18:00,3
+286,Épicerie Alaoui,Casablanca-Settat,Casablanca,"119 Boulevard Ibn Battouta, Casablanca",Épicerie,33.60005,-7.6196,09:00,17:00,1
+287,Épicerie Skalli,Tanger-Tétouan-Al Hoceïma,Tétouan,"135 Avenue Ibn Sina, Tétouan",Épicerie,35.55664,-5.37826,09:00,17:00,2
+288,Épicerie Mansouri,Marrakech-Safi,Marrakech,"161 Avenue Mohammed V, Marrakech",Épicerie,31.6622,-7.93269,08:00,18:00,4
+289,Restaurant Haddad,Rabat-Salé-Kénitra,Kénitra,"166 Avenue Zerktouni, Kénitra",Restaurant,34.239,-6.54857,08:00,12:00,1
+290,Épicerie Kettani,Casablanca-Settat,Casablanca,"97 Boulevard Ibn Sina, Casablanca",Épicerie,33.55687,-7.63903,08:00,12:00,1
+291,Épicerie Guessous,Marrakech-Safi,Marrakech,"78 Rue Allal Ben Abdellah, Marrakech",Épicerie,31.63984,-7.94056,14:00,18:00,4
+292,Restaurant Naciri,Fès-Meknès,Meknès,"18 Avenue Abdelmoumen, Meknès",Restaurant,33.9113,-5.50682,08:00,18:00,3
+293,Épicerie Benali,Rabat-Salé-Kénitra,Rabat,"93 Boulevard Ibn Battouta, Rabat",Épicerie,34.04395,-6.87682,14:00,18:00,1
+294,Épicerie Alaoui,Casablanca-Settat,Casablanca,"11 Avenue Moulay Youssef, Casablanca",Épicerie,33.57041,-7.66544,08:00,12:00,1
+295,Supermarché Benali,Rabat-Salé-Kénitra,Rabat,"77 Boulevard Allal Ben Abdellah, Rabat",Supermarché,34.03676,-6.84377,14:00,18:00,1
+296,Supermarché Amrani,Rabat-Salé-Kénitra,Rabat,"11 Avenue Al Massira, Rabat",Supermarché,34.04327,-6.80793,09:00,17:00,1
+297,Restaurant Berrada,Tanger-Tétouan-Al Hoceïma,Tanger,"71 Avenue des FAR, Tanger",Restaurant,35.76552,-5.78626,08:00,18:00,2
+298,Épicerie Slaoui,Rabat-Salé-Kénitra,Rabat,"56 Avenue Mohammed V, Rabat",Épicerie,34.01662,-6.86772,14:00,18:00,1
+299,Épicerie Amrani,Rabat-Salé-Kénitra,Rabat,"77 Avenue Al Qods, Rabat",Épicerie,33.97754,-6.78904,09:00,17:00,1
+300,Épicerie Benali,Marrakech-Safi,Marrakech,"59 Rue Moulay Youssef, Marrakech",Épicerie,31.64748,-8.04794,14:00,18:00,4
+301,Supermarché Raji,Casablanca-Settat,Casablanca,"131 Rue Moulay Youssef, Casablanca",Supermarché,33.57437,-7.60084,14:00,18:00,1
+302,Restaurant Fassi,Rabat-Salé-Kénitra,Rabat,"19 Avenue Al Qods, Rabat",Restaurant,34.00849,-6.85412,14:00,18:00,1
+303,Épicerie Raji,Souss-Massa,Agadir,"144 Boulevard Omar Ibn Al Khattab, Agadir",Épicerie,30.46613,-9.56353,09:00,17:00,4
+304,Restaurant Cherkaoui,Casablanca-Settat,Casablanca,"49 Boulevard Allal Ben Abdellah, Casablanca",Restaurant,33.53026,-7.55085,14:00,18:00,1
+305,Épicerie Raji,Rabat-Salé-Kénitra,Rabat,"75 Boulevard Ibn Sina, Rabat",Épicerie,34.07022,-6.81297,08:00,12:00,1
+306,Épicerie Benkirane,Casablanca-Settat,Casablanca,"15 Boulevard Al Qods, Casablanca",Épicerie,33.57243,-7.63032,09:00,17:00,1
+307,Supermarché Bennani,Casablanca-Settat,Casablanca,"116 Rue Al Qods, Casablanca",Supermarché,33.58263,-7.56392,09:00,17:00,1
+308,Restaurant Zniber,Fès-Meknès,Fès,"40 Avenue Moulay Youssef, Fès",Restaurant,34.02125,-4.98503,14:00,18:00,3
+309,Supermarché Ouazzani,Casablanca-Settat,Casablanca,"154 Boulevard Al Massira, Casablanca",Supermarché,33.52309,-7.63994,08:00,18:00,1
+310,Supermarché Zniber,Rabat-Salé-Kénitra,Rabat,"23 Avenue Ibn Battouta, Rabat",Supermarché,34.01671,-6.90361,08:00,18:00,1
+311,Grossiste Naciri Distribution,Casablanca-Settat,El Jadida,"32 Avenue Allal Ben Abdellah, El Jadida",Grossiste,33.24164,-8.46956,09:00,17:00,1
+312,Épicerie Benjelloun,Rabat-Salé-Kénitra,Kénitra,"64 Avenue Ibn Sina, Kénitra",Épicerie,34.28129,-6.5856,14:00,18:00,1
+313,Épicerie Lahlou,Casablanca-Settat,Casablanca,"99 Boulevard Allal Ben Abdellah, Casablanca",Épicerie,33.56716,-7.62836,08:00,12:00,1
+314,Épicerie Raji,Rabat-Salé-Kénitra,Rabat,"5 Boulevard Ibn Sina, Rabat",Épicerie,33.95512,-6.84785,09:00,17:00,1
+315,Restaurant Kettani,Fès-Meknès,Fès,"154 Boulevard Moulay Youssef, Fès",Restaurant,33.98685,-4.98938,14:00,18:00,3
+316,Épicerie Raji,Fès-Meknès,Meknès,"18 Boulevard des FAR, Meknès",Épicerie,33.95506,-5.54979,14:00,18:00,3
+317,Épicerie Chraibi,Oriental,Nador,"85 Boulevard Omar Ibn Al Khattab, Nador",Épicerie,35.13532,-2.98006,08:00,18:00,5
+318,Épicerie Benkirane,Casablanca-Settat,Casablanca,"152 Rue Al Qods, Casablanca",Épicerie,33.61591,-7.53323,09:00,17:00,1
+319,Épicerie Berrada,Casablanca-Settat,Casablanca,"57 Rue Allal Ben Abdellah, Casablanca",Épicerie,33.54508,-7.55967,08:00,18:00,1
+320,Épicerie Skalli,Tanger-Tétouan-Al Hoceïma,Tanger,"21 Rue des FAR, Tanger",Épicerie,35.75403,-5.84406,08:00,18:00,2
+321,Supermarché El Fassi,Fès-Meknès,Meknès,"100 Avenue Al Massira, Meknès",Supermarché,33.91226,-5.55615,14:00,18:00,3
+322,Supermarché Berrada,Rabat-Salé-Kénitra,Kénitra,"154 Avenue Al Qods, Kénitra",Supermarché,34.23639,-6.56942,08:00,12:00,1
+323,Épicerie Fassi,Casablanca-Settat,Casablanca,"38 Rue Hassan II, Casablanca",Épicerie,33.62087,-7.62369,09:00,17:00,1
+324,Restaurant Raji,Marrakech-Safi,Marrakech,"5 Boulevard Allal Ben Abdellah, Marrakech",Restaurant,31.63177,-7.97142,08:00,18:00,4
+325,Supermarché Guessous,Casablanca-Settat,Casablanca,"131 Boulevard Ibn Battouta, Casablanca",Supermarché,33.58693,-7.62972,14:00,18:00,1
+326,Épicerie Lahlou,Souss-Massa,Agadir,"64 Avenue Zerktouni, Agadir",Épicerie,30.41977,-9.60022,08:00,18:00,4
+327,Restaurant Lahlou,Rabat-Salé-Kénitra,Kénitra,"7 Boulevard Moulay Youssef, Kénitra",Restaurant,34.28076,-6.61526,08:00,18:00,1
+328,Restaurant Chraibi,Tanger-Tétouan-Al Hoceïma,Tanger,"74 Avenue des FAR, Tanger",Restaurant,35.80686,-5.86754,08:00,12:00,2
+329,Épicerie Benali,Casablanca-Settat,Casablanca,"3 Avenue Abdelmoumen, Casablanca",Épicerie,33.56916,-7.54043,08:00,18:00,1
+330,Épicerie Mansouri,Marrakech-Safi,Marrakech,"145 Avenue Hassan II, Marrakech",Épicerie,31.68139,-7.97932,09:00,17:00,4
+331,Épicerie Fassi,Tanger-Tétouan-Al Hoceïma,Tanger,"149 Boulevard Zerktouni, Tanger",Épicerie,35.74115,-5.82778,08:00,18:00,2
+332,Épicerie El Fassi,Oriental,Nador,"116 Avenue Hassan II, Nador",Épicerie,35.19102,-2.99384,14:00,18:00,5
+333,Supermarché Tazi,Rabat-Salé-Kénitra,Rabat,"52 Boulevard Ibn Battouta, Rabat",Supermarché,34.03557,-6.85951,09:00,17:00,1
+334,Épicerie Zniber,Fès-Meknès,Meknès,"54 Avenue Abdelmoumen, Meknès",Épicerie,33.86144,-5.53346,08:00,12:00,3
+335,Épicerie Benjelloun,Rabat-Salé-Kénitra,Rabat,"33 Rue Mohammed V, Rabat",Épicerie,34.02731,-6.83578,08:00,12:00,1
+336,Épicerie Zniber,Casablanca-Settat,Casablanca,"47 Avenue Allal Ben Abdellah, Casablanca",Épicerie,33.57332,-7.65442,14:00,18:00,1
+337,Épicerie Alaoui,Rabat-Salé-Kénitra,Rabat,"196 Boulevard Abdelmoumen, Rabat",Épicerie,33.9953,-6.83539,14:00,18:00,1
+338,Épicerie Skalli,Casablanca-Settat,Casablanca,"145 Boulevard Moulay Youssef, Casablanca",Épicerie,33.58384,-7.5788,14:00,18:00,1
+339,Épicerie Zniber,Rabat-Salé-Kénitra,Rabat,"198 Rue des FAR, Rabat",Épicerie,34.02529,-6.80309,08:00,12:00,1
+340,Grossiste Berrada Distribution,Souss-Massa,Agadir,"28 Avenue Ibn Sina, Agadir",Grossiste,30.42562,-9.61776,14:00,18:00,4
+341,Restaurant El Fassi,Casablanca-Settat,Casablanca,"120 Boulevard Mohammed V, Casablanca",Restaurant,33.57104,-7.65706,08:00,12:00,1
+342,Épicerie Mansouri,Casablanca-Settat,Casablanca,"120 Rue Mohammed V, Casablanca",Épicerie,33.5704,-7.6197,08:00,12:00,1
+343,Épicerie Amrani,Casablanca-Settat,Casablanca,"84 Avenue Al Massira, Casablanca",Épicerie,33.56207,-7.62271,09:00,17:00,1
+344,Épicerie Benali,Casablanca-Settat,Casablanca,"78 Boulevard Allal Ben Abdellah, Casablanca",Épicerie,33.5773,-7.5677,14:00,18:00,1
+345,Supermarché Tazi,Fès-Meknès,Meknès,"199 Boulevard Allal Ben Abdellah, Meknès",Supermarché,33.87418,-5.6288,14:00,18:00,3
+346,Grossiste Skalli Distribution,Tanger-Tétouan-Al Hoceïma,Tétouan,"115 Boulevard Zerktouni, Tétouan",Grossiste,35.6582,-5.38185,08:00,18:00,2
+347,Supermarché Ouazzani,Casablanca-Settat,Casablanca,"82 Rue Hassan II, Casablanca",Supermarché,33.53082,-7.54703,08:00,18:00,1
+348,Épicerie El Fassi,Oriental,Oujda,"5 Avenue Omar Ibn Al Khattab, Oujda",Épicerie,34.66386,-1.90838,09:00,17:00,5
+349,Épicerie Cherkaoui,Oriental,Oujda,"47 Rue Ibn Sina, Oujda",Épicerie,34.66623,-1.88171,08:00,18:00,5
+350,Supermarché Bennani,Casablanca-Settat,El Jadida,"120 Rue Al Massira, El Jadida",Supermarché,33.29281,-8.54995,08:00,12:00,1
+351,Supermarché Haddad,Tanger-Tétouan-Al Hoceïma,Tanger,"23 Rue Al Massira, Tanger",Supermarché,35.7199,-5.88206,08:00,18:00,2
+352,Épicerie Skalli,Rabat-Salé-Kénitra,Rabat,"166 Boulevard Allal Ben Abdellah, Rabat",Épicerie,34.03368,-6.79848,09:00,17:00,1
+353,Restaurant Alaoui,Tanger-Tétouan-Al Hoceïma,Tanger,"17 Rue Ibn Sina, Tanger",Restaurant,35.76695,-5.83096,08:00,18:00,2
+354,Épicerie Kettani,Fès-Meknès,Meknès,"93 Avenue Ibn Sina, Meknès",Épicerie,33.90351,-5.5442,08:00,18:00,3
+355,Épicerie Mansouri,Oriental,Oujda,"71 Rue Moulay Youssef, Oujda",Épicerie,34.71849,-1.94214,14:00,18:00,5
+356,Supermarché Alaoui,Fès-Meknès,Fès,"139 Rue Zerktouni, Fès",Supermarché,34.06957,-4.99728,08:00,18:00,3
+357,Épicerie Skalli,Rabat-Salé-Kénitra,Rabat,"130 Boulevard Moulay Youssef, Rabat",Épicerie,34.00737,-6.87598,08:00,12:00,1
+358,Supermarché Naciri,Oriental,Oujda,"105 Boulevard Allal Ben Abdellah, Oujda",Supermarché,34.68722,-1.87299,08:00,12:00,5
+359,Épicerie Berrada,Fès-Meknès,Meknès,"113 Rue Zerktouni, Meknès",Épicerie,33.83758,-5.46547,14:00,18:00,3
+360,Grossiste Berrada Distribution,Tanger-Tétouan-Al Hoceïma,Tanger,"25 Avenue Hassan II, Tanger",Grossiste,35.76247,-5.81948,14:00,18:00,2
+361,Épicerie Alaoui,Souss-Massa,Agadir,"46 Avenue Moulay Youssef, Agadir",Épicerie,30.40398,-9.61715,08:00,12:00,4
+362,Épicerie Chraibi,Tanger-Tétouan-Al Hoceïma,Tanger,"188 Rue Abdelmoumen, Tanger",Épicerie,35.75391,-5.91001,14:00,18:00,2
+363,Supermarché Guessous,Fès-Meknès,Fès,"66 Boulevard des FAR, Fès",Supermarché,33.98254,-5.05083,08:00,12:00,3
+364,Supermarché Zniber,Fès-Meknès,Fès,"194 Rue Ibn Battouta, Fès",Supermarché,34.04525,-4.95365,08:00,18:00,3
+365,Épicerie Tazi,Oriental,Oujda,"13 Boulevard Al Qods, Oujda",Épicerie,34.6305,-1.93948,08:00,12:00,5
+366,Restaurant Benjelloun,Casablanca-Settat,El Jadida,"96 Avenue Hassan II, El Jadida",Restaurant,33.23605,-8.51183,09:00,17:00,1
+367,Épicerie Tazi,Tanger-Tétouan-Al Hoceïma,Tanger,"160 Boulevard Ibn Battouta, Tanger",Épicerie,35.7227,-5.81434,08:00,18:00,2
+368,Épicerie Skalli,Rabat-Salé-Kénitra,Rabat,"146 Boulevard Abdelmoumen, Rabat",Épicerie,33.99541,-6.79713,14:00,18:00,1
+369,Épicerie Bennani,Tanger-Tétouan-Al Hoceïma,Tanger,"85 Boulevard Ibn Sina, Tanger",Épicerie,35.79414,-5.83999,14:00,18:00,2
+370,Supermarché Zniber,Casablanca-Settat,Casablanca,"159 Avenue Zerktouni, Casablanca",Supermarché,33.59074,-7.60194,14:00,18:00,1
+371,Supermarché Haddad,Rabat-Salé-Kénitra,Rabat,"126 Rue Al Qods, Rabat",Supermarché,34.05538,-6.83945,08:00,18:00,1
+372,Épicerie Zniber,Casablanca-Settat,Casablanca,"95 Rue Ibn Battouta, Casablanca",Épicerie,33.61989,-7.60863,09:00,17:00,1
+373,Épicerie Skalli,Tanger-Tétouan-Al Hoceïma,Tanger,"13 Boulevard Al Massira, Tanger",Épicerie,35.73631,-5.85121,08:00,18:00,2
+374,Épicerie Lahlou,Casablanca-Settat,Casablanca,"45 Rue Hassan II, Casablanca",Épicerie,33.61807,-7.57744,14:00,18:00,1
+375,Grossiste Fassi Distribution,Rabat-Salé-Kénitra,Rabat,"25 Boulevard Ibn Battouta, Rabat",Grossiste,33.97693,-6.83604,08:00,18:00,1
+376,Restaurant Chraibi,Oriental,Nador,"117 Rue Abdelmoumen, Nador",Restaurant,35.19048,-2.86955,14:00,18:00,5
+377,Grossiste Ouazzani Distribution,Rabat-Salé-Kénitra,Rabat,"120 Avenue Ibn Battouta, Rabat",Grossiste,34.0061,-6.82843,08:00,12:00,1
+378,Restaurant Skalli,Marrakech-Safi,Marrakech,"82 Avenue Omar Ibn Al Khattab, Marrakech",Restaurant,31.60159,-7.94657,14:00,18:00,4
+379,Grossiste Kettani Distribution,Rabat-Salé-Kénitra,Kénitra,"105 Boulevard des FAR, Kénitra",Grossiste,34.27943,-6.61234,08:00,18:00,1
+380,Restaurant El Idrissi,Marrakech-Safi,Marrakech,"168 Rue Mohammed V, Marrakech",Restaurant,31.65785,-7.96535,08:00,12:00,4
+381,Restaurant Lahlou,Casablanca-Settat,Casablanca,"96 Avenue Omar Ibn Al Khattab, Casablanca",Restaurant,33.60056,-7.61149,08:00,18:00,1
+382,Grossiste El Fassi Distribution,Rabat-Salé-Kénitra,Rabat,"54 Boulevard Omar Ibn Al Khattab, Rabat",Grossiste,34.02735,-6.82974,08:00,12:00,1
+383,Restaurant Raji,Marrakech-Safi,Marrakech,"161 Boulevard Ibn Battouta, Marrakech",Restaurant,31.63346,-7.96044,08:00,18:00,4
+384,Restaurant Slaoui,Fès-Meknès,Fès,"132 Avenue Zerktouni, Fès",Restaurant,34.04891,-4.9988,08:00,18:00,3
+385,Épicerie Lahlou,Casablanca-Settat,Casablanca,"149 Rue Al Qods, Casablanca",Épicerie,33.58221,-7.51758,08:00,12:00,1
+386,Épicerie Bennani,Tanger-Tétouan-Al Hoceïma,Tanger,"114 Avenue Zerktouni, Tanger",Épicerie,35.77574,-5.79116,14:00,18:00,2
+387,Épicerie Tazi,Fès-Meknès,Fès,"148 Rue des FAR, Fès",Épicerie,34.03922,-4.96498,08:00,12:00,3
+388,Restaurant Bennani,Rabat-Salé-Kénitra,Rabat,"162 Boulevard Ibn Battouta, Rabat",Restaurant,34.04618,-6.81867,14:00,18:00,1
+389,Épicerie Slaoui,Marrakech-Safi,Marrakech,"70 Rue Al Qods, Marrakech",Épicerie,31.58068,-7.9282,08:00,18:00,4
+390,Restaurant Raji,Casablanca-Settat,Casablanca,"18 Rue des FAR, Casablanca",Restaurant,33.56916,-7.63291,08:00,12:00,1
+391,Grossiste Benkirane Distribution,Rabat-Salé-Kénitra,Rabat,"119 Avenue Omar Ibn Al Khattab, Rabat",Grossiste,33.97938,-6.80049,08:00,12:00,1
+392,Restaurant Naciri,Oriental,Nador,"33 Boulevard Al Qods, Nador",Restaurant,35.1764,-2.96324,09:00,17:00,5
+393,Épicerie Berrada,Rabat-Salé-Kénitra,Rabat,"84 Avenue Moulay Youssef, Rabat",Épicerie,34.07016,-6.85853,09:00,17:00,1
+394,Grossiste Skalli Distribution,Marrakech-Safi,Marrakech,"110 Avenue Al Massira, Marrakech",Grossiste,31.61528,-7.96426,08:00,12:00,4
+395,Grossiste El Fassi Distribution,Tanger-Tétouan-Al Hoceïma,Tanger,"34 Avenue Ibn Sina, Tanger",Grossiste,35.76332,-5.797,09:00,17:00,2
+396,Restaurant Benkirane,Rabat-Salé-Kénitra,Rabat,"103 Boulevard Hassan II, Rabat",Restaurant,34.04359,-6.87621,09:00,17:00,1
+397,Restaurant Benjelloun,Rabat-Salé-Kénitra,Kénitra,"62 Rue Ibn Battouta, Kénitra",Restaurant,34.19897,-6.59558,08:00,12:00,1
+398,Épicerie Benkirane,Rabat-Salé-Kénitra,Rabat,"140 Rue Allal Ben Abdellah, Rabat",Épicerie,34.00524,-6.83867,09:00,17:00,1
+399,Épicerie Berrada,Rabat-Salé-Kénitra,Rabat,"144 Boulevard Moulay Youssef, Rabat",Épicerie,34.03184,-6.84719,08:00,12:00,1
+400,Supermarché Ouazzani,Rabat-Salé-Kénitra,Kénitra,"54 Boulevard des FAR, Kénitra",Supermarché,34.17409,-6.55458,08:00,18:00,1
+401,Restaurant Benkirane,Oriental,Oujda,"129 Rue des FAR, Oujda",Restaurant,34.6521,-1.80552,08:00,18:00,5
+402,Épicerie Amrani,Souss-Massa,Agadir,"4 Boulevard Abdelmoumen, Agadir",Épicerie,30.46083,-9.58552,09:00,17:00,4
+403,Grossiste Naciri Distribution,Casablanca-Settat,Casablanca,"113 Avenue Mohammed V, Casablanca",Grossiste,33.60319,-7.61186,08:00,18:00,1
+404,Grossiste Skalli Distribution,Casablanca-Settat,Casablanca,"175 Rue Ibn Sina, Casablanca",Grossiste,33.58433,-7.6287,09:00,17:00,1
+405,Épicerie Lahlou,Marrakech-Safi,Marrakech,"141 Boulevard Zerktouni, Marrakech",Épicerie,31.65597,-7.99086,08:00,18:00,4
+406,Épicerie Chraibi,Casablanca-Settat,Casablanca,"101 Avenue Ibn Sina, Casablanca",Épicerie,33.57955,-7.61801,08:00,12:00,1
+407,Supermarché Zniber,Rabat-Salé-Kénitra,Rabat,"119 Boulevard Allal Ben Abdellah, Rabat",Supermarché,34.03756,-6.82757,09:00,17:00,1
+408,Restaurant Skalli,Oriental,Oujda,"154 Boulevard Abdelmoumen, Oujda",Restaurant,34.67193,-1.89504,14:00,18:00,5
+409,Épicerie Amrani,Rabat-Salé-Kénitra,Rabat,"144 Boulevard des FAR, Rabat",Épicerie,34.02437,-6.8555,08:00,12:00,1
+410,Supermarché Naciri,Casablanca-Settat,Casablanca,"195 Boulevard Abdelmoumen, Casablanca",Supermarché,33.55413,-7.53025,08:00,18:00,1
+411,Grossiste Benali Distribution,Casablanca-Settat,Casablanca,"178 Boulevard Al Qods, Casablanca",Grossiste,33.611,-7.61186,09:00,17:00,1
+412,Épicerie Alaoui,Tanger-Tétouan-Al Hoceïma,Tanger,"142 Boulevard Allal Ben Abdellah, Tanger",Épicerie,35.80515,-5.83758,09:00,17:00,2
+413,Restaurant Guessous,Marrakech-Safi,Marrakech,"24 Boulevard Al Qods, Marrakech",Restaurant,31.6709,-7.96193,09:00,17:00,4
+414,Épicerie Kettani,Fès-Meknès,Meknès,"86 Boulevard Mohammed V, Meknès",Épicerie,33.88126,-5.52054,08:00,18:00,3
+415,Épicerie Mansouri,Casablanca-Settat,Casablanca,"95 Rue Ibn Sina, Casablanca",Épicerie,33.54449,-7.55147,08:00,12:00,1
+416,Supermarché Benali,Casablanca-Settat,Casablanca,"193 Avenue Hassan II, Casablanca",Supermarché,33.61141,-7.57695,08:00,18:00,1
+417,Épicerie Haddad,Fès-Meknès,Fès,"73 Rue Abdelmoumen, Fès",Épicerie,34.04942,-4.96877,08:00,18:00,3
+418,Épicerie Ouazzani,Tanger-Tétouan-Al Hoceïma,Tanger,"58 Avenue Allal Ben Abdellah, Tanger",Épicerie,35.76936,-5.85395,08:00,18:00,2
+419,Grossiste Haddad Distribution,Fès-Meknès,Fès,"35 Boulevard Moulay Youssef, Fès",Grossiste,34.01409,-4.97276,08:00,18:00,3
+420,Épicerie El Idrissi,Tanger-Tétouan-Al Hoceïma,Tétouan,"87 Avenue des FAR, Tétouan",Épicerie,35.59127,-5.34126,08:00,18:00,2
+421,Épicerie Mansouri,Marrakech-Safi,Marrakech,"20 Boulevard Moulay Youssef, Marrakech",Épicerie,31.59694,-7.93571,14:00,18:00,4
+422,Épicerie Haddad,Tanger-Tétouan-Al Hoceïma,Tanger,"46 Avenue Abdelmoumen, Tanger",Épicerie,35.77852,-5.88405,09:00,17:00,2
+423,Épicerie Lahlou,Casablanca-Settat,El Jadida,"35 Avenue Al Qods, El Jadida",Épicerie,33.27297,-8.52792,09:00,17:00,1
+424,Restaurant El Idrissi,Casablanca-Settat,Casablanca,"162 Avenue des FAR, Casablanca",Restaurant,33.62203,-7.56511,08:00,18:00,1
+425,Supermarché Guessous,Tanger-Tétouan-Al Hoceïma,Tétouan,"154 Boulevard Allal Ben Abdellah, Tétouan",Supermarché,35.59976,-5.44794,09:00,17:00,2
+426,Restaurant Sebti,Fès-Meknès,Fès,"141 Rue Abdelmoumen, Fès",Restaurant,33.99164,-4.98554,14:00,18:00,3
+427,Épicerie Zniber,Fès-Meknès,Fès,"190 Rue Moulay Youssef, Fès",Épicerie,34.03902,-4.96851,08:00,12:00,3
+428,Supermarché Cherkaoui,Tanger-Tétouan-Al Hoceïma,Tétouan,"164 Rue des FAR, Tétouan",Supermarché,35.64269,-5.38569,09:00,17:00,2
+429,Épicerie Kettani,Fès-Meknès,Fès,"164 Boulevard Al Massira, Fès",Épicerie,34.00704,-5.01321,09:00,17:00,3
+430,Supermarché Bennani,Tanger-Tétouan-Al Hoceïma,Tanger,"151 Boulevard Mohammed V, Tanger",Supermarché,35.75772,-5.86622,09:00,17:00,2
+431,Grossiste Skalli Distribution,Rabat-Salé-Kénitra,Rabat,"141 Avenue Ibn Battouta, Rabat",Grossiste,34.06331,-6.85725,14:00,18:00,1
+432,Épicerie Raji,Souss-Massa,Agadir,"9 Boulevard Moulay Youssef, Agadir",Épicerie,30.44631,-9.61288,14:00,18:00,4
+433,Épicerie Lahlou,Marrakech-Safi,Marrakech,"55 Avenue Omar Ibn Al Khattab, Marrakech",Épicerie,31.7039,-8.00159,09:00,17:00,4
+434,Épicerie Guessous,Casablanca-Settat,Casablanca,"199 Rue Ibn Battouta, Casablanca",Épicerie,33.55111,-7.61193,08:00,12:00,1
+435,Épicerie El Idrissi,Souss-Massa,Agadir,"126 Rue Al Qods, Agadir",Épicerie,30.39811,-9.60623,14:00,18:00,4
+436,Restaurant Berrada,Marrakech-Safi,Marrakech,"160 Rue Mohammed V, Marrakech",Restaurant,31.66622,-7.98959,08:00,12:00,4
+437,Restaurant Berrada,Tanger-Tétouan-Al Hoceïma,Tanger,"2 Avenue Mohammed V, Tanger",Restaurant,35.72362,-5.77778,08:00,18:00,2
+438,Épicerie Zniber,Casablanca-Settat,Casablanca,"186 Rue Mohammed V, Casablanca",Épicerie,33.5672,-7.60163,08:00,18:00,1
+439,Restaurant Tazi,Tanger-Tétouan-Al Hoceïma,Tanger,"52 Boulevard Abdelmoumen, Tanger",Restaurant,35.75753,-5.82368,08:00,12:00,2
+440,Grossiste Chraibi Distribution,Casablanca-Settat,Casablanca,"50 Avenue Omar Ibn Al Khattab, Casablanca",Grossiste,33.60418,-7.60711,09:00,17:00,1
+441,Épicerie Kettani,Casablanca-Settat,Casablanca,"159 Rue Abdelmoumen, Casablanca",Épicerie,33.59153,-7.60749,08:00,12:00,1
+442,Grossiste Lahlou Distribution,Tanger-Tétouan-Al Hoceïma,Tanger,"173 Boulevard Moulay Youssef, Tanger",Grossiste,35.77321,-5.88513,09:00,17:00,2
+443,Supermarché El Fassi,Casablanca-Settat,Casablanca,"78 Boulevard Abdelmoumen, Casablanca",Supermarché,33.56103,-7.63694,08:00,12:00,1
+444,Grossiste El Fassi Distribution,Rabat-Salé-Kénitra,Rabat,"104 Boulevard Allal Ben Abdellah, Rabat",Grossiste,34.05735,-6.87781,08:00,18:00,1
+445,Restaurant Lahlou,Souss-Massa,Agadir,"148 Rue Abdelmoumen, Agadir",Restaurant,30.54857,-9.59259,08:00,12:00,4
+446,Supermarché Mansouri,Rabat-Salé-Kénitra,Rabat,"103 Avenue Al Massira, Rabat",Supermarché,34.04164,-6.80931,14:00,18:00,1
+447,Restaurant Berrada,Casablanca-Settat,El Jadida,"106 Rue Abdelmoumen, El Jadida",Restaurant,33.23459,-8.5543,14:00,18:00,1
+448,Restaurant Berrada,Rabat-Salé-Kénitra,Kénitra,"150 Avenue Abdelmoumen, Kénitra",Restaurant,34.22206,-6.59667,08:00,12:00,1
+449,Épicerie Kettani,Marrakech-Safi,Marrakech,"162 Rue Mohammed V, Marrakech",Épicerie,31.61038,-8.02211,08:00,18:00,4
+450,Épicerie Lahlou,Casablanca-Settat,El Jadida,"51 Rue Moulay Youssef, El Jadida",Épicerie,33.22519,-8.50863,08:00,12:00,1
+451,Restaurant Bennani,Fès-Meknès,Meknès,"106 Avenue Mohammed V, Meknès",Restaurant,33.87746,-5.51503,08:00,18:00,3
+452,Restaurant Fassi,Rabat-Salé-Kénitra,Rabat,"183 Boulevard Al Qods, Rabat",Restaurant,34.02042,-6.85501,14:00,18:00,1
+453,Supermarché Slaoui,Oriental,Oujda,"2 Avenue des FAR, Oujda",Supermarché,34.73474,-1.91003,14:00,18:00,5
+454,Épicerie Fassi,Casablanca-Settat,Casablanca,"149 Rue Omar Ibn Al Khattab, Casablanca",Épicerie,33.61052,-7.54614,08:00,18:00,1
+455,Épicerie Amrani,Souss-Massa,Agadir,"193 Avenue Allal Ben Abdellah, Agadir",Épicerie,30.42304,-9.58436,09:00,17:00,4
+456,Épicerie Zniber,Fès-Meknès,Fès,"105 Rue Moulay Youssef, Fès",Épicerie,33.99685,-5.0231,09:00,17:00,3
+457,Épicerie Alaoui,Casablanca-Settat,Casablanca,"6 Rue Moulay Youssef, Casablanca",Épicerie,33.61322,-7.58503,08:00,12:00,1
+458,Supermarché Fassi,Rabat-Salé-Kénitra,Rabat,"102 Boulevard Moulay Youssef, Rabat",Supermarché,34.01943,-6.86643,08:00,18:00,1
+459,Supermarché Tazi,Tanger-Tétouan-Al Hoceïma,Tétouan,"195 Boulevard Allal Ben Abdellah, Tétouan",Supermarché,35.5267,-5.35579,09:00,17:00,2
+460,Épicerie Slaoui,Rabat-Salé-Kénitra,Rabat,"185 Avenue Al Qods, Rabat",Épicerie,34.04227,-6.82614,08:00,18:00,1
+461,Épicerie Slaoui,Casablanca-Settat,Casablanca,"20 Rue Moulay Youssef, Casablanca",Épicerie,33.60387,-7.63081,09:00,17:00,1
+462,Épicerie Naciri,Casablanca-Settat,Casablanca,"54 Avenue Mohammed V, Casablanca",Épicerie,33.50032,-7.58455,08:00,18:00,1
+463,Grossiste Fassi Distribution,Fès-Meknès,Fès,"50 Avenue Al Qods, Fès",Grossiste,34.00836,-5.00383,08:00,18:00,3
+464,Épicerie Zniber,Fès-Meknès,Meknès,"196 Boulevard Omar Ibn Al Khattab, Meknès",Épicerie,33.89019,-5.53096,09:00,17:00,3
+465,Épicerie Kettani,Oriental,Oujda,"1 Avenue Al Massira, Oujda",Épicerie,34.70344,-1.88366,09:00,17:00,5
+466,Supermarché El Fassi,Tanger-Tétouan-Al Hoceïma,Tanger,"54 Rue Zerktouni, Tanger",Supermarché,35.74403,-5.81968,08:00,18:00,2
+467,Épicerie Bennani,Casablanca-Settat,Casablanca,"25 Avenue Hassan II, Casablanca",Épicerie,33.54814,-7.5989,08:00,12:00,1
+468,Épicerie Naciri,Casablanca-Settat,Casablanca,"100 Avenue Al Massira, Casablanca",Épicerie,33.59492,-7.5618,08:00,12:00,1
+469,Supermarché Tazi,Fès-Meknès,Fès,"21 Boulevard des FAR, Fès",Supermarché,34.01905,-5.02649,09:00,17:00,3
+470,Supermarché Haddad,Oriental,Nador,"53 Boulevard Al Massira, Nador",Supermarché,35.18436,-2.97312,14:00,18:00,5
+471,Supermarché El Fassi,Oriental,Oujda,"185 Rue Al Qods, Oujda",Supermarché,34.64805,-2.00446,08:00,12:00,5
+472,Épicerie El Idrissi,Tanger-Tétouan-Al Hoceïma,Tanger,"4 Rue Allal Ben Abdellah, Tanger",Épicerie,35.71893,-5.8361,09:00,17:00,2
+473,Épicerie Bennani,Marrakech-Safi,Marrakech,"17 Avenue Al Massira, Marrakech",Épicerie,31.65216,-8.00575,08:00,18:00,4
+474,Restaurant Benkirane,Tanger-Tétouan-Al Hoceïma,Tanger,"20 Boulevard Ibn Battouta, Tanger",Restaurant,35.76708,-5.82207,08:00,12:00,2
+475,Grossiste Benali Distribution,Marrakech-Safi,Marrakech,"192 Rue Allal Ben Abdellah, Marrakech",Grossiste,31.65717,-8.04024,08:00,12:00,4
+476,Épicerie Sebti,Fès-Meknès,Fès,"66 Rue Allal Ben Abdellah, Fès",Épicerie,34.01712,-5.01972,09:00,17:00,3
+477,Supermarché Benjelloun,Souss-Massa,Agadir,"102 Avenue Ibn Sina, Agadir",Supermarché,30.40395,-9.58399,08:00,12:00,4
+478,Épicerie Berrada,Fès-Meknès,Fès,"195 Boulevard Ibn Sina, Fès",Épicerie,34.07392,-5.0312,08:00,12:00,3
+479,Supermarché El Fassi,Tanger-Tétouan-Al Hoceïma,Tétouan,"45 Avenue Allal Ben Abdellah, Tétouan",Supermarché,35.53281,-5.35612,08:00,12:00,2
+480,Épicerie El Fassi,Tanger-Tétouan-Al Hoceïma,Tanger,"197 Avenue Mohammed V, Tanger",Épicerie,35.79704,-5.85071,08:00,12:00,2
+481,Épicerie Berrada,Casablanca-Settat,Casablanca,"25 Rue Allal Ben Abdellah, Casablanca",Épicerie,33.61272,-7.59078,08:00,18:00,1
+482,Épicerie Benali,Rabat-Salé-Kénitra,Rabat,"63 Boulevard Abdelmoumen, Rabat",Épicerie,34.0467,-6.82375,08:00,12:00,1
+483,Épicerie Bennani,Fès-Meknès,Fès,"28 Boulevard Al Qods, Fès",Épicerie,34.01247,-4.97172,14:00,18:00,3
+484,Épicerie Alaoui,Fès-Meknès,Fès,"62 Avenue Zerktouni, Fès",Épicerie,34.0086,-4.99753,14:00,18:00,3
+485,Restaurant Guessous,Marrakech-Safi,Marrakech,"34 Boulevard Mohammed V, Marrakech",Restaurant,31.6232,-8.00552,14:00,18:00,4
+486,Grossiste Haddad Distribution,Souss-Massa,Agadir,"14 Rue Hassan II, Agadir",Grossiste,30.38895,-9.61184,14:00,18:00,4
+487,Épicerie Kettani,Rabat-Salé-Kénitra,Rabat,"13 Avenue Allal Ben Abdellah, Rabat",Épicerie,33.99205,-6.82249,09:00,17:00,1
+488,Épicerie Chraibi,Souss-Massa,Agadir,"25 Boulevard Abdelmoumen, Agadir",Épicerie,30.44714,-9.62874,08:00,18:00,4
+489,Supermarché El Fassi,Souss-Massa,Agadir,"144 Avenue Ibn Battouta, Agadir",Supermarché,30.44728,-9.60344,08:00,12:00,4
+490,Grossiste Naciri Distribution,Tanger-Tétouan-Al Hoceïma,Tanger,"70 Avenue Mohammed V, Tanger",Grossiste,35.72801,-5.84558,08:00,12:00,2
+491,Épicerie Naciri,Tanger-Tétouan-Al Hoceïma,Tanger,"141 Rue Al Qods, Tanger",Épicerie,35.77978,-5.8371,08:00,18:00,2
+492,Épicerie Skalli,Casablanca-Settat,Casablanca,"156 Rue Al Qods, Casablanca",Épicerie,33.58673,-7.62008,08:00,12:00,1
+493,Épicerie Sebti,Tanger-Tétouan-Al Hoceïma,Tanger,"61 Avenue Moulay Youssef, Tanger",Épicerie,35.8048,-5.88956,08:00,12:00,2
+494,Restaurant Mansouri,Oriental,Nador,"50 Boulevard Allal Ben Abdellah, Nador",Restaurant,35.18517,-2.91788,08:00,12:00,5
+495,Épicerie Amrani,Rabat-Salé-Kénitra,Kénitra,"92 Boulevard Al Massira, Kénitra",Épicerie,34.29276,-6.55128,08:00,12:00,1
+496,Épicerie Haddad,Marrakech-Safi,Marrakech,"90 Boulevard Allal Ben Abdellah, Marrakech",Épicerie,31.64381,-8.03487,08:00,12:00,4
+497,Épicerie Berrada,Rabat-Salé-Kénitra,Rabat,"24 Rue Ibn Battouta, Rabat",Épicerie,34.0503,-6.83053,14:00,18:00,1
+498,Épicerie Slaoui,Souss-Massa,Agadir,"152 Boulevard Ibn Sina, Agadir",Épicerie,30.38919,-9.5656,14:00,18:00,4
+499,Épicerie Sebti,Oriental,Oujda,"167 Avenue Omar Ibn Al Khattab, Oujda",Épicerie,34.67775,-1.89072,08:00,12:00,5
+500,Épicerie Naciri,Rabat-Salé-Kénitra,Rabat,"176 Rue Ibn Battouta, Rabat",Épicerie,34.01973,-6.8541,08:00,18:00,1
+501,Épicerie Sebti,Fès-Meknès,Meknès,"126 Boulevard Omar Ibn Al Khattab, Meknès",Épicerie,33.88619,-5.5756,08:00,12:00,3
+502,Épicerie Skalli,Casablanca-Settat,Casablanca,"34 Boulevard Al Massira, Casablanca",Épicerie,33.58642,-7.58737,14:00,18:00,1
+503,Supermarché Slaoui,Casablanca-Settat,Casablanca,"55 Rue Al Massira, Casablanca",Supermarché,33.59213,-7.58237,08:00,18:00,1
+504,Grossiste Chraibi Distribution,Casablanca-Settat,Casablanca,"195 Rue Allal Ben Abdellah, Casablanca",Grossiste,33.58487,-7.58693,14:00,18:00,1
+505,Épicerie Haddad,Casablanca-Settat,Casablanca,"96 Boulevard Moulay Youssef, Casablanca",Épicerie,33.56779,-7.5952,09:00,17:00,1
+506,Épicerie El Idrissi,Rabat-Salé-Kénitra,Kénitra,"107 Boulevard Zerktouni, Kénitra",Épicerie,34.23893,-6.61268,08:00,12:00,1
+507,Épicerie Lahlou,Tanger-Tétouan-Al Hoceïma,Tanger,"154 Boulevard des FAR, Tanger",Épicerie,35.79242,-5.82132,08:00,12:00,2
+508,Épicerie Haddad,Rabat-Salé-Kénitra,Rabat,"8 Rue Al Qods, Rabat",Épicerie,34.03139,-6.82747,08:00,18:00,1
+509,Épicerie Benjelloun,Tanger-Tétouan-Al Hoceïma,Tanger,"96 Rue Allal Ben Abdellah, Tanger",Épicerie,35.72894,-5.82798,09:00,17:00,2
+510,Restaurant Slaoui,Tanger-Tétouan-Al Hoceïma,Tanger,"16 Rue Omar Ibn Al Khattab, Tanger",Restaurant,35.75369,-5.83067,08:00,12:00,2
+511,Épicerie Zniber,Rabat-Salé-Kénitra,Rabat,"3 Boulevard Allal Ben Abdellah, Rabat",Épicerie,33.9686,-6.79122,14:00,18:00,1
+512,Grossiste Ouazzani Distribution,Casablanca-Settat,Casablanca,"161 Rue Omar Ibn Al Khattab, Casablanca",Grossiste,33.57416,-7.60853,14:00,18:00,1
+513,Grossiste Ouazzani Distribution,Souss-Massa,Agadir,"114 Boulevard Mohammed V, Agadir",Grossiste,30.42185,-9.55966,08:00,12:00,4
+514,Épicerie Zniber,Casablanca-Settat,Casablanca,"159 Rue Allal Ben Abdellah, Casablanca",Épicerie,33.55587,-7.61182,08:00,12:00,1
+515,Épicerie Cherkaoui,Oriental,Oujda,"9 Boulevard Al Qods, Oujda",Épicerie,34.72894,-1.87533,08:00,12:00,5
+516,Épicerie Fassi,Casablanca-Settat,Casablanca,"196 Avenue Hassan II, Casablanca",Épicerie,33.53842,-7.5528,08:00,12:00,1
+517,Épicerie Haddad,Oriental,Oujda,"68 Avenue Hassan II, Oujda",Épicerie,34.70259,-1.91739,14:00,18:00,5
+518,Épicerie Haddad,Oriental,Nador,"186 Boulevard Moulay Youssef, Nador",Épicerie,35.2337,-2.88367,08:00,12:00,5
+519,Épicerie Benali,Casablanca-Settat,Casablanca,"117 Boulevard des FAR, Casablanca",Épicerie,33.60542,-7.57573,14:00,18:00,1
+520,Épicerie Raji,Casablanca-Settat,Casablanca,"13 Avenue Omar Ibn Al Khattab, Casablanca",Épicerie,33.57215,-7.61612,08:00,12:00,1
+521,Épicerie Haddad,Tanger-Tétouan-Al Hoceïma,Tétouan,"161 Avenue Abdelmoumen, Tétouan",Épicerie,35.54448,-5.37962,08:00,18:00,2
+522,Restaurant Fassi,Fès-Meknès,Fès,"117 Avenue Zerktouni, Fès",Restaurant,33.99224,-4.96632,14:00,18:00,3
+523,Épicerie Zniber,Marrakech-Safi,Marrakech,"138 Boulevard Al Massira, Marrakech",Épicerie,31.61715,-7.95341,09:00,17:00,4
+524,Grossiste Kettani Distribution,Casablanca-Settat,Casablanca,"59 Avenue Omar Ibn Al Khattab, Casablanca",Grossiste,33.55249,-7.62154,09:00,17:00,1
+525,Supermarché Raji,Rabat-Salé-Kénitra,Rabat,"80 Avenue Mohammed V, Rabat",Supermarché,33.99931,-6.84578,08:00,12:00,1
+526,Épicerie Benali,Fès-Meknès,Fès,"59 Boulevard Moulay Youssef, Fès",Épicerie,34.02331,-4.99419,08:00,12:00,3
+527,Supermarché Ouazzani,Rabat-Salé-Kénitra,Kénitra,"173 Rue Ibn Sina, Kénitra",Supermarché,34.25793,-6.59543,14:00,18:00,1
+528,Épicerie Tazi,Rabat-Salé-Kénitra,Rabat,"195 Boulevard Abdelmoumen, Rabat",Épicerie,34.03546,-6.77087,08:00,12:00,1
+529,Épicerie Haddad,Oriental,Oujda,"64 Boulevard Zerktouni, Oujda",Épicerie,34.64427,-1.90159,14:00,18:00,5
+530,Restaurant Benjelloun,Souss-Massa,Agadir,"168 Boulevard Zerktouni, Agadir",Restaurant,30.40733,-9.59995,09:00,17:00,4
+531,Épicerie Skalli,Casablanca-Settat,Casablanca,"61 Boulevard Zerktouni, Casablanca",Épicerie,33.56831,-7.55407,08:00,12:00,1
+532,Épicerie Guessous,Rabat-Salé-Kénitra,Rabat,"86 Avenue Ibn Battouta, Rabat",Épicerie,34.01504,-6.85256,14:00,18:00,1
+533,Épicerie Mansouri,Rabat-Salé-Kénitra,Rabat,"26 Boulevard Zerktouni, Rabat",Épicerie,34.07599,-6.81138,14:00,18:00,1
+534,Épicerie Ouazzani,Tanger-Tétouan-Al Hoceïma,Tanger,"6 Rue Zerktouni, Tanger",Épicerie,35.76647,-5.88403,14:00,18:00,2
+535,Épicerie El Idrissi,Marrakech-Safi,Marrakech,"135 Avenue Hassan II, Marrakech",Épicerie,31.58109,-7.99471,08:00,12:00,4
+536,Épicerie Lahlou,Tanger-Tétouan-Al Hoceïma,Tanger,"98 Rue Ibn Sina, Tanger",Épicerie,35.77205,-5.80253,14:00,18:00,2
+537,Épicerie Raji,Rabat-Salé-Kénitra,Rabat,"142 Boulevard Hassan II, Rabat",Épicerie,34.03727,-6.79449,08:00,18:00,1
+538,Supermarché Skalli,Souss-Massa,Agadir,"120 Avenue Allal Ben Abdellah, Agadir",Supermarché,30.42405,-9.6213,09:00,17:00,4
+539,Supermarché Raji,Marrakech-Safi,Marrakech,"142 Rue Omar Ibn Al Khattab, Marrakech",Supermarché,31.5931,-8.00779,08:00,18:00,4
+540,Restaurant Mansouri,Fès-Meknès,Fès,"80 Rue Omar Ibn Al Khattab, Fès",Restaurant,34.08584,-4.98328,14:00,18:00,3
+541,Épicerie Mansouri,Marrakech-Safi,Marrakech,"170 Avenue des FAR, Marrakech",Épicerie,31.5974,-7.99979,09:00,17:00,4
+542,Supermarché Ouazzani,Rabat-Salé-Kénitra,Rabat,"30 Avenue Allal Ben Abdellah, Rabat",Supermarché,34.04072,-6.84966,08:00,18:00,1
+543,Restaurant Mansouri,Souss-Massa,Agadir,"152 Avenue des FAR, Agadir",Restaurant,30.4338,-9.57181,08:00,18:00,4
+544,Supermarché El Idrissi,Tanger-Tétouan-Al Hoceïma,Tanger,"62 Avenue Al Massira, Tanger",Supermarché,35.77752,-5.85032,08:00,12:00,2
+545,Épicerie El Idrissi,Tanger-Tétouan-Al Hoceïma,Tanger,"112 Rue des FAR, Tanger",Épicerie,35.81071,-5.89296,08:00,18:00,2
+546,Grossiste Skalli Distribution,Casablanca-Settat,Casablanca,"6 Boulevard Abdelmoumen, Casablanca",Grossiste,33.58995,-7.62883,08:00,12:00,1
+547,Restaurant Haddad,Marrakech-Safi,Marrakech,"116 Boulevard Omar Ibn Al Khattab, Marrakech",Restaurant,31.61274,-7.9808,08:00,12:00,4
+548,Grossiste Mansouri Distribution,Marrakech-Safi,Marrakech,"29 Boulevard Allal Ben Abdellah, Marrakech",Grossiste,31.66268,-8.037,08:00,12:00,4
+549,Épicerie Ouazzani,Rabat-Salé-Kénitra,Rabat,"171 Boulevard Ibn Battouta, Rabat",Épicerie,34.00197,-6.85051,09:00,17:00,1
+550,Restaurant Lahlou,Fès-Meknès,Meknès,"90 Rue Hassan II, Meknès",Restaurant,33.89841,-5.58906,08:00,18:00,3
+551,Supermarché Sebti,Fès-Meknès,Meknès,"33 Boulevard Al Qods, Meknès",Supermarché,33.85471,-5.4981,14:00,18:00,3
+552,Restaurant Zniber,Casablanca-Settat,Casablanca,"71 Avenue Al Massira, Casablanca",Restaurant,33.5421,-7.52485,14:00,18:00,1
+553,Restaurant El Idrissi,Souss-Massa,Agadir,"114 Avenue Omar Ibn Al Khattab, Agadir",Restaurant,30.42934,-9.62985,08:00,12:00,4
+554,Restaurant Skalli,Tanger-Tétouan-Al Hoceïma,Tanger,"5 Boulevard Mohammed V, Tanger",Restaurant,35.77054,-5.8263,14:00,18:00,2
+555,Épicerie Sebti,Casablanca-Settat,El Jadida,"84 Avenue des FAR, El Jadida",Épicerie,33.18053,-8.52951,09:00,17:00,1
+556,Supermarché Cherkaoui,Rabat-Salé-Kénitra,Rabat,"131 Rue Zerktouni, Rabat",Supermarché,34.03582,-6.85088,09:00,17:00,1
+557,Épicerie Lahlou,Rabat-Salé-Kénitra,Rabat,"107 Avenue Mohammed V, Rabat",Épicerie,33.99632,-6.7875,09:00,17:00,1
+558,Épicerie Slaoui,Tanger-Tétouan-Al Hoceïma,Tanger,"36 Avenue Ibn Sina, Tanger",Épicerie,35.79789,-5.848,08:00,12:00,2
+559,Épicerie Kettani,Rabat-Salé-Kénitra,Rabat,"109 Rue des FAR, Rabat",Épicerie,34.01034,-6.85018,08:00,18:00,1
+560,Restaurant Ouazzani,Souss-Massa,Agadir,"38 Avenue Abdelmoumen, Agadir",Restaurant,30.39409,-9.62638,14:00,18:00,4
+561,Épicerie Zniber,Fès-Meknès,Fès,"72 Rue Mohammed V, Fès",Épicerie,34.03537,-4.96591,09:00,17:00,3
+562,Épicerie El Fassi,Rabat-Salé-Kénitra,Rabat,"72 Rue Abdelmoumen, Rabat",Épicerie,33.99341,-6.9395,08:00,12:00,1
+563,Épicerie Chraibi,Fès-Meknès,Fès,"194 Boulevard Ibn Battouta, Fès",Épicerie,34.07117,-5.01358,08:00,18:00,3
+564,Supermarché Bennani,Rabat-Salé-Kénitra,Kénitra,"117 Rue Zerktouni, Kénitra",Supermarché,34.26102,-6.58158,09:00,17:00,1
+565,Supermarché Skalli,Oriental,Nador,"52 Boulevard Zerktouni, Nador",Supermarché,35.16355,-2.95333,09:00,17:00,5
+566,Supermarché Alaoui,Fès-Meknès,Fès,"77 Boulevard Allal Ben Abdellah, Fès",Supermarché,34.05085,-4.97439,14:00,18:00,3
+567,Restaurant Benkirane,Rabat-Salé-Kénitra,Rabat,"72 Rue Mohammed V, Rabat",Restaurant,33.99075,-6.80554,08:00,12:00,1
+568,Grossiste Guessous Distribution,Casablanca-Settat,Casablanca,"8 Avenue Ibn Battouta, Casablanca",Grossiste,33.53443,-7.63216,14:00,18:00,1
+569,Épicerie Zniber,Rabat-Salé-Kénitra,Kénitra,"52 Avenue Ibn Sina, Kénitra",Épicerie,34.27325,-6.5174,08:00,18:00,1
+570,Épicerie Guessous,Souss-Massa,Agadir,"61 Rue Moulay Youssef, Agadir",Épicerie,30.39481,-9.6408,09:00,17:00,4
+571,Épicerie El Idrissi,Marrakech-Safi,Marrakech,"132 Avenue Moulay Youssef, Marrakech",Épicerie,31.5965,-7.94244,08:00,12:00,4
+572,Restaurant Zniber,Rabat-Salé-Kénitra,Kénitra,"95 Rue des FAR, Kénitra",Restaurant,34.2861,-6.57571,08:00,12:00,1
+573,Restaurant Skalli,Casablanca-Settat,Casablanca,"111 Rue Zerktouni, Casablanca",Restaurant,33.58885,-7.60491,08:00,12:00,1
+574,Épicerie Fassi,Souss-Massa,Agadir,"78 Boulevard Ibn Sina, Agadir",Épicerie,30.39019,-9.61038,14:00,18:00,4
+575,Restaurant Lahlou,Casablanca-Settat,Casablanca,"191 Avenue Hassan II, Casablanca",Restaurant,33.55453,-7.59081,09:00,17:00,1
+576,Épicerie Mansouri,Casablanca-Settat,Casablanca,"81 Boulevard Ibn Sina, Casablanca",Épicerie,33.54599,-7.58355,08:00,12:00,1
+577,Épicerie Kettani,Fès-Meknès,Fès,"141 Boulevard des FAR, Fès",Épicerie,34.08639,-5.0279,14:00,18:00,3
+578,Restaurant Tazi,Tanger-Tétouan-Al Hoceïma,Tanger,"18 Avenue Allal Ben Abdellah, Tanger",Restaurant,35.78668,-5.84102,08:00,12:00,2
+579,Épicerie Zniber,Tanger-Tétouan-Al Hoceïma,Tétouan,"69 Boulevard Mohammed V, Tétouan",Épicerie,35.56587,-5.39152,09:00,17:00,2
+580,Épicerie Slaoui,Rabat-Salé-Kénitra,Rabat,"108 Boulevard Abdelmoumen, Rabat",Épicerie,34.03819,-6.87805,08:00,18:00,1
+581,Épicerie Benali,Oriental,Nador,"121 Boulevard Allal Ben Abdellah, Nador",Épicerie,35.12741,-2.95802,08:00,12:00,5
+582,Épicerie El Fassi,Oriental,Oujda,"122 Avenue Mohammed V, Oujda",Épicerie,34.66122,-1.9431,08:00,12:00,5
+583,Épicerie Zniber,Souss-Massa,Agadir,"9 Boulevard Al Massira, Agadir",Épicerie,30.43095,-9.6107,09:00,17:00,4
+584,Épicerie Berrada,Rabat-Salé-Kénitra,Kénitra,"71 Avenue Moulay Youssef, Kénitra",Épicerie,34.27457,-6.56723,14:00,18:00,1
+585,Épicerie Naciri,Tanger-Tétouan-Al Hoceïma,Tanger,"103 Boulevard Omar Ibn Al Khattab, Tanger",Épicerie,35.75658,-5.83038,08:00,12:00,2
+586,Épicerie Zniber,Tanger-Tétouan-Al Hoceïma,Tanger,"188 Avenue Ibn Battouta, Tanger",Épicerie,35.76694,-5.77477,08:00,18:00,2
+587,Restaurant Cherkaoui,Casablanca-Settat,Casablanca,"120 Avenue Omar Ibn Al Khattab, Casablanca",Restaurant,33.57545,-7.65611,08:00,12:00,1
+588,Épicerie Alaoui,Rabat-Salé-Kénitra,Rabat,"173 Rue Abdelmoumen, Rabat",Épicerie,34.01599,-6.82752,08:00,18:00,1
+589,Restaurant El Idrissi,Rabat-Salé-Kénitra,Kénitra,"138 Boulevard des FAR, Kénitra",Restaurant,34.25212,-6.58001,14:00,18:00,1
+590,Épicerie Kettani,Fès-Meknès,Fès,"185 Rue Al Massira, Fès",Épicerie,34.02031,-4.97583,08:00,12:00,3
+591,Épicerie Lahlou,Rabat-Salé-Kénitra,Rabat,"39 Rue Al Massira, Rabat",Épicerie,34.02786,-6.82011,08:00,12:00,1
+592,Épicerie Chraibi,Casablanca-Settat,Casablanca,"88 Rue Hassan II, Casablanca",Épicerie,33.58542,-7.59475,08:00,12:00,1
+593,Restaurant Ouazzani,Fès-Meknès,Fès,"105 Boulevard Hassan II, Fès",Restaurant,34.03905,-4.99512,09:00,17:00,3
+594,Supermarché Naciri,Souss-Massa,Agadir,"102 Avenue des FAR, Agadir",Supermarché,30.39244,-9.62042,09:00,17:00,4
+595,Restaurant Tazi,Rabat-Salé-Kénitra,Rabat,"21 Boulevard Mohammed V, Rabat",Restaurant,33.99093,-6.82319,14:00,18:00,1
+596,Épicerie Guessous,Oriental,Oujda,"48 Rue Abdelmoumen, Oujda",Épicerie,34.69337,-1.96497,09:00,17:00,5
+597,Épicerie Ouazzani,Marrakech-Safi,Marrakech,"39 Boulevard Ibn Battouta, Marrakech",Épicerie,31.67365,-7.9578,14:00,18:00,4
+598,Épicerie Bennani,Oriental,Nador,"192 Rue Hassan II, Nador",Épicerie,35.17267,-2.9342,09:00,17:00,5
+599,Supermarché El Idrissi,Rabat-Salé-Kénitra,Rabat,"45 Boulevard Al Massira, Rabat",Supermarché,34.00855,-6.85621,09:00,17:00,1
+600,Épicerie El Fassi,Marrakech-Safi,Marrakech,"129 Avenue Omar Ibn Al Khattab, Marrakech",Épicerie,31.63623,-7.98808,09:00,17:00,4
+601,Épicerie Alaoui,Casablanca-Settat,Casablanca,"121 Avenue Omar Ibn Al Khattab, Casablanca",Épicerie,33.539,-7.59458,09:00,17:00,1
+602,Épicerie Ouazzani,Tanger-Tétouan-Al Hoceïma,Tanger,"191 Avenue Moulay Youssef, Tanger",Épicerie,35.79877,-5.79508,08:00,18:00,2
+603,Épicerie Kettani,Oriental,Oujda,"125 Boulevard Zerktouni, Oujda",Épicerie,34.687,-1.8116,08:00,12:00,5
+604,Épicerie Benjelloun,Marrakech-Safi,Marrakech,"75 Boulevard Ibn Battouta, Marrakech",Épicerie,31.60942,-7.9445,09:00,17:00,4
+605,Supermarché Fassi,Casablanca-Settat,Casablanca,"114 Rue Ibn Sina, Casablanca",Supermarché,33.5681,-7.60676,08:00,18:00,1
+606,Supermarché Alaoui,Fès-Meknès,Meknès,"93 Boulevard des FAR, Meknès",Supermarché,33.87769,-5.52841,14:00,18:00,3
+607,Supermarché Sebti,Casablanca-Settat,Casablanca,"164 Rue Zerktouni, Casablanca",Supermarché,33.61245,-7.5696,08:00,12:00,1
+608,Supermarché Benjelloun,Marrakech-Safi,Marrakech,"140 Boulevard Hassan II, Marrakech",Supermarché,31.62343,-8.00885,08:00,18:00,4
+609,Épicerie El Idrissi,Casablanca-Settat,El Jadida,"175 Rue Al Massira, El Jadida",Épicerie,33.23626,-8.53852,08:00,12:00,1
+610,Supermarché Tazi,Fès-Meknès,Fès,"169 Boulevard Ibn Battouta, Fès",Supermarché,34.05031,-5.0022,08:00,12:00,3
+611,Restaurant Haddad,Oriental,Nador,"120 Avenue Moulay Youssef, Nador",Restaurant,35.14588,-2.90927,09:00,17:00,5
+612,Épicerie Tazi,Marrakech-Safi,Marrakech,"102 Avenue Ibn Sina, Marrakech",Épicerie,31.63531,-8.02945,14:00,18:00,4
+613,Supermarché Amrani,Oriental,Nador,"170 Avenue Al Qods, Nador",Supermarché,35.17633,-2.95513,08:00,12:00,5
+614,Restaurant Bennani,Souss-Massa,Agadir,"134 Avenue Al Qods, Agadir",Restaurant,30.38118,-9.58092,08:00,18:00,4
+615,Épicerie Cherkaoui,Souss-Massa,Agadir,"10 Rue Zerktouni, Agadir",Épicerie,30.43538,-9.59685,08:00,12:00,4
+616,Épicerie Zniber,Rabat-Salé-Kénitra,Rabat,"79 Boulevard Abdelmoumen, Rabat",Épicerie,34.01953,-6.79911,08:00,18:00,1
+617,Restaurant Cherkaoui,Oriental,Oujda,"142 Avenue Mohammed V, Oujda",Restaurant,34.6853,-1.95094,08:00,12:00,5
+618,Restaurant El Idrissi,Rabat-Salé-Kénitra,Rabat,"151 Boulevard Zerktouni, Rabat",Restaurant,34.02197,-6.77104,09:00,17:00,1
+619,Grossiste Amrani Distribution,Casablanca-Settat,El Jadida,"165 Boulevard Moulay Youssef, El Jadida",Grossiste,33.23938,-8.54684,14:00,18:00,1
+620,Supermarché Fassi,Rabat-Salé-Kénitra,Rabat,"42 Rue Omar Ibn Al Khattab, Rabat",Supermarché,34.06102,-6.90247,09:00,17:00,1
+621,Épicerie Zniber,Rabat-Salé-Kénitra,Rabat,"112 Rue Mohammed V, Rabat",Épicerie,33.98551,-6.84337,14:00,18:00,1
+622,Restaurant Benkirane,Fès-Meknès,Meknès,"193 Rue Ibn Sina, Meknès",Restaurant,33.88324,-5.58133,14:00,18:00,3
+623,Restaurant Chraibi,Rabat-Salé-Kénitra,Rabat,"126 Avenue Abdelmoumen, Rabat",Restaurant,34.0409,-6.84276,14:00,18:00,1
+624,Supermarché Cherkaoui,Tanger-Tétouan-Al Hoceïma,Tanger,"136 Avenue Ibn Sina, Tanger",Supermarché,35.77393,-5.83621,09:00,17:00,2
+625,Épicerie Haddad,Souss-Massa,Agadir,"172 Avenue Ibn Battouta, Agadir",Épicerie,30.44158,-9.60397,08:00,18:00,4
+626,Épicerie Benkirane,Casablanca-Settat,Casablanca,"69 Rue Abdelmoumen, Casablanca",Épicerie,33.65571,-7.61507,14:00,18:00,1
+627,Supermarché Alaoui,Casablanca-Settat,Casablanca,"48 Boulevard des FAR, Casablanca",Supermarché,33.59152,-7.57682,09:00,17:00,1
+628,Épicerie Guessous,Fès-Meknès,Fès,"47 Boulevard Mohammed V, Fès",Épicerie,34.06703,-5.00982,14:00,18:00,3
+629,Épicerie Ouazzani,Rabat-Salé-Kénitra,Rabat,"79 Avenue Al Qods, Rabat",Épicerie,34.01169,-6.80849,08:00,18:00,1
+630,Épicerie Lahlou,Rabat-Salé-Kénitra,Rabat,"107 Avenue Zerktouni, Rabat",Épicerie,33.99111,-6.84701,08:00,18:00,1
+631,Supermarché Tazi,Casablanca-Settat,Casablanca,"148 Rue des FAR, Casablanca",Supermarché,33.56367,-7.61874,14:00,18:00,1
+632,Épicerie Guessous,Tanger-Tétouan-Al Hoceïma,Tanger,"10 Rue des FAR, Tanger",Épicerie,35.78086,-5.88463,08:00,18:00,2
+633,Supermarché Raji,Rabat-Salé-Kénitra,Rabat,"32 Boulevard Hassan II, Rabat",Supermarché,34.0331,-6.84676,08:00,18:00,1
+634,Épicerie Bennani,Casablanca-Settat,Casablanca,"30 Boulevard Al Massira, Casablanca",Épicerie,33.5852,-7.62788,09:00,17:00,1
+635,Supermarché Skalli,Marrakech-Safi,Marrakech,"182 Avenue Omar Ibn Al Khattab, Marrakech",Supermarché,31.62307,-8.0216,14:00,18:00,4
+636,Restaurant Naciri,Marrakech-Safi,Marrakech,"187 Rue Ibn Sina, Marrakech",Restaurant,31.61829,-7.96528,08:00,12:00,4
+637,Supermarché Haddad,Casablanca-Settat,Casablanca,"115 Boulevard Al Massira, Casablanca",Supermarché,33.5677,-7.64313,09:00,17:00,1
+638,Épicerie Tazi,Rabat-Salé-Kénitra,Rabat,"38 Avenue Al Massira, Rabat",Épicerie,34.04263,-6.79923,08:00,18:00,1
+639,Supermarché Amrani,Fès-Meknès,Meknès,"54 Rue Omar Ibn Al Khattab, Meknès",Supermarché,33.91872,-5.54251,09:00,17:00,3
+640,Supermarché Amrani,Marrakech-Safi,Marrakech,"159 Rue Moulay Youssef, Marrakech",Supermarché,31.59931,-7.98242,08:00,18:00,4
+641,Épicerie Lahlou,Tanger-Tétouan-Al Hoceïma,Tanger,"129 Avenue Ibn Battouta, Tanger",Épicerie,35.78237,-5.86504,09:00,17:00,2
+642,Supermarché Guessous,Fès-Meknès,Fès,"128 Boulevard Mohammed V, Fès",Supermarché,34.01358,-4.97737,08:00,12:00,3
+643,Supermarché Chraibi,Casablanca-Settat,Casablanca,"16 Avenue Abdelmoumen, Casablanca",Supermarché,33.58717,-7.58989,08:00,12:00,1
+644,Épicerie Sebti,Oriental,Nador,"80 Avenue Al Massira, Nador",Épicerie,35.16234,-2.95408,14:00,18:00,5
+645,Épicerie Raji,Rabat-Salé-Kénitra,Kénitra,"91 Boulevard Al Qods, Kénitra",Épicerie,34.30797,-6.57421,09:00,17:00,1
+646,Supermarché Cherkaoui,Rabat-Salé-Kénitra,Kénitra,"23 Boulevard Ibn Battouta, Kénitra",Supermarché,34.24846,-6.63068,14:00,18:00,1
+647,Épicerie Cherkaoui,Rabat-Salé-Kénitra,Rabat,"95 Avenue Moulay Youssef, Rabat",Épicerie,34.02626,-6.89066,08:00,12:00,1
+648,Épicerie Bennani,Rabat-Salé-Kénitra,Rabat,"160 Avenue Mohammed V, Rabat",Épicerie,34.0391,-6.87521,09:00,17:00,1
+649,Épicerie Bennani,Casablanca-Settat,Casablanca,"15 Boulevard Omar Ibn Al Khattab, Casablanca",Épicerie,33.54688,-7.57931,08:00,12:00,1
+650,Épicerie Cherkaoui,Rabat-Salé-Kénitra,Rabat,"154 Rue Al Massira, Rabat",Épicerie,34.01871,-6.8417,09:00,17:00,1
+651,Supermarché Naciri,Rabat-Salé-Kénitra,Rabat,"79 Rue Allal Ben Abdellah, Rabat",Supermarché,34.0129,-6.81013,08:00,18:00,1
+652,Épicerie Naciri,Marrakech-Safi,Marrakech,"112 Rue Hassan II, Marrakech",Épicerie,31.61409,-8.0087,08:00,12:00,4
+653,Épicerie Ouazzani,Casablanca-Settat,Casablanca,"81 Boulevard Al Qods, Casablanca",Épicerie,33.55991,-7.57256,14:00,18:00,1
+654,Restaurant Mansouri,Rabat-Salé-Kénitra,Kénitra,"64 Rue Al Qods, Kénitra",Restaurant,34.29436,-6.58362,08:00,12:00,1
+655,Restaurant Benali,Casablanca-Settat,Casablanca,"35 Boulevard Abdelmoumen, Casablanca",Restaurant,33.55514,-7.61809,14:00,18:00,1
+656,Restaurant Lahlou,Casablanca-Settat,Casablanca,"6 Boulevard Mohammed V, Casablanca",Restaurant,33.59009,-7.57824,08:00,18:00,1
+657,Épicerie Mansouri,Fès-Meknès,Meknès,"92 Boulevard Ibn Sina, Meknès",Épicerie,33.90294,-5.54928,09:00,17:00,3
+658,Supermarché Bennani,Souss-Massa,Agadir,"41 Rue des FAR, Agadir",Supermarché,30.38589,-9.61697,08:00,12:00,4
+659,Épicerie Bennani,Tanger-Tétouan-Al Hoceïma,Tanger,"8 Avenue Allal Ben Abdellah, Tanger",Épicerie,35.77508,-5.83274,14:00,18:00,2
+660,Épicerie El Idrissi,Marrakech-Safi,Marrakech,"193 Boulevard Omar Ibn Al Khattab, Marrakech",Épicerie,31.58709,-7.98499,09:00,17:00,4
+661,Supermarché Chraibi,Rabat-Salé-Kénitra,Rabat,"146 Avenue Allal Ben Abdellah, Rabat",Supermarché,34.03974,-6.84621,08:00,18:00,1
+662,Supermarché Guessous,Casablanca-Settat,Casablanca,"34 Boulevard Allal Ben Abdellah, Casablanca",Supermarché,33.55788,-7.60218,08:00,18:00,1
+663,Épicerie Sebti,Fès-Meknès,Fès,"86 Rue Ibn Sina, Fès",Épicerie,34.03335,-5.03945,14:00,18:00,3
+664,Épicerie Slaoui,Tanger-Tétouan-Al Hoceïma,Tanger,"127 Avenue Al Qods, Tanger",Épicerie,35.72067,-5.83176,14:00,18:00,2
+665,Supermarché Fassi,Marrakech-Safi,Marrakech,"43 Rue Abdelmoumen, Marrakech",Supermarché,31.63317,-8.00518,14:00,18:00,4
+666,Grossiste Haddad Distribution,Rabat-Salé-Kénitra,Rabat,"86 Avenue Ibn Sina, Rabat",Grossiste,34.04871,-6.87221,14:00,18:00,1
+667,Épicerie Raji,Souss-Massa,Agadir,"131 Avenue Allal Ben Abdellah, Agadir",Épicerie,30.40359,-9.60532,09:00,17:00,4
+668,Restaurant Berrada,Oriental,Oujda,"186 Boulevard Al Massira, Oujda",Restaurant,34.66318,-1.88658,08:00,18:00,5
+669,Épicerie Kettani,Casablanca-Settat,Casablanca,"128 Boulevard Zerktouni, Casablanca",Épicerie,33.58674,-7.58423,09:00,17:00,1
+670,Épicerie Sebti,Casablanca-Settat,Casablanca,"7 Rue des FAR, Casablanca",Épicerie,33.58749,-7.60573,08:00,12:00,1
+671,Supermarché Benkirane,Tanger-Tétouan-Al Hoceïma,Tanger,"180 Rue Moulay Youssef, Tanger",Supermarché,35.68647,-5.85114,14:00,18:00,2
+672,Épicerie Guessous,Oriental,Oujda,"99 Rue Al Qods, Oujda",Épicerie,34.74186,-1.88953,14:00,18:00,5
+673,Supermarché Zniber,Marrakech-Safi,Marrakech,"175 Rue Mohammed V, Marrakech",Supermarché,31.64536,-8.053,08:00,18:00,4
+674,Supermarché Haddad,Souss-Massa,Agadir,"72 Rue des FAR, Agadir",Supermarché,30.44871,-9.57418,09:00,17:00,4
+675,Épicerie El Fassi,Tanger-Tétouan-Al Hoceïma,Tanger,"107 Rue Allal Ben Abdellah, Tanger",Épicerie,35.75519,-5.89022,09:00,17:00,2
+676,Épicerie Sebti,Rabat-Salé-Kénitra,Rabat,"147 Avenue Moulay Youssef, Rabat",Épicerie,33.96524,-6.88406,14:00,18:00,1
+677,Supermarché Amrani,Fès-Meknès,Fès,"53 Rue Hassan II, Fès",Supermarché,34.05334,-5.01573,09:00,17:00,3
+678,Restaurant Zniber,Casablanca-Settat,Casablanca,"17 Rue Al Qods, Casablanca",Restaurant,33.55614,-7.5247,08:00,18:00,1
+679,Supermarché Mansouri,Oriental,Oujda,"32 Avenue Ibn Battouta, Oujda",Supermarché,34.69772,-1.85828,09:00,17:00,5
+680,Épicerie Chraibi,Casablanca-Settat,Casablanca,"139 Avenue Hassan II, Casablanca",Épicerie,33.56654,-7.56861,08:00,18:00,1
+681,Épicerie Benjelloun,Rabat-Salé-Kénitra,Rabat,"98 Boulevard Allal Ben Abdellah, Rabat",Épicerie,34.02804,-6.8309,09:00,17:00,1
+682,Épicerie Zniber,Fès-Meknès,Fès,"165 Boulevard Ibn Sina, Fès",Épicerie,34.00985,-5.05617,08:00,12:00,3
+683,Épicerie Raji,Fès-Meknès,Fès,"29 Rue Ibn Sina, Fès",Épicerie,34.05903,-4.9956,08:00,18:00,3
+684,Supermarché Haddad,Marrakech-Safi,Marrakech,"67 Avenue Moulay Youssef, Marrakech",Supermarché,31.59385,-7.99758,14:00,18:00,4
+685,Grossiste Tazi Distribution,Tanger-Tétouan-Al Hoceïma,Tanger,"96 Boulevard Omar Ibn Al Khattab, Tanger",Grossiste,35.82687,-5.8585,14:00,18:00,2
+686,Épicerie Guessous,Rabat-Salé-Kénitra,Kénitra,"142 Boulevard Allal Ben Abdellah, Kénitra",Épicerie,34.32814,-6.57556,14:00,18:00,1
+687,Supermarché Haddad,Fès-Meknès,Meknès,"164 Avenue Al Massira, Meknès",Supermarché,33.94248,-5.56143,09:00,17:00,3
+688,Épicerie Lahlou,Rabat-Salé-Kénitra,Kénitra,"30 Rue Ibn Battouta, Kénitra",Épicerie,34.29926,-6.55412,08:00,18:00,1
+689,Restaurant Naciri,Marrakech-Safi,Marrakech,"34 Boulevard Omar Ibn Al Khattab, Marrakech",Restaurant,31.62696,-8.03918,09:00,17:00,4
+690,Grossiste Amrani Distribution,Marrakech-Safi,Marrakech,"88 Boulevard Abdelmoumen, Marrakech",Grossiste,31.6645,-7.97885,08:00,18:00,4
+691,Restaurant Amrani,Marrakech-Safi,Marrakech,"185 Avenue Ibn Sina, Marrakech",Restaurant,31.62661,-8.00747,09:00,17:00,4
+692,Épicerie Benkirane,Tanger-Tétouan-Al Hoceïma,Tanger,"9 Boulevard Abdelmoumen, Tanger",Épicerie,35.71289,-5.84629,08:00,12:00,2
+693,Épicerie El Fassi,Rabat-Salé-Kénitra,Rabat,"107 Rue Omar Ibn Al Khattab, Rabat",Épicerie,34.066,-6.83246,08:00,12:00,1
+694,Épicerie Mansouri,Marrakech-Safi,Marrakech,"60 Avenue Al Qods, Marrakech",Épicerie,31.66336,-8.01462,08:00,18:00,4
+695,Restaurant Amrani,Casablanca-Settat,Casablanca,"30 Rue Mohammed V, Casablanca",Restaurant,33.57216,-7.58487,14:00,18:00,1
+696,Épicerie El Fassi,Casablanca-Settat,Casablanca,"191 Boulevard Zerktouni, Casablanca",Épicerie,33.53634,-7.59617,09:00,17:00,1
+697,Épicerie Tazi,Fès-Meknès,Meknès,"85 Avenue Allal Ben Abdellah, Meknès",Épicerie,33.87591,-5.56712,08:00,18:00,3
+698,Épicerie Naciri,Casablanca-Settat,Casablanca,"109 Avenue Al Qods, Casablanca",Épicerie,33.51847,-7.60392,14:00,18:00,1
+699,Épicerie Haddad,Fès-Meknès,Fès,"76 Avenue Ibn Battouta, Fès",Épicerie,34.06145,-5.00494,14:00,18:00,3
+700,Supermarché El Fassi,Marrakech-Safi,Marrakech,"41 Rue Moulay Youssef, Marrakech",Supermarché,31.5814,-8.00414,14:00,18:00,4
+701,Épicerie Ouazzani,Casablanca-Settat,Casablanca,"24 Rue Omar Ibn Al Khattab, Casablanca",Épicerie,33.5817,-7.58959,08:00,12:00,1
+702,Épicerie Benkirane,Rabat-Salé-Kénitra,Kénitra,"84 Avenue Omar Ibn Al Khattab, Kénitra",Épicerie,34.23569,-6.58855,08:00,12:00,1
+703,Restaurant Benali,Casablanca-Settat,Casablanca,"26 Avenue Mohammed V, Casablanca",Restaurant,33.5303,-7.60814,14:00,18:00,1
+704,Épicerie Naciri,Rabat-Salé-Kénitra,Kénitra,"100 Rue Abdelmoumen, Kénitra",Épicerie,34.26815,-6.5325,08:00,12:00,1
+705,Restaurant El Idrissi,Oriental,Oujda,"52 Rue Mohammed V, Oujda",Restaurant,34.67139,-1.89614,14:00,18:00,5
+706,Épicerie Kettani,Rabat-Salé-Kénitra,Rabat,"27 Rue Al Massira, Rabat",Épicerie,34.04605,-6.85308,08:00,12:00,1
+707,Grossiste Tazi Distribution,Casablanca-Settat,Casablanca,"147 Boulevard Abdelmoumen, Casablanca",Grossiste,33.53507,-7.58542,09:00,17:00,1
+708,Supermarché Guessous,Rabat-Salé-Kénitra,Rabat,"191 Boulevard Zerktouni, Rabat",Supermarché,33.99818,-6.8724,14:00,18:00,1
+709,Restaurant Cherkaoui,Tanger-Tétouan-Al Hoceïma,Tanger,"78 Avenue Ibn Sina, Tanger",Restaurant,35.68787,-5.8471,14:00,18:00,2
+710,Épicerie Alaoui,Rabat-Salé-Kénitra,Rabat,"121 Boulevard Al Massira, Rabat",Épicerie,33.95537,-6.8512,08:00,18:00,1
+711,Épicerie Raji,Casablanca-Settat,El Jadida,"154 Boulevard Moulay Youssef, El Jadida",Épicerie,33.28555,-8.5381,14:00,18:00,1
+712,Épicerie Fassi,Rabat-Salé-Kénitra,Rabat,"71 Rue Al Massira, Rabat",Épicerie,34.08341,-6.82998,08:00,12:00,1
+713,Épicerie Mansouri,Fès-Meknès,Meknès,"64 Boulevard Moulay Youssef, Meknès",Épicerie,33.89628,-5.56247,08:00,18:00,3
+714,Épicerie Alaoui,Casablanca-Settat,Casablanca,"45 Avenue Omar Ibn Al Khattab, Casablanca",Épicerie,33.54839,-7.60046,08:00,12:00,1
+715,Grossiste Alaoui Distribution,Casablanca-Settat,El Jadida,"3 Rue Ibn Battouta, El Jadida",Grossiste,33.22265,-8.51776,08:00,12:00,1
+716,Restaurant Fassi,Rabat-Salé-Kénitra,Rabat,"149 Avenue Abdelmoumen, Rabat",Restaurant,34.04711,-6.75283,08:00,18:00,1
+717,Épicerie Mansouri,Tanger-Tétouan-Al Hoceïma,Tanger,"118 Avenue Al Massira, Tanger",Épicerie,35.74407,-5.85388,08:00,12:00,2
+718,Épicerie Mansouri,Marrakech-Safi,Marrakech,"162 Boulevard Ibn Sina, Marrakech",Épicerie,31.63663,-8.04316,14:00,18:00,4
+719,Épicerie El Fassi,Casablanca-Settat,Casablanca,"147 Boulevard Hassan II, Casablanca",Épicerie,33.57272,-7.6378,09:00,17:00,1
+720,Restaurant Tazi,Oriental,Nador,"32 Avenue Al Qods, Nador",Restaurant,35.15104,-2.91072,08:00,18:00,5
+721,Restaurant Naciri,Rabat-Salé-Kénitra,Rabat,"131 Avenue Abdelmoumen, Rabat",Restaurant,34.00511,-6.80151,08:00,12:00,1
+722,Épicerie Benali,Marrakech-Safi,Marrakech,"89 Rue Hassan II, Marrakech",Épicerie,31.6383,-8.00155,08:00,12:00,4
+723,Restaurant Lahlou,Marrakech-Safi,Marrakech,"175 Boulevard Zerktouni, Marrakech",Restaurant,31.60019,-7.94273,09:00,17:00,4
+724,Épicerie Tazi,Marrakech-Safi,Marrakech,"42 Rue Hassan II, Marrakech",Épicerie,31.64305,-7.95885,09:00,17:00,4
+725,Restaurant Bennani,Casablanca-Settat,Casablanca,"22 Avenue Al Massira, Casablanca",Restaurant,33.55895,-7.59548,08:00,18:00,1
+726,Restaurant Haddad,Casablanca-Settat,Casablanca,"26 Rue des FAR, Casablanca",Restaurant,33.57692,-7.59761,14:00,18:00,1
+727,Grossiste Raji Distribution,Casablanca-Settat,Casablanca,"99 Rue des FAR, Casablanca",Grossiste,33.61462,-7.58437,08:00,12:00,1
+728,Supermarché Kettani,Rabat-Salé-Kénitra,Rabat,"98 Rue des FAR, Rabat",Supermarché,34.01585,-6.81528,08:00,18:00,1
+729,Épicerie El Fassi,Casablanca-Settat,Casablanca,"198 Avenue Hassan II, Casablanca",Épicerie,33.60069,-7.57788,09:00,17:00,1
+730,Supermarché Haddad,Tanger-Tétouan-Al Hoceïma,Tétouan,"62 Avenue Ibn Battouta, Tétouan",Supermarché,35.52474,-5.3887,08:00,18:00,2
+731,Grossiste El Idrissi Distribution,Fès-Meknès,Fès,"185 Boulevard Omar Ibn Al Khattab, Fès",Grossiste,34.01899,-5.00553,08:00,18:00,3
+732,Épicerie Berrada,Marrakech-Safi,Marrakech,"115 Avenue des FAR, Marrakech",Épicerie,31.63033,-7.92166,08:00,12:00,4
+733,Épicerie Benkirane,Tanger-Tétouan-Al Hoceïma,Tanger,"143 Avenue Hassan II, Tanger",Épicerie,35.8172,-5.82646,14:00,18:00,2
+734,Restaurant El Idrissi,Rabat-Salé-Kénitra,Rabat,"176 Rue Zerktouni, Rabat",Restaurant,33.9621,-6.81552,09:00,17:00,1
+735,Supermarché Alaoui,Fès-Meknès,Fès,"87 Boulevard Hassan II, Fès",Supermarché,34.03021,-4.9841,09:00,17:00,3
+736,Épicerie Benkirane,Rabat-Salé-Kénitra,Rabat,"95 Avenue Hassan II, Rabat",Épicerie,34.0646,-6.8334,09:00,17:00,1
+737,Épicerie El Idrissi,Rabat-Salé-Kénitra,Rabat,"45 Avenue Abdelmoumen, Rabat",Épicerie,33.99735,-6.83834,14:00,18:00,1
+738,Épicerie Slaoui,Tanger-Tétouan-Al Hoceïma,Tanger,"78 Boulevard des FAR, Tanger",Épicerie,35.75311,-5.80708,09:00,17:00,2
+739,Supermarché Naciri,Fès-Meknès,Fès,"163 Boulevard des FAR, Fès",Supermarché,34.04305,-4.97874,08:00,12:00,3
+740,Supermarché Kettani,Casablanca-Settat,El Jadida,"146 Rue des FAR, El Jadida",Supermarché,33.23714,-8.49278,09:00,17:00,1
+741,Épicerie Mansouri,Rabat-Salé-Kénitra,Rabat,"10 Boulevard Al Qods, Rabat",Épicerie,34.06787,-6.86241,08:00,12:00,1
+742,Épicerie Alaoui,Fès-Meknès,Fès,"151 Avenue Allal Ben Abdellah, Fès",Épicerie,34.04655,-4.98873,08:00,18:00,3
+743,Épicerie Ouazzani,Casablanca-Settat,Casablanca,"74 Avenue Zerktouni, Casablanca",Épicerie,33.61293,-7.59181,14:00,18:00,1
+744,Supermarché Benkirane,Tanger-Tétouan-Al Hoceïma,Tanger,"68 Avenue Moulay Youssef, Tanger",Supermarché,35.7487,-5.84325,09:00,17:00,2
+745,Épicerie Raji,Souss-Massa,Agadir,"48 Avenue Ibn Sina, Agadir",Épicerie,30.40558,-9.51774,09:00,17:00,4
+746,Épicerie Skalli,Casablanca-Settat,Casablanca,"54 Avenue Hassan II, Casablanca",Épicerie,33.56633,-7.63597,08:00,12:00,1
+747,Épicerie Benkirane,Marrakech-Safi,Marrakech,"121 Boulevard Ibn Battouta, Marrakech",Épicerie,31.59473,-7.95234,09:00,17:00,4
+748,Grossiste Cherkaoui Distribution,Tanger-Tétouan-Al Hoceïma,Tanger,"57 Avenue Moulay Youssef, Tanger",Grossiste,35.77401,-5.85988,08:00,18:00,2
+749,Épicerie El Idrissi,Casablanca-Settat,Casablanca,"146 Avenue Omar Ibn Al Khattab, Casablanca",Épicerie,33.56152,-7.58586,08:00,12:00,1
+750,Épicerie Zniber,Tanger-Tétouan-Al Hoceïma,Tétouan,"170 Rue Allal Ben Abdellah, Tétouan",Épicerie,35.55835,-5.29134,08:00,12:00,2
+751,Restaurant Zniber,Tanger-Tétouan-Al Hoceïma,Tanger,"130 Avenue Zerktouni, Tanger",Restaurant,35.77446,-5.86287,08:00,18:00,2
+752,Épicerie Mansouri,Oriental,Nador,"35 Avenue des FAR, Nador",Épicerie,35.13379,-2.95522,14:00,18:00,5
+753,Épicerie Cherkaoui,Tanger-Tétouan-Al Hoceïma,Tanger,"8 Avenue Abdelmoumen, Tanger",Épicerie,35.78262,-5.83453,08:00,12:00,2
+754,Supermarché Raji,Tanger-Tétouan-Al Hoceïma,Tétouan,"115 Boulevard Allal Ben Abdellah, Tétouan",Supermarché,35.56415,-5.39382,09:00,17:00,2
+755,Supermarché Mansouri,Rabat-Salé-Kénitra,Rabat,"1 Boulevard Al Massira, Rabat",Supermarché,34.05567,-6.81508,14:00,18:00,1
+756,Supermarché Berrada,Tanger-Tétouan-Al Hoceïma,Tanger,"2 Rue Ibn Battouta, Tanger",Supermarché,35.74772,-5.85004,09:00,17:00,2
+757,Grossiste Guessous Distribution,Oriental,Oujda,"156 Rue Al Qods, Oujda",Grossiste,34.70036,-1.88898,09:00,17:00,5
+758,Restaurant Guessous,Rabat-Salé-Kénitra,Rabat,"68 Rue Ibn Battouta, Rabat",Restaurant,34.02629,-6.88148,14:00,18:00,1
+759,Supermarché Sebti,Tanger-Tétouan-Al Hoceïma,Tanger,"162 Avenue Allal Ben Abdellah, Tanger",Supermarché,35.78182,-5.8882,14:00,18:00,2
+760,Épicerie Kettani,Casablanca-Settat,El Jadida,"163 Avenue Allal Ben Abdellah, El Jadida",Épicerie,33.2349,-8.50757,08:00,18:00,1
+761,Épicerie Alaoui,Marrakech-Safi,Marrakech,"78 Avenue Moulay Youssef, Marrakech",Épicerie,31.5796,-8.02816,08:00,12:00,4
+762,Épicerie Ouazzani,Souss-Massa,Agadir,"8 Avenue Zerktouni, Agadir",Épicerie,30.45806,-9.55255,09:00,17:00,4
+763,Épicerie Tazi,Marrakech-Safi,Marrakech,"55 Avenue Zerktouni, Marrakech",Épicerie,31.62687,-8.02699,08:00,12:00,4
+764,Épicerie Benjelloun,Fès-Meknès,Meknès,"73 Boulevard Moulay Youssef, Meknès",Épicerie,33.91719,-5.57843,14:00,18:00,3
+765,Restaurant Benkirane,Fès-Meknès,Meknès,"101 Rue Abdelmoumen, Meknès",Restaurant,33.91421,-5.53489,14:00,18:00,3
+766,Épicerie Chraibi,Marrakech-Safi,Marrakech,"5 Avenue Al Massira, Marrakech",Épicerie,31.6063,-7.99869,09:00,17:00,4
+767,Épicerie Guessous,Rabat-Salé-Kénitra,Rabat,"153 Avenue Ibn Sina, Rabat",Épicerie,33.99346,-6.88715,14:00,18:00,1
+768,Épicerie Bennani,Casablanca-Settat,Casablanca,"12 Boulevard Allal Ben Abdellah, Casablanca",Épicerie,33.59276,-7.5286,09:00,17:00,1
+769,Épicerie Alaoui,Marrakech-Safi,Marrakech,"53 Boulevard Mohammed V, Marrakech",Épicerie,31.6204,-8.01115,08:00,12:00,4
+770,Restaurant Guessous,Oriental,Nador,"94 Rue Hassan II, Nador",Restaurant,35.19619,-2.93939,14:00,18:00,5
+771,Supermarché Alaoui,Tanger-Tétouan-Al Hoceïma,Tanger,"5 Rue Ibn Battouta, Tanger",Supermarché,35.75415,-5.84028,09:00,17:00,2
+772,Grossiste Naciri Distribution,Casablanca-Settat,Casablanca,"89 Boulevard Ibn Sina, Casablanca",Grossiste,33.6038,-7.56849,09:00,17:00,1
+773,Grossiste Cherkaoui Distribution,Rabat-Salé-Kénitra,Rabat,"152 Rue Hassan II, Rabat",Grossiste,34.0336,-6.82773,09:00,17:00,1
+774,Restaurant Berrada,Fès-Meknès,Fès,"4 Boulevard des FAR, Fès",Restaurant,34.04174,-5.0251,08:00,18:00,3
+775,Épicerie El Idrissi,Fès-Meknès,Meknès,"149 Boulevard Ibn Sina, Meknès",Épicerie,33.88228,-5.55707,08:00,12:00,3
+776,Épicerie Lahlou,Casablanca-Settat,Casablanca,"144 Avenue Moulay Youssef, Casablanca",Épicerie,33.58007,-7.59661,09:00,17:00,1
+777,Restaurant El Idrissi,Marrakech-Safi,Marrakech,"132 Avenue Mohammed V, Marrakech",Restaurant,31.66529,-7.95863,14:00,18:00,4
+778,Grossiste Kettani Distribution,Oriental,Oujda,"15 Avenue Moulay Youssef, Oujda",Grossiste,34.67977,-1.94365,08:00,12:00,5
+779,Épicerie Raji,Tanger-Tétouan-Al Hoceïma,Tétouan,"146 Avenue Al Massira, Tétouan",Épicerie,35.59444,-5.30786,08:00,12:00,2
+780,Grossiste Guessous Distribution,Casablanca-Settat,Casablanca,"73 Avenue Ibn Battouta, Casablanca",Grossiste,33.57449,-7.61258,14:00,18:00,1
+781,Épicerie Benkirane,Tanger-Tétouan-Al Hoceïma,Tétouan,"106 Avenue des FAR, Tétouan",Épicerie,35.58224,-5.36866,14:00,18:00,2
+782,Épicerie Cherkaoui,Marrakech-Safi,Marrakech,"73 Boulevard des FAR, Marrakech",Épicerie,31.6812,-8.0159,14:00,18:00,4
+783,Restaurant Raji,Oriental,Oujda,"169 Boulevard Al Qods, Oujda",Restaurant,34.71745,-1.94754,08:00,12:00,5
+784,Épicerie Cherkaoui,Casablanca-Settat,Casablanca,"7 Avenue Hassan II, Casablanca",Épicerie,33.57548,-7.61603,08:00,18:00,1
+785,Épicerie Kettani,Fès-Meknès,Fès,"121 Boulevard Moulay Youssef, Fès",Épicerie,34.03953,-5.02942,09:00,17:00,3
+786,Restaurant Guessous,Marrakech-Safi,Marrakech,"62 Rue des FAR, Marrakech",Restaurant,31.60844,-7.99353,08:00,12:00,4
+787,Grossiste Berrada Distribution,Rabat-Salé-Kénitra,Rabat,"139 Avenue des FAR, Rabat",Grossiste,34.01571,-6.87097,09:00,17:00,1
+788,Restaurant Ouazzani,Tanger-Tétouan-Al Hoceïma,Tanger,"156 Avenue Mohammed V, Tanger",Restaurant,35.76878,-5.81313,08:00,12:00,2
+789,Épicerie Raji,Marrakech-Safi,Marrakech,"174 Avenue des FAR, Marrakech",Épicerie,31.65502,-8.00459,09:00,17:00,4
+790,Restaurant Lahlou,Marrakech-Safi,Marrakech,"182 Avenue Al Qods, Marrakech",Restaurant,31.65198,-8.00791,09:00,17:00,4
+791,Supermarché Lahlou,Casablanca-Settat,Casablanca,"4 Boulevard Mohammed V, Casablanca",Supermarché,33.53982,-7.60159,09:00,17:00,1
+792,Épicerie Bennani,Tanger-Tétouan-Al Hoceïma,Tanger,"108 Avenue Mohammed V, Tanger",Épicerie,35.78881,-5.80421,09:00,17:00,2
+793,Épicerie Fassi,Casablanca-Settat,Casablanca,"92 Boulevard Al Massira, Casablanca",Épicerie,33.57044,-7.58335,08:00,18:00,1
+794,Grossiste Haddad Distribution,Rabat-Salé-Kénitra,Kénitra,"59 Rue Hassan II, Kénitra",Grossiste,34.23139,-6.58319,08:00,18:00,1
+795,Restaurant Raji,Casablanca-Settat,El Jadida,"46 Avenue Omar Ibn Al Khattab, El Jadida",Restaurant,33.27169,-8.54369,09:00,17:00,1
+796,Grossiste Bennani Distribution,Rabat-Salé-Kénitra,Rabat,"138 Boulevard des FAR, Rabat",Grossiste,34.0648,-6.87588,08:00,18:00,1
+797,Épicerie Sebti,Casablanca-Settat,Casablanca,"77 Boulevard Al Massira, Casablanca",Épicerie,33.58101,-7.62815,08:00,18:00,1
+798,Épicerie Cherkaoui,Rabat-Salé-Kénitra,Rabat,"140 Rue Omar Ibn Al Khattab, Rabat",Épicerie,34.04216,-6.80239,08:00,18:00,1
+799,Épicerie Raji,Fès-Meknès,Fès,"18 Rue Allal Ben Abdellah, Fès",Épicerie,34.05612,-4.98438,08:00,12:00,3
+800,Épicerie Naciri,Fès-Meknès,Meknès,"139 Rue Ibn Sina, Meknès",Épicerie,33.93537,-5.57315,09:00,17:00,3
+801,Supermarché Bennani,Fès-Meknès,Fès,"67 Boulevard Ibn Battouta, Fès",Supermarché,34.05494,-5.01723,09:00,17:00,3
+802,Épicerie Benjelloun,Casablanca-Settat,Casablanca,"123 Avenue Allal Ben Abdellah, Casablanca",Épicerie,33.53327,-7.61456,08:00,12:00,1
+803,Restaurant Slaoui,Casablanca-Settat,Casablanca,"164 Rue Hassan II, Casablanca",Restaurant,33.63339,-7.61638,08:00,12:00,1
+804,Grossiste Raji Distribution,Rabat-Salé-Kénitra,Rabat,"41 Rue Zerktouni, Rabat",Grossiste,34.05287,-6.82779,14:00,18:00,1
+805,Grossiste Zniber Distribution,Fès-Meknès,Meknès,"189 Avenue Allal Ben Abdellah, Meknès",Grossiste,33.87821,-5.55593,09:00,17:00,3
+806,Épicerie Guessous,Marrakech-Safi,Marrakech,"43 Avenue Ibn Sina, Marrakech",Épicerie,31.59861,-7.91866,08:00,18:00,4
+807,Épicerie Kettani,Marrakech-Safi,Marrakech,"195 Avenue Moulay Youssef, Marrakech",Épicerie,31.64464,-7.94359,14:00,18:00,4
+808,Supermarché El Idrissi,Rabat-Salé-Kénitra,Rabat,"180 Rue Zerktouni, Rabat",Supermarché,34.01255,-6.80232,08:00,12:00,1
+809,Épicerie Raji,Tanger-Tétouan-Al Hoceïma,Tétouan,"106 Rue Mohammed V, Tétouan",Épicerie,35.5884,-5.34826,08:00,18:00,2
+810,Épicerie Tazi,Rabat-Salé-Kénitra,Rabat,"57 Rue des FAR, Rabat",Épicerie,34.0432,-6.85428,09:00,17:00,1
+811,Épicerie Amrani,Fès-Meknès,Meknès,"2 Rue Abdelmoumen, Meknès",Épicerie,33.87651,-5.52937,14:00,18:00,3
+812,Supermarché Chraibi,Rabat-Salé-Kénitra,Kénitra,"114 Boulevard des FAR, Kénitra",Supermarché,34.22752,-6.59066,08:00,18:00,1
+813,Épicerie Sebti,Fès-Meknès,Fès,"60 Avenue Al Massira, Fès",Épicerie,34.04467,-4.95139,14:00,18:00,3
+814,Épicerie Benali,Rabat-Salé-Kénitra,Kénitra,"127 Boulevard Abdelmoumen, Kénitra",Épicerie,34.245,-6.56807,08:00,12:00,1
+815,Épicerie Kettani,Rabat-Salé-Kénitra,Rabat,"183 Rue Ibn Sina, Rabat",Épicerie,34.02528,-6.83373,08:00,12:00,1
+816,Épicerie El Fassi,Souss-Massa,Agadir,"109 Rue Al Qods, Agadir",Épicerie,30.3875,-9.59429,09:00,17:00,4
+817,Épicerie Cherkaoui,Casablanca-Settat,Casablanca,"170 Rue Abdelmoumen, Casablanca",Épicerie,33.56553,-7.53759,08:00,12:00,1
+818,Épicerie Lahlou,Fès-Meknès,Fès,"176 Boulevard Mohammed V, Fès",Épicerie,34.05455,-5.04331,08:00,12:00,3
+819,Épicerie Raji,Casablanca-Settat,Casablanca,"59 Rue Hassan II, Casablanca",Épicerie,33.59128,-7.53465,08:00,18:00,1
+820,Épicerie Amrani,Casablanca-Settat,Casablanca,"11 Avenue Hassan II, Casablanca",Épicerie,33.54945,-7.59538,08:00,12:00,1
+821,Supermarché Sebti,Casablanca-Settat,Casablanca,"59 Boulevard Abdelmoumen, Casablanca",Supermarché,33.53805,-7.63198,08:00,12:00,1
+822,Restaurant Benjelloun,Rabat-Salé-Kénitra,Rabat,"187 Rue Al Qods, Rabat",Restaurant,34.02137,-6.86417,14:00,18:00,1
+823,Supermarché El Idrissi,Marrakech-Safi,Marrakech,"127 Rue Abdelmoumen, Marrakech",Supermarché,31.64633,-8.03062,08:00,12:00,4
+824,Épicerie Benali,Tanger-Tétouan-Al Hoceïma,Tanger,"81 Boulevard Hassan II, Tanger",Épicerie,35.77166,-5.81439,09:00,17:00,2
+825,Épicerie Tazi,Rabat-Salé-Kénitra,Rabat,"130 Rue Ibn Battouta, Rabat",Épicerie,34.00554,-6.87275,08:00,18:00,1
+826,Épicerie Slaoui,Casablanca-Settat,El Jadida,"121 Rue Al Massira, El Jadida",Épicerie,33.24053,-8.49564,14:00,18:00,1
+827,Épicerie Slaoui,Tanger-Tétouan-Al Hoceïma,Tétouan,"72 Rue Mohammed V, Tétouan",Épicerie,35.62357,-5.33437,08:00,18:00,2
+828,Restaurant Ouazzani,Casablanca-Settat,Casablanca,"185 Boulevard Moulay Youssef, Casablanca",Restaurant,33.57925,-7.60996,09:00,17:00,1
+829,Épicerie Guessous,Tanger-Tétouan-Al Hoceïma,Tanger,"180 Avenue Mohammed V, Tanger",Épicerie,35.71051,-5.84204,14:00,18:00,2
+830,Épicerie El Idrissi,Marrakech-Safi,Marrakech,"143 Rue Omar Ibn Al Khattab, Marrakech",Épicerie,31.6356,-8.0202,08:00,12:00,4
+831,Épicerie Guessous,Oriental,Oujda,"74 Rue Ibn Sina, Oujda",Épicerie,34.74272,-1.92025,09:00,17:00,5
+832,Supermarché Chraibi,Tanger-Tétouan-Al Hoceïma,Tanger,"136 Boulevard Moulay Youssef, Tanger",Supermarché,35.72088,-5.75678,08:00,12:00,2
+833,Épicerie Benali,Oriental,Oujda,"32 Boulevard Omar Ibn Al Khattab, Oujda",Épicerie,34.68229,-1.88526,08:00,18:00,5
+834,Épicerie Naciri,Casablanca-Settat,Casablanca,"82 Avenue Ibn Battouta, Casablanca",Épicerie,33.56631,-7.59774,08:00,12:00,1
+835,Épicerie Amrani,Rabat-Salé-Kénitra,Rabat,"76 Rue Hassan II, Rabat",Épicerie,34.02378,-6.85995,08:00,12:00,1
+836,Restaurant Lahlou,Souss-Massa,Agadir,"120 Boulevard des FAR, Agadir",Restaurant,30.43363,-9.59938,09:00,17:00,4
+837,Grossiste Naciri Distribution,Marrakech-Safi,Marrakech,"123 Rue Zerktouni, Marrakech",Grossiste,31.6637,-7.9772,09:00,17:00,4
+838,Restaurant Berrada,Fès-Meknès,Meknès,"8 Avenue Al Qods, Meknès",Restaurant,33.89604,-5.55987,09:00,17:00,3
+839,Épicerie Naciri,Casablanca-Settat,Casablanca,"181 Boulevard Omar Ibn Al Khattab, Casablanca",Épicerie,33.61142,-7.5739,09:00,17:00,1
+840,Grossiste Tazi Distribution,Casablanca-Settat,Casablanca,"5 Boulevard Al Massira, Casablanca",Grossiste,33.56957,-7.6184,09:00,17:00,1
+841,Épicerie Alaoui,Casablanca-Settat,Casablanca,"123 Boulevard Abdelmoumen, Casablanca",Épicerie,33.5626,-7.61855,08:00,18:00,1
+842,Épicerie Berrada,Casablanca-Settat,Casablanca,"133 Rue Moulay Youssef, Casablanca",Épicerie,33.55302,-7.57869,14:00,18:00,1
+843,Restaurant Zniber,Casablanca-Settat,Casablanca,"141 Avenue Allal Ben Abdellah, Casablanca",Restaurant,33.51859,-7.62486,08:00,18:00,1
+844,Épicerie Chraibi,Fès-Meknès,Fès,"81 Avenue Mohammed V, Fès",Épicerie,34.04137,-4.97843,08:00,18:00,3
+845,Restaurant Bennani,Fès-Meknès,Fès,"199 Rue Ibn Battouta, Fès",Restaurant,34.09472,-5.00073,14:00,18:00,3
+846,Grossiste Naciri Distribution,Souss-Massa,Agadir,"8 Avenue Zerktouni, Agadir",Grossiste,30.44155,-9.65294,08:00,18:00,4
+847,Supermarché Benjelloun,Tanger-Tétouan-Al Hoceïma,Tanger,"115 Avenue Abdelmoumen, Tanger",Supermarché,35.7801,-5.83072,08:00,12:00,2
+848,Épicerie Ouazzani,Casablanca-Settat,Casablanca,"4 Boulevard des FAR, Casablanca",Épicerie,33.56071,-7.64035,08:00,18:00,1
+849,Épicerie Chraibi,Souss-Massa,Agadir,"155 Rue Mohammed V, Agadir",Épicerie,30.42047,-9.5773,09:00,17:00,4
+850,Restaurant Benali,Casablanca-Settat,Casablanca,"80 Rue Omar Ibn Al Khattab, Casablanca",Restaurant,33.60264,-7.59726,14:00,18:00,1
+851,Restaurant El Idrissi,Fès-Meknès,Meknès,"179 Avenue Omar Ibn Al Khattab, Meknès",Restaurant,33.95376,-5.49177,08:00,12:00,3
+852,Supermarché Sebti,Casablanca-Settat,Casablanca,"12 Boulevard Hassan II, Casablanca",Supermarché,33.61774,-7.55766,08:00,12:00,1
+853,Supermarché Alaoui,Fès-Meknès,Fès,"133 Avenue Allal Ben Abdellah, Fès",Supermarché,34.05726,-5.03212,08:00,18:00,3
+854,Supermarché Fassi,Rabat-Salé-Kénitra,Kénitra,"55 Avenue Abdelmoumen, Kénitra",Supermarché,34.26205,-6.64082,09:00,17:00,1
+855,Épicerie Raji,Marrakech-Safi,Marrakech,"161 Avenue Ibn Sina, Marrakech",Épicerie,31.63579,-8.00375,08:00,12:00,4
+856,Supermarché Berrada,Marrakech-Safi,Marrakech,"102 Boulevard Al Massira, Marrakech",Supermarché,31.60689,-8.01774,14:00,18:00,4
+857,Grossiste Naciri Distribution,Souss-Massa,Agadir,"145 Boulevard Abdelmoumen, Agadir",Grossiste,30.38435,-9.54333,08:00,12:00,4
+858,Épicerie Berrada,Casablanca-Settat,Casablanca,"110 Rue Ibn Sina, Casablanca",Épicerie,33.5393,-7.59011,09:00,17:00,1
+859,Restaurant Slaoui,Souss-Massa,Agadir,"148 Avenue Hassan II, Agadir",Restaurant,30.42929,-9.5701,14:00,18:00,4
+860,Épicerie Benkirane,Rabat-Salé-Kénitra,Kénitra,"135 Rue Ibn Battouta, Kénitra",Épicerie,34.25224,-6.58875,14:00,18:00,1
+861,Épicerie Skalli,Casablanca-Settat,El Jadida,"84 Avenue Mohammed V, El Jadida",Épicerie,33.18752,-8.50609,09:00,17:00,1
+862,Supermarché Sebti,Tanger-Tétouan-Al Hoceïma,Tanger,"34 Boulevard Moulay Youssef, Tanger",Supermarché,35.75838,-5.83498,09:00,17:00,2
+863,Restaurant Ouazzani,Rabat-Salé-Kénitra,Rabat,"180 Boulevard Mohammed V, Rabat",Restaurant,34.01135,-6.8084,08:00,18:00,1
+864,Supermarché Slaoui,Oriental,Oujda,"76 Boulevard Zerktouni, Oujda",Supermarché,34.64621,-1.89925,08:00,12:00,5
+865,Supermarché Berrada,Fès-Meknès,Fès,"102 Avenue des FAR, Fès",Supermarché,34.02199,-5.03202,08:00,12:00,3
+866,Épicerie Benkirane,Rabat-Salé-Kénitra,Rabat,"187 Boulevard Al Qods, Rabat",Épicerie,34.01127,-6.79292,08:00,12:00,1
+867,Restaurant Zniber,Casablanca-Settat,Casablanca,"115 Avenue Hassan II, Casablanca",Restaurant,33.5546,-7.59858,08:00,18:00,1
+868,Supermarché Kettani,Casablanca-Settat,Casablanca,"142 Rue des FAR, Casablanca",Supermarché,33.6009,-7.60347,09:00,17:00,1
+869,Épicerie Berrada,Fès-Meknès,Fès,"99 Boulevard Ibn Battouta, Fès",Épicerie,33.97601,-5.08519,08:00,12:00,3
+870,Grossiste Benkirane Distribution,Casablanca-Settat,Casablanca,"111 Avenue Zerktouni, Casablanca",Grossiste,33.51353,-7.57077,08:00,12:00,1
+871,Grossiste Naciri Distribution,Casablanca-Settat,Casablanca,"75 Rue Mohammed V, Casablanca",Grossiste,33.5732,-7.58677,08:00,12:00,1
+872,Supermarché Benkirane,Casablanca-Settat,Casablanca,"144 Boulevard Mohammed V, Casablanca",Supermarché,33.57598,-7.5868,08:00,18:00,1
+873,Supermarché Benkirane,Tanger-Tétouan-Al Hoceïma,Tétouan,"66 Avenue des FAR, Tétouan",Supermarché,35.59063,-5.38048,09:00,17:00,2
+874,Épicerie Bennani,Casablanca-Settat,Casablanca,"147 Boulevard Hassan II, Casablanca",Épicerie,33.55693,-7.60706,08:00,12:00,1
+875,Épicerie El Fassi,Casablanca-Settat,Casablanca,"51 Avenue Mohammed V, Casablanca",Épicerie,33.54556,-7.60089,08:00,12:00,1
+876,Épicerie El Fassi,Tanger-Tétouan-Al Hoceïma,Tanger,"69 Avenue Ibn Battouta, Tanger",Épicerie,35.75928,-5.82011,14:00,18:00,2
+877,Épicerie Fassi,Rabat-Salé-Kénitra,Rabat,"64 Boulevard des FAR, Rabat",Épicerie,34.00765,-6.82243,14:00,18:00,1
+878,Épicerie Guessous,Tanger-Tétouan-Al Hoceïma,Tétouan,"138 Boulevard Abdelmoumen, Tétouan",Épicerie,35.62503,-5.37533,08:00,18:00,2
+879,Supermarché Mansouri,Rabat-Salé-Kénitra,Kénitra,"45 Avenue Moulay Youssef, Kénitra",Supermarché,34.25127,-6.55173,08:00,12:00,1
+880,Épicerie Berrada,Tanger-Tétouan-Al Hoceïma,Tanger,"195 Rue Zerktouni, Tanger",Épicerie,35.7579,-5.83637,08:00,12:00,2
+881,Supermarché Chraibi,Tanger-Tétouan-Al Hoceïma,Tanger,"43 Rue Omar Ibn Al Khattab, Tanger",Supermarché,35.83376,-5.84913,08:00,12:00,2
+882,Épicerie Amrani,Tanger-Tétouan-Al Hoceïma,Tanger,"41 Boulevard Ibn Battouta, Tanger",Épicerie,35.75366,-5.82805,09:00,17:00,2
+883,Supermarché Benali,Casablanca-Settat,Casablanca,"155 Rue Hassan II, Casablanca",Supermarché,33.58978,-7.63058,14:00,18:00,1
+884,Restaurant Sebti,Rabat-Salé-Kénitra,Rabat,"87 Avenue Omar Ibn Al Khattab, Rabat",Restaurant,34.04029,-6.83462,14:00,18:00,1
+885,Épicerie Sebti,Casablanca-Settat,Casablanca,"85 Rue Ibn Battouta, Casablanca",Épicerie,33.59504,-7.63607,08:00,12:00,1
+886,Supermarché Kettani,Casablanca-Settat,Casablanca,"181 Avenue des FAR, Casablanca",Supermarché,33.58178,-7.62063,14:00,18:00,1
+887,Supermarché Mansouri,Marrakech-Safi,Marrakech,"187 Avenue Hassan II, Marrakech",Supermarché,31.63532,-8.04166,14:00,18:00,4
+888,Épicerie Amrani,Casablanca-Settat,Casablanca,"121 Avenue Omar Ibn Al Khattab, Casablanca",Épicerie,33.57611,-7.59505,08:00,12:00,1
+889,Supermarché Naciri,Casablanca-Settat,Casablanca,"154 Avenue Allal Ben Abdellah, Casablanca",Supermarché,33.55582,-7.54151,14:00,18:00,1
+890,Épicerie El Fassi,Fès-Meknès,Fès,"84 Avenue Al Qods, Fès",Épicerie,34.04287,-5.00381,09:00,17:00,3
+891,Restaurant Alaoui,Tanger-Tétouan-Al Hoceïma,Tanger,"102 Avenue Ibn Battouta, Tanger",Restaurant,35.82036,-5.81469,08:00,12:00,2
+892,Épicerie Amrani,Casablanca-Settat,Casablanca,"51 Rue Omar Ibn Al Khattab, Casablanca",Épicerie,33.60942,-7.51923,09:00,17:00,1
+893,Supermarché Guessous,Casablanca-Settat,Casablanca,"187 Avenue Allal Ben Abdellah, Casablanca",Supermarché,33.58222,-7.57768,08:00,18:00,1
+894,Épicerie El Fassi,Casablanca-Settat,Casablanca,"70 Avenue Mohammed V, Casablanca",Épicerie,33.59877,-7.61276,14:00,18:00,1
+895,Épicerie Guessous,Rabat-Salé-Kénitra,Rabat,"106 Rue Ibn Sina, Rabat",Épicerie,33.99482,-6.86043,09:00,17:00,1
+896,Restaurant Tazi,Oriental,Nador,"112 Boulevard Al Massira, Nador",Restaurant,35.16028,-2.93348,08:00,18:00,5
+897,Supermarché Skalli,Rabat-Salé-Kénitra,Kénitra,"182 Avenue Ibn Battouta, Kénitra",Supermarché,34.28944,-6.59919,09:00,17:00,1
+898,Grossiste Bennani Distribution,Tanger-Tétouan-Al Hoceïma,Tanger,"77 Boulevard Al Qods, Tanger",Grossiste,35.80412,-5.85074,09:00,17:00,2
+899,Grossiste El Fassi Distribution,Tanger-Tétouan-Al Hoceïma,Tanger,"134 Avenue Zerktouni, Tanger",Grossiste,35.73637,-5.80444,08:00,12:00,2
+900,Supermarché Benjelloun,Souss-Massa,Agadir,"105 Boulevard Omar Ibn Al Khattab, Agadir",Supermarché,30.41329,-9.56732,08:00,18:00,4
+901,Supermarché Fassi,Marrakech-Safi,Marrakech,"5 Boulevard Abdelmoumen, Marrakech",Supermarché,31.69494,-8.03051,08:00,18:00,4
+902,Épicerie Alaoui,Casablanca-Settat,Casablanca,"149 Avenue Allal Ben Abdellah, Casablanca",Épicerie,33.57599,-7.61435,08:00,12:00,1
+903,Restaurant Naciri,Casablanca-Settat,Casablanca,"134 Avenue Allal Ben Abdellah, Casablanca",Restaurant,33.6278,-7.60372,14:00,18:00,1
+904,Épicerie Benkirane,Tanger-Tétouan-Al Hoceïma,Tanger,"81 Avenue Mohammed V, Tanger",Épicerie,35.76571,-5.81603,08:00,18:00,2
+905,Épicerie El Fassi,Marrakech-Safi,Marrakech,"7 Rue Zerktouni, Marrakech",Épicerie,31.63689,-7.94681,14:00,18:00,4
+906,Grossiste Guessous Distribution,Casablanca-Settat,Casablanca,"102 Avenue Ibn Battouta, Casablanca",Grossiste,33.56394,-7.50874,08:00,12:00,1
+907,Restaurant Benkirane,Rabat-Salé-Kénitra,Rabat,"45 Avenue Al Massira, Rabat",Restaurant,34.04918,-6.85557,08:00,18:00,1
+908,Épicerie Cherkaoui,Rabat-Salé-Kénitra,Rabat,"60 Avenue Ibn Sina, Rabat",Épicerie,34.06163,-6.85407,09:00,17:00,1
+909,Épicerie Benkirane,Rabat-Salé-Kénitra,Rabat,"64 Boulevard Omar Ibn Al Khattab, Rabat",Épicerie,33.98985,-6.82394,09:00,17:00,1
+910,Grossiste Guessous Distribution,Fès-Meknès,Fès,"43 Rue Al Massira, Fès",Grossiste,34.02253,-5.02077,09:00,17:00,3
+911,Épicerie Skalli,Souss-Massa,Agadir,"115 Boulevard Hassan II, Agadir",Épicerie,30.45525,-9.60233,08:00,18:00,4
+912,Restaurant Naciri,Fès-Meknès,Fès,"9 Avenue Ibn Battouta, Fès",Restaurant,34.02921,-5.01275,14:00,18:00,3
+913,Supermarché Benkirane,Casablanca-Settat,Casablanca,"110 Boulevard Al Qods, Casablanca",Supermarché,33.5583,-7.66845,14:00,18:00,1
+914,Supermarché Alaoui,Casablanca-Settat,Casablanca,"7 Avenue Omar Ibn Al Khattab, Casablanca",Supermarché,33.60339,-7.5861,08:00,18:00,1
+915,Restaurant Sebti,Oriental,Nador,"102 Rue Al Massira, Nador",Restaurant,35.2012,-2.93897,08:00,18:00,5
+916,Épicerie Berrada,Fès-Meknès,Fès,"133 Avenue Moulay Youssef, Fès",Épicerie,34.01961,-4.96216,08:00,18:00,3
+917,Supermarché Bennani,Casablanca-Settat,Casablanca,"75 Avenue Al Qods, Casablanca",Supermarché,33.57947,-7.58964,08:00,18:00,1
+918,Supermarché Tazi,Rabat-Salé-Kénitra,Rabat,"2 Avenue Allal Ben Abdellah, Rabat",Supermarché,33.98465,-6.87924,08:00,18:00,1
+919,Épicerie Alaoui,Oriental,Nador,"156 Boulevard Zerktouni, Nador",Épicerie,35.14124,-2.94124,08:00,18:00,5
+920,Restaurant Raji,Oriental,Oujda,"53 Rue Al Massira, Oujda",Restaurant,34.68512,-1.97133,14:00,18:00,5
+921,Supermarché Cherkaoui,Fès-Meknès,Meknès,"55 Boulevard Mohammed V, Meknès",Supermarché,33.89444,-5.58363,08:00,12:00,3
+922,Supermarché Alaoui,Marrakech-Safi,Marrakech,"6 Avenue Al Massira, Marrakech",Supermarché,31.60049,-7.96203,08:00,12:00,4
+923,Épicerie Zniber,Tanger-Tétouan-Al Hoceïma,Tanger,"166 Boulevard Omar Ibn Al Khattab, Tanger",Épicerie,35.73802,-5.84142,08:00,18:00,2
+924,Restaurant Kettani,Tanger-Tétouan-Al Hoceïma,Tanger,"91 Avenue Zerktouni, Tanger",Restaurant,35.72755,-5.80632,09:00,17:00,2
+925,Épicerie Benjelloun,Casablanca-Settat,Casablanca,"40 Avenue Abdelmoumen, Casablanca",Épicerie,33.58675,-7.64881,08:00,18:00,1
+926,Restaurant Zniber,Marrakech-Safi,Marrakech,"52 Rue Moulay Youssef, Marrakech",Restaurant,31.57047,-7.98837,08:00,18:00,4
+927,Restaurant Raji,Marrakech-Safi,Marrakech,"80 Boulevard Abdelmoumen, Marrakech",Restaurant,31.59915,-7.99537,14:00,18:00,4
+928,Épicerie Benjelloun,Casablanca-Settat,Casablanca,"190 Avenue Abdelmoumen, Casablanca",Épicerie,33.51721,-7.56112,08:00,18:00,1
+929,Restaurant Kettani,Rabat-Salé-Kénitra,Kénitra,"24 Avenue Ibn Sina, Kénitra",Restaurant,34.27357,-6.56002,09:00,17:00,1
+930,Épicerie Haddad,Tanger-Tétouan-Al Hoceïma,Tanger,"184 Avenue Allal Ben Abdellah, Tanger",Épicerie,35.70542,-5.81473,09:00,17:00,2
+931,Épicerie Amrani,Casablanca-Settat,Casablanca,"31 Boulevard Al Qods, Casablanca",Épicerie,33.57405,-7.54356,08:00,18:00,1
+932,Épicerie Raji,Rabat-Salé-Kénitra,Rabat,"170 Avenue Hassan II, Rabat",Épicerie,34.07009,-6.85264,08:00,18:00,1
+933,Restaurant Ouazzani,Fès-Meknès,Meknès,"67 Avenue Al Massira, Meknès",Restaurant,33.9437,-5.50725,08:00,12:00,3
+934,Grossiste Cherkaoui Distribution,Rabat-Salé-Kénitra,Kénitra,"15 Boulevard Moulay Youssef, Kénitra",Grossiste,34.20682,-6.61153,08:00,18:00,1
+935,Grossiste Zniber Distribution,Fès-Meknès,Fès,"79 Avenue des FAR, Fès",Grossiste,34.04205,-5.03273,09:00,17:00,3
+936,Restaurant Sebti,Tanger-Tétouan-Al Hoceïma,Tétouan,"1 Avenue Ibn Sina, Tétouan",Restaurant,35.54883,-5.34582,08:00,18:00,2
+937,Épicerie Cherkaoui,Fès-Meknès,Meknès,"19 Rue Zerktouni, Meknès",Épicerie,33.85771,-5.59244,14:00,18:00,3
+938,Restaurant Naciri,Oriental,Nador,"109 Avenue Omar Ibn Al Khattab, Nador",Restaurant,35.1647,-2.91632,14:00,18:00,5
+939,Restaurant Haddad,Fès-Meknès,Meknès,"92 Avenue Omar Ibn Al Khattab, Meknès",Restaurant,33.93035,-5.54426,08:00,12:00,3
+940,Épicerie Zniber,Tanger-Tétouan-Al Hoceïma,Tanger,"131 Boulevard Al Massira, Tanger",Épicerie,35.77749,-5.80184,09:00,17:00,2
+941,Supermarché Benjelloun,Oriental,Oujda,"157 Boulevard Moulay Youssef, Oujda",Supermarché,34.65995,-1.91038,14:00,18:00,5
+942,Épicerie Berrada,Marrakech-Safi,Marrakech,"1 Avenue Abdelmoumen, Marrakech",Épicerie,31.65065,-7.97942,08:00,18:00,4
+943,Restaurant Naciri,Oriental,Oujda,"129 Rue Ibn Sina, Oujda",Restaurant,34.61409,-1.89332,08:00,12:00,5
+944,Épicerie El Fassi,Casablanca-Settat,Casablanca,"114 Boulevard Zerktouni, Casablanca",Épicerie,33.55051,-7.60968,08:00,12:00,1
+945,Grossiste Sebti Distribution,Oriental,Oujda,"171 Boulevard Ibn Sina, Oujda",Grossiste,34.65668,-1.92979,14:00,18:00,5
+946,Supermarché Cherkaoui,Tanger-Tétouan-Al Hoceïma,Tétouan,"39 Boulevard Al Qods, Tétouan",Supermarché,35.58085,-5.35417,09:00,17:00,2
+947,Épicerie Benkirane,Rabat-Salé-Kénitra,Rabat,"169 Boulevard Zerktouni, Rabat",Épicerie,34.01482,-6.84248,08:00,18:00,1
+948,Épicerie Amrani,Casablanca-Settat,El Jadida,"10 Boulevard Al Qods, El Jadida",Épicerie,33.22736,-8.51292,08:00,12:00,1
+949,Supermarché El Idrissi,Tanger-Tétouan-Al Hoceïma,Tanger,"24 Avenue Mohammed V, Tanger",Supermarché,35.75426,-5.83648,09:00,17:00,2
+950,Restaurant Berrada,Casablanca-Settat,Casablanca,"58 Avenue Zerktouni, Casablanca",Restaurant,33.57377,-7.54196,08:00,12:00,1
+951,Supermarché Naciri,Casablanca-Settat,Casablanca,"113 Boulevard Allal Ben Abdellah, Casablanca",Supermarché,33.5893,-7.60309,14:00,18:00,1
+952,Restaurant Benkirane,Oriental,Nador,"147 Boulevard des FAR, Nador",Restaurant,35.17258,-2.94766,08:00,18:00,5
+953,Épicerie Benjelloun,Marrakech-Safi,Marrakech,"51 Boulevard Ibn Sina, Marrakech",Épicerie,31.62097,-8.03232,08:00,12:00,4
+954,Restaurant Cherkaoui,Rabat-Salé-Kénitra,Rabat,"96 Avenue Ibn Sina, Rabat",Restaurant,34.03295,-6.84287,09:00,17:00,1
+955,Épicerie El Idrissi,Marrakech-Safi,Marrakech,"1 Boulevard des FAR, Marrakech",Épicerie,31.65428,-7.96139,08:00,18:00,4
+956,Supermarché Kettani,Rabat-Salé-Kénitra,Rabat,"25 Avenue Ibn Sina, Rabat",Supermarché,34.00422,-6.81651,08:00,12:00,1
+957,Supermarché Kettani,Tanger-Tétouan-Al Hoceïma,Tanger,"195 Boulevard des FAR, Tanger",Supermarché,35.75772,-5.83075,08:00,18:00,2
+958,Supermarché Benjelloun,Fès-Meknès,Meknès,"88 Rue Al Massira, Meknès",Supermarché,33.92836,-5.51862,08:00,18:00,3
+959,Épicerie Sebti,Souss-Massa,Agadir,"19 Boulevard Hassan II, Agadir",Épicerie,30.39472,-9.57616,08:00,12:00,4
+960,Restaurant Benjelloun,Oriental,Oujda,"135 Boulevard Ibn Sina, Oujda",Restaurant,34.73554,-1.87521,08:00,12:00,5
+961,Épicerie Mansouri,Marrakech-Safi,Marrakech,"137 Boulevard Zerktouni, Marrakech",Épicerie,31.58933,-7.95157,14:00,18:00,4
+962,Épicerie Zniber,Casablanca-Settat,El Jadida,"90 Rue Zerktouni, El Jadida",Épicerie,33.22124,-8.4536,08:00,12:00,1
+963,Épicerie Cherkaoui,Rabat-Salé-Kénitra,Rabat,"174 Avenue Al Massira, Rabat",Épicerie,33.99239,-6.84669,14:00,18:00,1
+964,Épicerie Fassi,Rabat-Salé-Kénitra,Rabat,"105 Boulevard Mohammed V, Rabat",Épicerie,34.08654,-6.88141,08:00,12:00,1
+965,Épicerie Lahlou,Casablanca-Settat,Casablanca,"152 Rue Ibn Sina, Casablanca",Épicerie,33.558,-7.56989,14:00,18:00,1
+966,Épicerie Ouazzani,Marrakech-Safi,Marrakech,"83 Avenue Abdelmoumen, Marrakech",Épicerie,31.61447,-7.95768,09:00,17:00,4
+967,Grossiste Chraibi Distribution,Marrakech-Safi,Marrakech,"45 Rue Allal Ben Abdellah, Marrakech",Grossiste,31.61838,-7.934,14:00,18:00,4
+968,Restaurant Berrada,Oriental,Oujda,"171 Boulevard Zerktouni, Oujda",Restaurant,34.68427,-1.87016,08:00,18:00,5
+969,Épicerie Berrada,Rabat-Salé-Kénitra,Rabat,"138 Boulevard Abdelmoumen, Rabat",Épicerie,34.01105,-6.78324,09:00,17:00,1
+970,Supermarché Lahlou,Casablanca-Settat,Casablanca,"136 Avenue Ibn Battouta, Casablanca",Supermarché,33.56911,-7.5712,14:00,18:00,1
+971,Supermarché Ouazzani,Marrakech-Safi,Marrakech,"48 Avenue des FAR, Marrakech",Supermarché,31.52362,-7.97424,14:00,18:00,4
+972,Épicerie Benjelloun,Casablanca-Settat,El Jadida,"5 Avenue Abdelmoumen, El Jadida",Épicerie,33.23331,-8.54225,08:00,18:00,1
+973,Épicerie Sebti,Rabat-Salé-Kénitra,Rabat,"36 Boulevard Allal Ben Abdellah, Rabat",Épicerie,34.02143,-6.83236,08:00,12:00,1
+974,Restaurant Lahlou,Casablanca-Settat,Casablanca,"172 Avenue Hassan II, Casablanca",Restaurant,33.60426,-7.60638,08:00,12:00,1
+975,Épicerie El Fassi,Rabat-Salé-Kénitra,Rabat,"147 Rue Al Massira, Rabat",Épicerie,34.06017,-6.83525,09:00,17:00,1
+976,Épicerie Skalli,Tanger-Tétouan-Al Hoceïma,Tanger,"177 Boulevard Mohammed V, Tanger",Épicerie,35.75387,-5.83236,14:00,18:00,2
+977,Grossiste Naciri Distribution,Rabat-Salé-Kénitra,Rabat,"76 Rue Ibn Sina, Rabat",Grossiste,34.04539,-6.82745,08:00,18:00,1
+978,Épicerie Alaoui,Rabat-Salé-Kénitra,Rabat,"193 Rue Al Qods, Rabat",Épicerie,33.98785,-6.84452,09:00,17:00,1
+979,Restaurant Tazi,Marrakech-Safi,Marrakech,"161 Boulevard Allal Ben Abdellah, Marrakech",Restaurant,31.65252,-7.95305,08:00,12:00,4
+980,Supermarché Skalli,Rabat-Salé-Kénitra,Rabat,"139 Avenue Hassan II, Rabat",Supermarché,34.00373,-6.92329,14:00,18:00,1
+981,Épicerie Amrani,Tanger-Tétouan-Al Hoceïma,Tanger,"45 Boulevard des FAR, Tanger",Épicerie,35.72396,-5.8283,14:00,18:00,2
+982,Restaurant Benjelloun,Casablanca-Settat,Casablanca,"104 Boulevard des FAR, Casablanca",Restaurant,33.56753,-7.55373,09:00,17:00,1
+983,Grossiste Bennani Distribution,Rabat-Salé-Kénitra,Kénitra,"68 Rue Ibn Battouta, Kénitra",Grossiste,34.30301,-6.5241,08:00,12:00,1
+984,Restaurant Skalli,Tanger-Tétouan-Al Hoceïma,Tanger,"194 Rue Omar Ibn Al Khattab, Tanger",Restaurant,35.76493,-5.81204,08:00,18:00,2
+985,Épicerie Sebti,Rabat-Salé-Kénitra,Rabat,"27 Boulevard Al Qods, Rabat",Épicerie,34.06579,-6.79105,08:00,18:00,1
+986,Restaurant Naciri,Casablanca-Settat,Casablanca,"137 Boulevard Al Qods, Casablanca",Restaurant,33.55064,-7.58473,14:00,18:00,1
+987,Épicerie Fassi,Marrakech-Safi,Marrakech,"50 Boulevard Moulay Youssef, Marrakech",Épicerie,31.66094,-7.98101,14:00,18:00,4
+988,Épicerie Berrada,Fès-Meknès,Meknès,"109 Rue Mohammed V, Meknès",Épicerie,33.87394,-5.53142,09:00,17:00,3
+989,Supermarché Mansouri,Casablanca-Settat,Casablanca,"111 Avenue Al Qods, Casablanca",Supermarché,33.57986,-7.5899,09:00,17:00,1
+990,Épicerie Benjelloun,Casablanca-Settat,Casablanca,"73 Boulevard des FAR, Casablanca",Épicerie,33.5796,-7.61327,08:00,12:00,1
+991,Épicerie Cherkaoui,Casablanca-Settat,Casablanca,"91 Boulevard Al Qods, Casablanca",Épicerie,33.59294,-7.60526,08:00,12:00,1
+992,Supermarché Amrani,Marrakech-Safi,Marrakech,"124 Avenue Ibn Battouta, Marrakech",Supermarché,31.63702,-8.01446,09:00,17:00,4
+993,Grossiste Kettani Distribution,Rabat-Salé-Kénitra,Kénitra,"64 Avenue Ibn Sina, Kénitra",Grossiste,34.23882,-6.56435,09:00,17:00,1
+994,Restaurant Raji,Tanger-Tétouan-Al Hoceïma,Tanger,"114 Boulevard Al Qods, Tanger",Restaurant,35.78591,-5.83366,08:00,12:00,2
+995,Restaurant Lahlou,Rabat-Salé-Kénitra,Rabat,"42 Boulevard Omar Ibn Al Khattab, Rabat",Restaurant,34.07285,-6.85241,08:00,18:00,1
+996,Supermarché Benkirane,Oriental,Oujda,"88 Rue Allal Ben Abdellah, Oujda",Supermarché,34.66389,-1.9256,09:00,17:00,5
+997,Restaurant Berrada,Oriental,Oujda,"161 Avenue Al Massira, Oujda",Restaurant,34.62634,-1.89345,14:00,18:00,5
+998,Supermarché Berrada,Rabat-Salé-Kénitra,Rabat,"32 Boulevard Zerktouni, Rabat",Supermarché,34.03588,-6.81819,09:00,17:00,1
+999,Épicerie Kettani,Casablanca-Settat,Casablanca,"137 Avenue Hassan II, Casablanca",Épicerie,33.56316,-7.62372,09:00,17:00,1
+1000,Restaurant Zniber,Tanger-Tétouan-Al Hoceïma,Tanger,"82 Boulevard Allal Ben Abdellah, Tanger",Restaurant,35.75557,-5.87263,08:00,18:00,2

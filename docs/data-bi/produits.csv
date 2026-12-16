@@ -1,0 +1,501 @@
+﻿id_produit,reference,nom,categorie,prix,poids,volume,seuil_stock,id_fournisseur
+1,SKU-00001,Couscous moyen Médina 5 kg,Alimentaire sec,51.8,5.13,0.00697,178,3
+2,SKU-00002,Couscous moyen Sahara 2 kg,Alimentaire sec,31.12,2.06,0.00275,38,37
+3,SKU-00003,Couscous moyen Atlas 5 kg,Alimentaire sec,76.56,5.07,0.00626,157,5
+4,SKU-00004,Couscous moyen Saïss 500 g,Alimentaire sec,9.29,0.5,0.00052,168,23
+5,SKU-00005,Couscous moyen Souss 500 g,Alimentaire sec,9.2,0.51,0.00068,109,33
+6,SKU-00006,Couscous moyen Atlas 1 kg,Alimentaire sec,12.63,1.01,0.00132,130,5
+7,SKU-00007,Couscous moyen Zahra 1 kg,Alimentaire sec,17.32,1.03,0.00129,185,50
+8,SKU-00008,Couscous moyen Médina 2 kg,Alimentaire sec,26.17,2.08,0.00239,171,19
+9,SKU-00009,Couscous moyen Nour 2 kg,Alimentaire sec,32.75,2.0,0.00373,25,1
+10,SKU-00010,Couscous moyen Atlas 500 g,Alimentaire sec,8.92,0.51,0.00067,191,33
+11,SKU-00011,Couscous moyen Nour 500 g,Alimentaire sec,9.5,0.51,0.00069,32,28
+12,SKU-00012,Couscous moyen Médina 500 g,Alimentaire sec,8.61,0.52,0.00054,24,33
+13,SKU-00013,Farine de blé Saïss 5 kg,Alimentaire sec,55.82,5.06,0.00678,92,38
+14,SKU-00014,Farine de blé Souss 500 g,Alimentaire sec,10.12,0.52,0.00071,154,24
+15,SKU-00015,Farine de blé Sahara 500 g,Alimentaire sec,9.29,0.51,0.00052,34,42
+16,SKU-00016,Farine de blé Oasis 2 kg,Alimentaire sec,28.64,2.04,0.00281,72,19
+17,SKU-00017,Farine de blé Médina 2 kg,Alimentaire sec,33.78,2.07,0.00351,67,28
+18,SKU-00018,Farine de blé Oasis 5 kg,Alimentaire sec,79.91,5.18,0.00851,91,8
+19,SKU-00019,Farine de blé Nour 2 kg,Alimentaire sec,32.47,2.06,0.00376,197,31
+20,SKU-00020,Haricots blancs Saïss 500 g,Alimentaire sec,8.36,0.52,0.00104,79,14
+21,SKU-00021,Haricots blancs Zahra 1 kg,Alimentaire sec,16.17,1.05,0.00147,57,35
+22,SKU-00022,Haricots blancs Sahara 2 kg,Alimentaire sec,32.74,2.04,0.00231,42,41
+23,SKU-00023,Haricots blancs Nour 1 kg,Alimentaire sec,14.85,1.03,0.00119,55,43
+24,SKU-00024,Haricots blancs Atlas 5 kg,Alimentaire sec,54.03,5.0,0.00969,43,47
+25,SKU-00025,Haricots blancs Atlas 2 kg,Alimentaire sec,31.93,2.08,0.00265,123,7
+26,SKU-00026,Haricots blancs Oasis 2 kg,Alimentaire sec,27.98,2.05,0.00355,95,7
+27,SKU-00027,Lentilles Oasis 1 kg,Alimentaire sec,15.99,1.02,0.00105,109,47
+28,SKU-00028,Lentilles Médina 2 kg,Alimentaire sec,33.99,2.01,0.00344,169,20
+29,SKU-00029,Lentilles Médina 1 kg,Alimentaire sec,16.24,1.04,0.00128,124,2
+30,SKU-00030,Lentilles Souss 500 g,Alimentaire sec,9.07,0.51,0.00077,47,15
+31,SKU-00031,Lentilles Oasis 5 kg,Alimentaire sec,62.1,5.17,0.0063,87,42
+32,SKU-00032,Lentilles Sahara 5 kg,Alimentaire sec,63.53,5.04,0.00714,76,18
+33,SKU-00033,Lentilles Oasis 2 kg,Alimentaire sec,23.62,2.1,0.00239,168,4
+34,SKU-00034,Lentilles Atlas 5 kg,Alimentaire sec,74.84,5.04,0.00819,75,37
+35,SKU-00035,Lentilles Médina 500 g,Alimentaire sec,10.31,0.5,0.00052,44,10
+36,SKU-00036,Lentilles Saïss 5 kg,Alimentaire sec,59.53,5.21,0.00695,152,18
+37,SKU-00037,Pois chiches Souss 2 kg,Alimentaire sec,25.85,2.09,0.00238,97,1
+38,SKU-00038,Pois chiches Atlas 1 kg,Alimentaire sec,17.85,1.01,0.00109,37,31
+39,SKU-00039,Pois chiches Nour 2 kg,Alimentaire sec,22.49,2.05,0.00205,144,23
+40,SKU-00040,Pois chiches Oasis 5 kg,Alimentaire sec,66.61,5.18,0.00846,57,44
+41,SKU-00041,Pois chiches Saïss 500 g,Alimentaire sec,9.19,0.52,0.00081,176,17
+42,SKU-00042,Pois chiches Saïss 5 kg,Alimentaire sec,71.7,5.09,0.00814,169,11
+43,SKU-00043,Pois chiches Sahara 1 kg,Alimentaire sec,13.58,1.03,0.00163,86,9
+44,SKU-00044,Pois chiches Médina 1 kg,Alimentaire sec,16.61,1.04,0.00131,120,11
+45,SKU-00045,Pois chiches Sahara 2 kg,Alimentaire sec,26.72,2.07,0.00208,122,23
+46,SKU-00046,Pois chiches Zahra 5 kg,Alimentaire sec,69.56,5.2,0.00523,137,5
+47,SKU-00047,Pois chiches Médina 500 g,Alimentaire sec,7.92,0.51,0.00067,32,21
+48,SKU-00048,Pois chiches Atlas 5 kg,Alimentaire sec,64.85,5.03,0.00614,78,43
+49,SKU-00049,Pâtes spaghetti Sahara 2 kg,Alimentaire sec,28.47,2.09,0.00225,50,39
+50,SKU-00050,Pâtes spaghetti Nour 1 kg,Alimentaire sec,13.89,1.04,0.00108,145,32
+51,SKU-00051,Pâtes spaghetti Nour 5 kg,Alimentaire sec,55.19,5.2,0.00864,32,45
+52,SKU-00052,Pâtes spaghetti Atlas 5 kg,Alimentaire sec,56.65,5.02,0.00657,113,40
+53,SKU-00053,Pâtes spaghetti Nour 500 g,Alimentaire sec,8.83,0.51,0.00056,151,33
+54,SKU-00054,Pâtes spaghetti Atlas 2 kg,Alimentaire sec,23.36,2.07,0.00318,190,44
+55,SKU-00055,Riz long grain Oasis 2 kg,Alimentaire sec,33.57,2.0,0.00278,71,7
+56,SKU-00056,Riz long grain Zahra 1 kg,Alimentaire sec,15.03,1.05,0.00106,21,41
+57,SKU-00057,Riz long grain Atlas 1 kg,Alimentaire sec,17.45,1.02,0.00103,150,15
+58,SKU-00058,Riz long grain Sahara 5 kg,Alimentaire sec,80.23,5.18,0.00544,20,37
+59,SKU-00059,Riz long grain Saïss 500 g,Alimentaire sec,8.04,0.52,0.00058,31,46
+60,SKU-00060,Riz long grain Médina 2 kg,Alimentaire sec,30.02,2.04,0.00321,198,25
+61,SKU-00061,Riz long grain Zahra 2 kg,Alimentaire sec,32.66,2.03,0.00307,175,5
+62,SKU-00062,Semoule fine Oasis 2 kg,Alimentaire sec,29.81,2.06,0.00266,147,19
+63,SKU-00063,Semoule fine Saïss 2 kg,Alimentaire sec,27.35,2.06,0.00264,170,21
+64,SKU-00064,Semoule fine Souss 5 kg,Alimentaire sec,63.93,5.1,0.00678,33,47
+65,SKU-00065,Semoule fine Sahara 1 kg,Alimentaire sec,12.82,1.03,0.00126,36,48
+66,SKU-00066,Semoule fine Atlas 2 kg,Alimentaire sec,28.62,2.09,0.00297,74,29
+67,SKU-00067,Semoule fine Saïss 1 kg,Alimentaire sec,18.56,1.02,0.00117,24,48
+68,SKU-00068,Semoule fine Sahara 5 kg,Alimentaire sec,79.76,5.05,0.00757,179,22
+69,SKU-00069,Semoule fine Sahara 500 g,Alimentaire sec,7.92,0.51,0.00077,30,21
+70,SKU-00070,Semoule fine Médina 5 kg,Alimentaire sec,72.17,5.1,0.00905,117,42
+71,SKU-00071,Semoule fine Nour 2 kg,Alimentaire sec,25.82,2.01,0.00338,173,34
+72,SKU-00072,Sucre en poudre Zahra 5 kg,Alimentaire sec,78.09,5.04,0.00545,152,27
+73,SKU-00073,Sucre en poudre Saïss 500 g,Alimentaire sec,7.94,0.52,0.00072,62,23
+74,SKU-00074,Sucre en poudre Nour 5 kg,Alimentaire sec,79.08,5.08,0.00827,104,36
+75,SKU-00075,Sucre en poudre Atlas 500 g,Alimentaire sec,10.31,0.52,0.00059,118,38
+76,SKU-00076,Sucre en poudre Médina 2 kg,Alimentaire sec,23.61,2.02,0.0026,158,25
+77,SKU-00077,Sucre en poudre Sahara 2 kg,Alimentaire sec,22.92,2.01,0.00394,96,2
+78,SKU-00078,Sucre en poudre Oasis 2 kg,Alimentaire sec,32.22,2.08,0.00316,71,6
+79,SKU-00079,Sucre en poudre Nour 500 g,Alimentaire sec,8.27,0.52,0.00088,163,8
+80,SKU-00080,Sucre en poudre Atlas 1 kg,Alimentaire sec,15.81,1.01,0.00122,179,24
+81,SKU-00081,Sucre en poudre Médina 1 kg,Alimentaire sec,18.09,1.01,0.00158,108,31
+82,SKU-00082,Sucre en poudre Souss 1 kg,Alimentaire sec,16.0,1.01,0.0019,25,41
+83,SKU-00083,Vermicelle Sahara 500 g,Alimentaire sec,8.99,0.51,0.00097,110,12
+84,SKU-00084,Vermicelle Oasis 500 g,Alimentaire sec,9.14,0.51,0.00064,180,40
+85,SKU-00085,Vermicelle Médina 500 g,Alimentaire sec,7.99,0.51,0.001,198,34
+86,SKU-00086,Vermicelle Médina 5 kg,Alimentaire sec,80.06,5.01,0.00542,92,3
+87,SKU-00087,Vermicelle Zahra 500 g,Alimentaire sec,8.73,0.51,0.00088,47,18
+88,SKU-00088,Vermicelle Souss 2 kg,Alimentaire sec,24.47,2.1,0.00261,122,16
+89,SKU-00089,Vermicelle Saïss 2 kg,Alimentaire sec,25.63,2.07,0.00287,169,45
+90,SKU-00090,Vermicelle Zahra 5 kg,Alimentaire sec,79.93,5.12,0.0071,190,47
+91,SKU-00091,Vermicelle Saïss 500 g,Alimentaire sec,8.08,0.5,0.00093,29,41
+92,SKU-00092,Vermicelle Atlas 2 kg,Alimentaire sec,32.61,2.03,0.00225,72,27
+93,SKU-00093,Boisson gazeuse Oasis 1 L,Boissons,12.69,1.07,0.00113,105,25
+94,SKU-00094,"Boisson gazeuse Atlas 1,5 L",Boissons,18.07,1.61,0.00318,37,16
+95,SKU-00095,"Boisson gazeuse Zahra 1,5 L",Boissons,18.97,1.62,0.00275,179,39
+96,SKU-00096,Boisson gazeuse Atlas 50 cl,Boissons,8.37,0.57,0.0006,40,5
+97,SKU-00097,Boisson gazeuse Atlas 1 L,Boissons,13.68,1.1,0.00142,139,14
+98,SKU-00098,Boisson gazeuse Nour 50 cl,Boissons,6.8,0.58,0.00101,185,7
+99,SKU-00099,Boisson gazeuse Zahra 50 cl,Boissons,8.27,0.58,0.00096,143,25
+100,SKU-00100,Boisson gazeuse Médina 50 cl,Boissons,7.72,0.55,0.00066,157,15
+101,SKU-00101,Café moulu Atlas 1 L,Boissons,12.0,1.06,0.00123,67,10
+102,SKU-00102,Café moulu Médina 33 cl,Boissons,6.5,0.36,0.00045,168,19
+103,SKU-00103,"Café moulu Nour 1,5 L",Boissons,18.95,1.59,0.00163,95,44
+104,SKU-00104,"Café moulu Souss 1,5 L",Boissons,17.29,1.56,0.00209,31,28
+105,SKU-00105,Café moulu Souss 33 cl,Boissons,5.92,0.36,0.00055,85,42
+106,SKU-00106,Café moulu Saïss 5 L,Boissons,44.95,5.26,0.00712,82,46
+107,SKU-00107,Café moulu Médina 50 cl,Boissons,7.37,0.56,0.00082,113,46
+108,SKU-00108,Eau gazeuse Nour 50 cl,Boissons,7.32,0.55,0.0009,67,18
+109,SKU-00109,Eau gazeuse Sahara 50 cl,Boissons,7.38,0.56,0.00107,103,44
+110,SKU-00110,Eau gazeuse Médina 33 cl,Boissons,5.37,0.35,0.00052,97,46
+111,SKU-00111,Eau gazeuse Zahra 1 L,Boissons,10.05,1.09,0.00127,78,48
+112,SKU-00112,Eau gazeuse Atlas 5 L,Boissons,51.55,5.25,0.01031,145,18
+113,SKU-00113,"Eau gazeuse Souss 1,5 L",Boissons,15.69,1.61,0.00224,74,12
+114,SKU-00114,Eau gazeuse Médina 1 L,Boissons,13.63,1.07,0.0013,157,30
+115,SKU-00115,Eau minérale Oasis 5 L,Boissons,48.13,5.19,0.00645,65,47
+116,SKU-00116,Eau minérale Zahra 33 cl,Boissons,5.29,0.36,0.00041,175,46
+117,SKU-00117,Eau minérale Nour 1 L,Boissons,10.38,1.09,0.0012,85,29
+118,SKU-00118,Eau minérale Zahra 1 L,Boissons,10.58,1.09,0.00127,27,8
+119,SKU-00119,Eau minérale Médina 5 L,Boissons,55.55,5.15,0.00934,46,22
+120,SKU-00120,Eau minérale Sahara 33 cl,Boissons,5.55,0.37,0.0005,165,36
+121,SKU-00121,Eau minérale Souss 50 cl,Boissons,7.65,0.55,0.00069,176,29
+122,SKU-00122,Eau minérale Nour 5 L,Boissons,54.74,5.33,0.00856,58,18
+123,SKU-00123,Jus d'orange Zahra 33 cl,Boissons,6.61,0.35,0.00067,128,18
+124,SKU-00124,Jus d'orange Atlas 1 L,Boissons,10.71,1.06,0.00173,123,3
+125,SKU-00125,Jus d'orange Saïss 1 L,Boissons,9.93,1.09,0.0015,44,15
+126,SKU-00126,"Jus d'orange Souss 1,5 L",Boissons,13.87,1.56,0.00221,101,34
+127,SKU-00127,Jus d'orange Sahara 1 L,Boissons,9.99,1.07,0.00182,144,13
+128,SKU-00128,Jus d'orange Oasis 5 L,Boissons,39.62,5.21,0.00571,194,50
+129,SKU-00129,Jus d'orange Sahara 33 cl,Boissons,6.04,0.35,0.00036,172,5
+130,SKU-00130,Jus d'orange Atlas 50 cl,Boissons,8.53,0.57,0.00095,37,30
+131,SKU-00131,"Jus d'orange Atlas 1,5 L",Boissons,16.25,1.62,0.00168,62,25
+132,SKU-00132,Jus de pomme Zahra 1 L,Boissons,12.35,1.1,0.00216,98,42
+133,SKU-00133,Jus de pomme Sahara 5 L,Boissons,39.76,5.19,0.00539,47,45
+134,SKU-00134,Jus de pomme Sahara 1 L,Boissons,13.08,1.08,0.00111,122,28
+135,SKU-00135,"Jus de pomme Souss 1,5 L",Boissons,16.75,1.57,0.0031,21,32
+136,SKU-00136,Jus de pomme Saïss 1 L,Boissons,13.35,1.06,0.0012,40,35
+137,SKU-00137,Jus de pomme Médina 1 L,Boissons,13.71,1.06,0.00108,28,27
+138,SKU-00138,Jus de pomme Souss 5 L,Boissons,42.74,5.34,0.0056,73,10
+139,SKU-00139,Sirop de grenadine Atlas 33 cl,Boissons,5.37,0.37,0.00038,157,22
+140,SKU-00140,Sirop de grenadine Saïss 1 L,Boissons,10.67,1.09,0.00141,51,13
+141,SKU-00141,Sirop de grenadine Souss 50 cl,Boissons,7.48,0.56,0.00104,197,24
+142,SKU-00142,Sirop de grenadine Médina 5 L,Boissons,54.93,5.23,0.00565,68,31
+143,SKU-00143,Sirop de grenadine Oasis 5 L,Boissons,43.36,5.24,0.00649,28,11
+144,SKU-00144,"Sirop de grenadine Saïss 1,5 L",Boissons,17.7,1.59,0.00197,80,13
+145,SKU-00145,Sirop de grenadine Sahara 33 cl,Boissons,6.0,0.36,0.00051,154,42
+146,SKU-00146,Sirop de grenadine Atlas 50 cl,Boissons,6.92,0.55,0.0007,39,19
+147,SKU-00147,Sirop de grenadine Médina 1 L,Boissons,11.07,1.06,0.00184,32,10
+148,SKU-00148,Thé vert Atlas 33 cl,Boissons,6.15,0.37,0.00043,172,36
+149,SKU-00149,Thé vert Saïss 1 L,Boissons,12.55,1.08,0.00201,126,36
+150,SKU-00150,Thé vert Zahra 1 L,Boissons,11.55,1.1,0.00127,81,42
+151,SKU-00151,Thé vert Médina 50 cl,Boissons,7.02,0.55,0.00059,156,38
+152,SKU-00152,"Thé vert Souss 1,5 L",Boissons,17.4,1.59,0.00216,171,50
+153,SKU-00153,"Thé vert Sahara 1,5 L",Boissons,13.97,1.57,0.00208,84,29
+154,SKU-00154,Thé vert Atlas 50 cl,Boissons,8.58,0.56,0.00085,121,15
+155,SKU-00155,Thé vert Oasis 33 cl,Boissons,5.5,0.35,0.00036,21,44
+156,SKU-00156,Thé vert Oasis 5 L,Boissons,37.83,5.13,0.00592,75,14
+157,SKU-00157,Harissa Médina 400 g,Conserves,16.53,0.45,0.00066,127,15
+158,SKU-00158,Harissa Atlas 120 g,Conserves,7.77,0.15,0.00026,55,42
+159,SKU-00159,Harissa Atlas 400 g,Conserves,16.6,0.44,0.00072,198,45
+160,SKU-00160,Harissa Médina 120 g,Conserves,7.58,0.15,0.0002,194,17
+161,SKU-00161,Harissa Oasis 400 g,Conserves,19.74,0.44,0.00045,66,37
+162,SKU-00162,Harissa Souss 120 g,Conserves,7.69,0.15,0.00017,91,47
+163,SKU-00163,Harissa Atlas 800 g,Conserves,29.49,0.86,0.00142,54,40
+164,SKU-00164,Maïs doux Nour 200 g,Conserves,9.98,0.24,0.00026,110,1
+165,SKU-00165,Maïs doux Souss 120 g,Conserves,6.75,0.16,0.00023,42,34
+166,SKU-00166,Maïs doux Oasis 400 g,Conserves,17.14,0.45,0.00049,90,9
+167,SKU-00167,Maïs doux Nour 400 g,Conserves,14.79,0.44,0.00071,119,43
+168,SKU-00168,Maïs doux Saïss 400 g,Conserves,17.43,0.43,0.00053,130,4
+169,SKU-00169,Maïs doux Sahara 400 g,Conserves,13.65,0.45,0.00047,127,50
+170,SKU-00170,Olives vertes Nour 120 g,Conserves,8.81,0.15,0.00024,59,9
+171,SKU-00171,Olives vertes Médina 120 g,Conserves,7.66,0.15,0.00018,162,22
+172,SKU-00172,Olives vertes Souss 120 g,Conserves,8.62,0.15,0.00015,144,12
+173,SKU-00173,Olives vertes Sahara 200 g,Conserves,10.16,0.24,0.00042,155,41
+174,SKU-00174,Olives vertes Souss 400 g,Conserves,13.71,0.44,0.00081,104,20
+175,SKU-00175,Olives vertes Souss 800 g,Conserves,33.88,0.88,0.00105,180,38
+176,SKU-00176,Olives vertes Atlas 200 g,Conserves,10.76,0.24,0.00036,90,4
+177,SKU-00177,Olives vertes Médina 200 g,Conserves,11.22,0.23,0.00043,165,23
+178,SKU-00178,Olives vertes Oasis 120 g,Conserves,7.56,0.16,0.00022,56,46
+179,SKU-00179,Petits pois Nour 400 g,Conserves,17.43,0.44,0.0005,64,47
+180,SKU-00180,Petits pois Oasis 400 g,Conserves,18.84,0.44,0.00068,114,11
+181,SKU-00181,Petits pois Médina 120 g,Conserves,8.02,0.15,0.00022,120,20
+182,SKU-00182,Petits pois Atlas 120 g,Conserves,7.38,0.16,0.00017,154,21
+183,SKU-00183,Petits pois Sahara 800 g,Conserves,31.85,0.86,0.00113,73,29
+184,SKU-00184,Petits pois Atlas 200 g,Conserves,10.84,0.23,0.00025,177,27
+185,SKU-00185,Petits pois Atlas 800 g,Conserves,35.65,0.87,0.0012,79,6
+186,SKU-00186,Petits pois Saïss 200 g,Conserves,9.8,0.23,0.00024,116,39
+187,SKU-00187,Petits pois Oasis 200 g,Conserves,9.99,0.23,0.00028,187,12
+188,SKU-00188,Sardines à l'huile Atlas 200 g,Conserves,11.32,0.24,0.00043,117,16
+189,SKU-00189,Sardines à l'huile Saïss 120 g,Conserves,7.74,0.15,0.00016,142,43
+190,SKU-00190,Sardines à l'huile Oasis 400 g,Conserves,18.07,0.45,0.0006,183,35
+191,SKU-00191,Sardines à l'huile Zahra 200 g,Conserves,10.11,0.23,0.0004,195,20
+192,SKU-00192,Sardines à l'huile Souss 200 g,Conserves,9.26,0.24,0.00042,109,46
+193,SKU-00193,Sardines à l'huile Zahra 800 g,Conserves,32.9,0.87,0.00103,95,20
+194,SKU-00194,Sardines à l'huile Nour 200 g,Conserves,8.97,0.24,0.00046,55,29
+195,SKU-00195,Sardines à l'huile Sahara 400 g,Conserves,14.6,0.44,0.00068,116,13
+196,SKU-00196,Sardines à l'huile Sahara 800 g,Conserves,31.39,0.87,0.00153,185,10
+197,SKU-00197,Sardines à l'huile Sahara 120 g,Conserves,8.28,0.16,0.00022,107,25
+198,SKU-00198,Sardines à l'huile Oasis 200 g,Conserves,11.61,0.23,0.00033,82,29
+199,SKU-00199,Thon à l'huile Souss 200 g,Conserves,9.46,0.23,0.0003,39,41
+200,SKU-00200,Thon à l'huile Souss 120 g,Conserves,6.85,0.16,0.00025,90,20
+201,SKU-00201,Thon à l'huile Nour 200 g,Conserves,11.82,0.24,0.00047,62,45
+202,SKU-00202,Thon à l'huile Saïss 800 g,Conserves,25.37,0.85,0.00105,195,31
+203,SKU-00203,Thon à l'huile Zahra 400 g,Conserves,14.59,0.44,0.00064,114,4
+204,SKU-00204,Thon à l'huile Nour 120 g,Conserves,7.26,0.16,0.00019,44,37
+205,SKU-00205,Thon à l'huile Nour 800 g,Conserves,30.15,0.88,0.00159,32,29
+206,SKU-00206,Thon à l'huile Oasis 200 g,Conserves,11.57,0.24,0.00047,173,20
+207,SKU-00207,Thon à l'huile Atlas 200 g,Conserves,11.14,0.24,0.00038,187,24
+208,SKU-00208,Tomates concassées Médina 200 g,Conserves,10.96,0.24,0.00033,157,16
+209,SKU-00209,Tomates concassées Zahra 120 g,Conserves,6.99,0.15,0.00022,42,31
+210,SKU-00210,Tomates concassées Souss 200 g,Conserves,9.75,0.24,0.00027,37,29
+211,SKU-00211,Tomates concassées Saïss 120 g,Conserves,7.68,0.15,0.00022,55,23
+212,SKU-00212,Tomates concassées Souss 120 g,Conserves,6.93,0.16,0.00021,155,15
+213,SKU-00213,Tomates concassées Souss 800 g,Conserves,26.89,0.87,0.00109,157,20
+214,SKU-00214,Tomates concassées Souss 400 g,Conserves,15.31,0.44,0.00086,170,25
+215,SKU-00215,Tomates concassées Nour 120 g,Conserves,6.89,0.16,0.00021,37,24
+216,SKU-00216,Tomates concassées Médina 120 g,Conserves,7.84,0.15,0.00022,47,16
+217,SKU-00217,Tomates concassées Atlas 200 g,Conserves,10.95,0.24,0.00034,182,30
+218,SKU-00218,Tomates concassées Zahra 200 g,Conserves,8.76,0.23,0.00042,187,12
+219,SKU-00219,Désodorisant Sahara 500 ml,Entretien,17.31,0.57,0.00064,150,26
+220,SKU-00220,Désodorisant Oasis 1 L,Entretien,35.76,1.12,0.00115,39,7
+221,SKU-00221,Désodorisant Saïss 3 kg,Entretien,93.98,3.16,0.00618,32,24
+222,SKU-00222,Désodorisant Atlas 2 L,Entretien,67.91,2.2,0.00275,30,40
+223,SKU-00223,Désodorisant Atlas 500 ml,Entretien,17.08,0.55,0.00062,144,41
+224,SKU-00224,Désodorisant Zahra 1 L,Entretien,36.28,1.11,0.00173,172,35
+225,SKU-00225,Eau de Javel Médina 500 ml,Entretien,15.66,0.57,0.00064,133,38
+226,SKU-00226,Eau de Javel Oasis 1 L,Entretien,29.96,1.14,0.0014,67,4
+227,SKU-00227,Eau de Javel Saïss 2 L,Entretien,50.74,2.22,0.0023,156,18
+228,SKU-00228,Eau de Javel Saïss 3 kg,Entretien,83.12,3.1,0.00313,30,33
+229,SKU-00229,Eau de Javel Nour 1 L,Entretien,30.39,1.12,0.00215,169,41
+230,SKU-00230,Eau de Javel Médina 1 L,Entretien,28.31,1.11,0.00154,180,30
+231,SKU-00231,Lessive en poudre Souss 1 L,Entretien,35.34,1.14,0.00147,149,43
+232,SKU-00232,Lessive en poudre Atlas 1 L,Entretien,29.32,1.15,0.00201,178,14
+233,SKU-00233,Lessive en poudre Saïss 3 kg,Entretien,75.57,3.14,0.0047,125,8
+234,SKU-00234,Lessive en poudre Sahara 3 kg,Entretien,70.07,3.2,0.00322,104,5
+235,SKU-00235,Lessive en poudre Saïss 2 L,Entretien,57.79,2.16,0.00425,78,30
+236,SKU-00236,Lessive en poudre Saïss 1 L,Entretien,29.17,1.12,0.00154,185,34
+237,SKU-00237,Lessive en poudre Oasis 2 L,Entretien,55.92,2.16,0.00234,145,15
+238,SKU-00238,Lessive en poudre Médina 3 kg,Entretien,74.14,3.14,0.00474,54,40
+239,SKU-00239,Liquide vaisselle Saïss 1 L,Entretien,35.49,1.14,0.00154,192,37
+240,SKU-00240,Liquide vaisselle Zahra 1 L,Entretien,37.79,1.15,0.00116,30,19
+241,SKU-00241,Liquide vaisselle Zahra 2 L,Entretien,59.38,2.17,0.00294,125,12
+242,SKU-00242,Liquide vaisselle Souss 2 L,Entretien,63.28,2.21,0.00391,54,38
+243,SKU-00243,Liquide vaisselle Atlas 1 L,Entretien,36.92,1.14,0.00217,139,34
+244,SKU-00244,Liquide vaisselle Atlas 500 ml,Entretien,20.87,0.58,0.0006,94,9
+245,SKU-00245,Liquide vaisselle Zahra 500 ml,Entretien,18.22,0.57,0.0009,98,13
+246,SKU-00246,Liquide vaisselle Médina 500 ml,Entretien,20.12,0.56,0.00074,140,25
+247,SKU-00247,Nettoyant sol Saïss 3 kg,Entretien,100.21,3.2,0.00587,156,26
+248,SKU-00248,Nettoyant sol Zahra 2 L,Entretien,67.27,2.18,0.00306,88,9
+249,SKU-00249,Nettoyant sol Sahara 2 L,Entretien,58.39,2.25,0.00233,199,48
+250,SKU-00250,Nettoyant sol Atlas 500 ml,Entretien,14.56,0.56,0.00075,109,20
+251,SKU-00251,Nettoyant sol Saïss 2 L,Entretien,46.42,2.22,0.00225,48,20
+252,SKU-00252,Nettoyant sol Atlas 2 L,Entretien,58.82,2.15,0.00342,21,4
+253,SKU-00253,Nettoyant sol Zahra 500 ml,Entretien,17.4,0.56,0.00074,56,44
+254,SKU-00254,Nettoyant sol Oasis 1 L,Entretien,30.6,1.15,0.00124,144,12
+255,SKU-00255,Nettoyant sol Nour 500 ml,Entretien,17.91,0.57,0.00079,117,50
+256,SKU-00256,Éponges Sahara 3 kg,Entretien,86.4,3.17,0.00496,80,25
+257,SKU-00257,Éponges Sahara 1 L,Entretien,36.5,1.15,0.00124,106,44
+258,SKU-00258,Éponges Zahra 3 kg,Entretien,69.21,3.23,0.00465,170,9
+259,SKU-00259,Éponges Zahra 2 L,Entretien,52.05,2.18,0.00285,122,9
+260,SKU-00260,Éponges Médina 1 L,Entretien,35.9,1.13,0.00114,30,41
+261,SKU-00261,Éponges Médina 500 ml,Entretien,19.83,0.56,0.00094,28,41
+262,SKU-00262,Éponges Sahara 2 L,Entretien,72.74,2.22,0.00341,106,28
+263,SKU-00263,Éponges Médina 2 L,Entretien,69.46,2.19,0.00425,92,2
+264,SKU-00264,Éponges Saïss 1 L,Entretien,37.24,1.11,0.0016,173,48
+265,SKU-00265,Couches bébé Atlas 1 kg,Hygiène,38.18,1.1,0.00183,124,20
+266,SKU-00266,Couches bébé Médina 100 g,Hygiène,6.85,0.12,0.00014,156,47
+267,SKU-00267,Couches bébé Saïss 100 g,Hygiène,6.6,0.11,0.00019,125,44
+268,SKU-00268,Couches bébé Saïss 250 ml,Hygiène,13.81,0.29,0.00035,82,43
+269,SKU-00269,Couches bébé Atlas 250 ml,Hygiène,15.44,0.29,0.00046,138,35
+270,SKU-00270,Couches bébé Nour 1 kg,Hygiène,38.73,1.09,0.00161,131,34
+271,SKU-00271,Couches bébé Oasis 100 g,Hygiène,7.15,0.11,0.00016,149,27
+272,SKU-00272,Couches bébé Saïss 400 ml,Hygiène,17.27,0.44,0.00051,54,2
+273,SKU-00273,Couches bébé Souss 1 kg,Hygiène,35.52,1.07,0.00146,135,20
+274,SKU-00274,Couches bébé Atlas 100 g,Hygiène,6.46,0.11,0.00016,71,37
+275,SKU-00275,Couches bébé Saïss 1 kg,Hygiène,33.46,1.08,0.00117,162,41
+276,SKU-00276,Couches bébé Zahra 1 kg,Hygiène,49.84,1.07,0.00136,163,28
+277,SKU-00277,Couches bébé Zahra 100 g,Hygiène,6.86,0.11,0.00018,132,36
+278,SKU-00278,Couches bébé Souss 250 ml,Hygiène,14.93,0.29,0.00031,190,2
+279,SKU-00279,Dentifrice Oasis 100 g,Hygiène,7.39,0.11,0.00016,116,24
+280,SKU-00280,Dentifrice Zahra 400 ml,Hygiène,16.48,0.43,0.00083,24,26
+281,SKU-00281,Dentifrice Nour 1 kg,Hygiène,35.62,1.09,0.00146,129,45
+282,SKU-00282,Dentifrice Sahara 400 ml,Hygiène,21.15,0.45,0.0008,159,16
+283,SKU-00283,Dentifrice Sahara 250 ml,Hygiène,12.14,0.28,0.00045,38,12
+284,SKU-00284,Dentifrice Atlas 250 ml,Hygiène,15.32,0.28,0.00032,38,18
+285,SKU-00285,Dentifrice Saïss 1 kg,Hygiène,34.97,1.07,0.00189,69,9
+286,SKU-00286,Gel douche Atlas 1 kg,Hygiène,44.85,1.09,0.00121,171,28
+287,SKU-00287,Gel douche Nour 250 ml,Hygiène,14.83,0.29,0.0003,114,33
+288,SKU-00288,Gel douche Médina 400 ml,Hygiène,16.81,0.43,0.00054,195,41
+289,SKU-00289,Gel douche Zahra 100 g,Hygiène,6.61,0.11,0.00013,177,49
+290,SKU-00290,Gel douche Sahara 400 ml,Hygiène,22.3,0.43,0.0005,119,4
+291,SKU-00291,Gel douche Saïss 100 g,Hygiène,6.59,0.11,0.00011,142,13
+292,SKU-00292,Gel douche Atlas 100 g,Hygiène,6.91,0.12,0.00018,79,16
+293,SKU-00293,Gel douche Sahara 250 ml,Hygiène,12.96,0.28,0.00048,36,13
+294,SKU-00294,Mouchoirs en papier Médina 1 kg,Hygiène,37.05,1.06,0.0014,91,42
+295,SKU-00295,Mouchoirs en papier Sahara 400 ml,Hygiène,20.88,0.44,0.00057,126,7
+296,SKU-00296,Mouchoirs en papier Médina 250 ml,Hygiène,14.62,0.29,0.00049,52,2
+297,SKU-00297,Mouchoirs en papier Sahara 250 ml,Hygiène,12.69,0.29,0.00036,59,44
+298,SKU-00298,Mouchoirs en papier Oasis 100 g,Hygiène,7.69,0.12,0.00024,22,49
+299,SKU-00299,Mouchoirs en papier Saïss 100 g,Hygiène,6.49,0.11,0.00011,152,12
+300,SKU-00300,Papier toilette Oasis 1 kg,Hygiène,32.48,1.06,0.00168,181,17
+301,SKU-00301,Papier toilette Atlas 400 ml,Hygiène,19.34,0.45,0.00087,168,26
+302,SKU-00302,Papier toilette Souss 250 ml,Hygiène,15.71,0.28,0.00051,88,27
+303,SKU-00303,Papier toilette Sahara 400 ml,Hygiène,15.33,0.45,0.00073,126,50
+304,SKU-00304,Papier toilette Souss 1 kg,Hygiène,36.22,1.08,0.0017,192,21
+305,SKU-00305,Papier toilette Oasis 400 ml,Hygiène,18.94,0.43,0.00083,126,1
+306,SKU-00306,Papier toilette Médina 100 g,Hygiène,7.64,0.11,0.00017,73,22
+307,SKU-00307,Papier toilette Nour 100 g,Hygiène,6.25,0.11,0.00018,80,28
+308,SKU-00308,Papier toilette Oasis 250 ml,Hygiène,12.78,0.29,0.00042,150,26
+309,SKU-00309,Papier toilette Médina 400 ml,Hygiène,20.66,0.44,0.00064,100,26
+310,SKU-00310,Savon de toilette Zahra 250 ml,Hygiène,12.66,0.29,0.00043,170,47
+311,SKU-00311,Savon de toilette Souss 1 kg,Hygiène,35.87,1.09,0.00164,175,41
+312,SKU-00312,Savon de toilette Oasis 1 kg,Hygiène,35.99,1.08,0.00198,26,13
+313,SKU-00313,Savon de toilette Médina 400 ml,Hygiène,18.13,0.45,0.00088,150,18
+314,SKU-00314,Savon de toilette Nour 100 g,Hygiène,7.0,0.12,0.0002,86,34
+315,SKU-00315,Savon de toilette Oasis 250 ml,Hygiène,15.06,0.29,0.00033,113,21
+316,SKU-00316,Savon de toilette Saïss 400 ml,Hygiène,19.87,0.43,0.00043,67,22
+317,SKU-00317,Savon de toilette Sahara 250 ml,Hygiène,14.22,0.29,0.0003,86,9
+318,SKU-00318,Savon de toilette Zahra 1 kg,Hygiène,50.46,1.1,0.00146,79,13
+319,SKU-00319,Savon de toilette Zahra 100 g,Hygiène,6.87,0.11,0.00014,29,38
+320,SKU-00320,Shampoing Médina 250 ml,Hygiène,12.82,0.29,0.00044,160,43
+321,SKU-00321,Shampoing Nour 400 ml,Hygiène,21.99,0.44,0.0005,45,40
+322,SKU-00322,Shampoing Atlas 250 ml,Hygiène,12.04,0.28,0.00032,87,16
+323,SKU-00323,Shampoing Nour 250 ml,Hygiène,14.42,0.29,0.00031,54,7
+324,SKU-00324,Shampoing Atlas 400 ml,Hygiène,20.72,0.44,0.00046,48,8
+325,SKU-00325,Shampoing Saïss 400 ml,Hygiène,15.78,0.45,0.00063,87,20
+326,SKU-00326,Shampoing Sahara 250 ml,Hygiène,13.13,0.29,0.00033,185,26
+327,SKU-00327,Shampoing Zahra 400 ml,Hygiène,16.55,0.45,0.0005,189,45
+328,SKU-00328,Shampoing Sahara 400 ml,Hygiène,16.43,0.44,0.00067,88,45
+329,SKU-00329,Shampoing Nour 100 g,Hygiène,6.97,0.11,0.00011,110,1
+330,SKU-00330,Shampoing Atlas 100 g,Hygiène,6.64,0.11,0.0002,197,36
+331,SKU-00331,Beurre doux Saïss 125 g,Produits laitiers,5.8,0.14,0.00014,62,15
+332,SKU-00332,Beurre doux Atlas 125 g,Produits laitiers,5.93,0.13,0.00015,190,10
+333,SKU-00333,Beurre doux Zahra 500 g,Produits laitiers,14.24,0.54,0.00099,39,28
+334,SKU-00334,Beurre doux Atlas 250 g,Produits laitiers,7.37,0.26,0.00031,60,2
+335,SKU-00335,Beurre doux Médina 125 g,Produits laitiers,5.19,0.14,0.00027,80,17
+336,SKU-00336,Beurre doux Oasis 250 g,Produits laitiers,7.34,0.26,0.00029,26,28
+337,SKU-00337,Beurre doux Nour 250 g,Produits laitiers,7.06,0.26,0.00029,166,14
+338,SKU-00338,Beurre doux Saïss 500 g,Produits laitiers,14.9,0.53,0.00066,173,30
+339,SKU-00339,Beurre doux Sahara 500 g,Produits laitiers,12.37,0.52,0.00056,89,24
+340,SKU-00340,Beurre doux Nour 1 L,Produits laitiers,20.08,1.04,0.00189,170,40
+341,SKU-00341,Beurre doux Sahara 125 g,Produits laitiers,5.86,0.13,0.0002,159,10
+342,SKU-00342,Beurre doux Nour 500 g,Produits laitiers,12.36,0.53,0.00075,164,3
+343,SKU-00343,Beurre doux Médina 500 g,Produits laitiers,10.65,0.54,0.00104,164,27
+344,SKU-00344,Crème fraîche Médina 125 g,Produits laitiers,5.06,0.13,0.00018,123,13
+345,SKU-00345,Crème fraîche Souss 125 g,Produits laitiers,5.62,0.13,0.00021,39,36
+346,SKU-00346,Crème fraîche Sahara 1 L,Produits laitiers,25.3,1.08,0.00155,186,5
+347,SKU-00347,Crème fraîche Oasis 500 g,Produits laitiers,11.48,0.52,0.00073,129,29
+348,SKU-00348,Crème fraîche Médina 500 g,Produits laitiers,14.78,0.52,0.00055,182,50
+349,SKU-00349,Fromage fondu Médina 1 L,Produits laitiers,25.94,1.08,0.0017,192,5
+350,SKU-00350,Fromage fondu Médina 250 g,Produits laitiers,8.73,0.27,0.00029,53,16
+351,SKU-00351,Fromage fondu Souss 500 g,Produits laitiers,11.55,0.53,0.00074,92,43
+352,SKU-00352,Fromage fondu Souss 125 g,Produits laitiers,4.93,0.14,0.00021,54,27
+353,SKU-00353,Fromage fondu Zahra 500 g,Produits laitiers,14.55,0.52,0.00069,29,9
+354,SKU-00354,Fromage fondu Atlas 500 g,Produits laitiers,11.92,0.53,0.00075,193,11
+355,SKU-00355,Fromage fondu Oasis 250 g,Produits laitiers,8.19,0.27,0.00043,186,39
+356,SKU-00356,Fromage fondu Atlas 250 g,Produits laitiers,8.52,0.26,0.00035,187,44
+357,SKU-00357,Fromage fondu Souss 250 g,Produits laitiers,7.04,0.27,0.00047,179,19
+358,SKU-00358,Lait UHT demi-écrémé Oasis 1 L,Produits laitiers,25.28,1.07,0.00158,136,24
+359,SKU-00359,Lait UHT demi-écrémé Sahara 500 g,Produits laitiers,14.88,0.54,0.00069,113,40
+360,SKU-00360,Lait UHT demi-écrémé Souss 500 g,Produits laitiers,13.9,0.53,0.00075,198,9
+361,SKU-00361,Lait UHT demi-écrémé Médina 250 g,Produits laitiers,7.78,0.26,0.00029,119,11
+362,SKU-00362,Lait UHT demi-écrémé Saïss 1 L,Produits laitiers,26.18,1.05,0.00167,135,39
+363,SKU-00363,Lben Sahara 1 L,Produits laitiers,22.91,1.05,0.00107,58,10
+364,SKU-00364,Lben Zahra 125 g,Produits laitiers,5.74,0.13,0.00015,154,39
+365,SKU-00365,Lben Médina 250 g,Produits laitiers,8.66,0.26,0.00026,167,25
+366,SKU-00366,Lben Souss 250 g,Produits laitiers,8.5,0.26,0.00028,142,50
+367,SKU-00367,Lben Sahara 500 g,Produits laitiers,11.84,0.52,0.00091,109,2
+368,SKU-00368,Lben Saïss 500 g,Produits laitiers,11.04,0.52,0.00068,55,48
+369,SKU-00369,Lben Atlas 500 g,Produits laitiers,11.6,0.54,0.00092,26,12
+370,SKU-00370,Lben Souss 1 L,Produits laitiers,22.68,1.06,0.00117,132,2
+371,SKU-00371,Lben Zahra 1 L,Produits laitiers,22.71,1.09,0.00138,142,37
+372,SKU-00372,Lben Zahra 250 g,Produits laitiers,8.11,0.26,0.00041,159,27
+373,SKU-00373,Lben Saïss 125 g,Produits laitiers,5.33,0.13,0.00013,191,42
+374,SKU-00374,Lben Atlas 1 L,Produits laitiers,25.34,1.06,0.0019,109,6
+375,SKU-00375,Raïb nature Nour 125 g,Produits laitiers,5.94,0.13,0.00017,169,5
+376,SKU-00376,Raïb nature Zahra 1 L,Produits laitiers,20.29,1.09,0.00127,148,29
+377,SKU-00377,Raïb nature Sahara 125 g,Produits laitiers,5.73,0.14,0.00026,69,45
+378,SKU-00378,Raïb nature Sahara 250 g,Produits laitiers,8.33,0.27,0.00034,172,21
+379,SKU-00379,Raïb nature Atlas 500 g,Produits laitiers,12.94,0.52,0.00057,29,40
+380,SKU-00380,Raïb nature Nour 1 L,Produits laitiers,19.74,1.05,0.00197,127,46
+381,SKU-00381,Raïb nature Saïss 1 L,Produits laitiers,25.42,1.07,0.00142,189,44
+382,SKU-00382,Raïb nature Médina 1 L,Produits laitiers,26.97,1.06,0.00168,138,26
+383,SKU-00383,Raïb nature Médina 250 g,Produits laitiers,8.43,0.27,0.00032,188,35
+384,SKU-00384,Yaourt nature Saïss 500 g,Produits laitiers,14.78,0.53,0.00095,30,27
+385,SKU-00385,Yaourt nature Souss 1 L,Produits laitiers,27.19,1.07,0.0011,115,34
+386,SKU-00386,Yaourt nature Sahara 125 g,Produits laitiers,5.28,0.14,0.00015,160,29
+387,SKU-00387,Yaourt nature Souss 250 g,Produits laitiers,8.24,0.27,0.00046,135,27
+388,SKU-00388,Yaourt nature Atlas 1 L,Produits laitiers,22.41,1.04,0.00157,178,22
+389,SKU-00389,Yaourt nature Oasis 500 g,Produits laitiers,15.11,0.52,0.00066,103,33
+390,SKU-00390,Yaourt nature Souss 125 g,Produits laitiers,4.98,0.13,0.00015,142,38
+391,SKU-00391,Yaourt nature Saïss 1 L,Produits laitiers,21.84,1.07,0.00148,95,46
+392,SKU-00392,Yaourt nature Zahra 500 g,Produits laitiers,14.59,0.53,0.00092,176,31
+393,SKU-00393,Yaourt nature Zahra 125 g,Produits laitiers,5.2,0.13,0.00024,41,6
+394,SKU-00394,Amlou Zahra 1 kg,Épicerie,53.14,1.09,0.00109,65,30
+395,SKU-00395,Amlou Nour 1 L,Épicerie,40.67,0.99,0.00136,37,16
+396,SKU-00396,Amlou Saïss 5 L,Épicerie,250.68,4.93,0.00527,146,2
+397,SKU-00397,Amlou Atlas 1 kg,Épicerie,55.15,1.07,0.00144,61,4
+398,SKU-00398,Amlou Zahra 250 g,Épicerie,13.27,0.27,0.00028,77,30
+399,SKU-00399,Amlou Oasis 250 g,Épicerie,15.8,0.28,0.00051,170,48
+400,SKU-00400,Amlou Sahara 5 L,Épicerie,188.94,4.88,0.00876,84,26
+401,SKU-00401,Amlou Médina 1 L,Épicerie,44.92,0.98,0.00102,46,23
+402,SKU-00402,Amlou Sahara 1 kg,Épicerie,50.43,1.09,0.00112,23,5
+403,SKU-00403,Amlou Atlas 250 g,Épicerie,16.12,0.27,0.00041,60,34
+404,SKU-00404,Amlou Oasis 500 g,Épicerie,20.22,0.53,0.00078,184,3
+405,SKU-00405,Amlou Atlas 1 L,Épicerie,37.58,0.96,0.00132,118,43
+406,SKU-00406,Amlou Médina 5 L,Épicerie,224.94,5.01,0.00708,199,41
+407,SKU-00407,Amlou Nour 250 g,Épicerie,14.68,0.28,0.00047,58,50
+408,SKU-00408,Biscuits secs Oasis 5 L,Épicerie,204.18,4.84,0.0051,83,15
+409,SKU-00409,Biscuits secs Sahara 5 L,Épicerie,161.9,5.01,0.00799,49,9
+410,SKU-00410,Biscuits secs Oasis 500 g,Épicerie,23.65,0.54,0.00063,91,15
+411,SKU-00411,Biscuits secs Sahara 500 g,Épicerie,29.13,0.54,0.00101,121,40
+412,SKU-00412,Biscuits secs Nour 5 L,Épicerie,159.57,5.02,0.00967,165,11
+413,SKU-00413,Biscuits secs Saïss 1 kg,Épicerie,44.93,1.05,0.00127,86,45
+414,SKU-00414,Biscuits secs Zahra 500 g,Épicerie,29.98,0.54,0.00081,158,8
+415,SKU-00415,Biscuits secs Souss 5 L,Épicerie,161.48,4.94,0.00597,132,3
+416,SKU-00416,Biscuits secs Nour 1 L,Épicerie,47.64,0.96,0.00175,72,11
+417,SKU-00417,Confiture d'abricot Oasis 5 L,Épicerie,181.33,4.96,0.00509,184,38
+418,SKU-00418,Confiture d'abricot Médina 250 g,Épicerie,16.32,0.27,0.00031,98,31
+419,SKU-00419,Confiture d'abricot Sahara 1 kg,Épicerie,52.27,1.06,0.00113,47,18
+420,SKU-00420,Confiture d'abricot Nour 250 g,Épicerie,16.42,0.27,0.00048,193,33
+421,SKU-00421,Confiture d'abricot Sahara 1 L,Épicerie,37.5,0.97,0.00147,184,33
+422,SKU-00422,Confiture d'abricot Saïss 250 g,Épicerie,14.51,0.27,0.00039,28,28
+423,SKU-00423,Confiture d'abricot Zahra 500 g,Épicerie,28.22,0.53,0.00069,182,26
+424,SKU-00424,Confiture d'abricot Nour 1 L,Épicerie,38.07,0.99,0.00153,190,6
+425,SKU-00425,Confiture d'abricot Souss 5 L,Épicerie,178.75,4.88,0.0092,169,13
+426,SKU-00426,Confiture d'abricot Atlas 5 L,Épicerie,159.21,4.89,0.00714,65,27
+427,SKU-00427,Confiture d'abricot Médina 5 L,Épicerie,248.62,4.81,0.00767,133,7
+428,SKU-00428,Confiture d'abricot Souss 1 L,Épicerie,46.89,0.97,0.0014,116,24
+429,SKU-00429,Confiture d'abricot Nour 1 kg,Épicerie,49.95,1.06,0.00177,131,6
+430,SKU-00430,Huile d'olive vierge Sahara 5 L,Épicerie,228.02,4.95,0.00785,130,40
+431,SKU-00431,Huile d'olive vierge Zahra 1 kg,Épicerie,47.76,1.06,0.0013,135,6
+432,SKU-00432,Huile d'olive vierge Médina 1 kg,Épicerie,46.6,1.1,0.00158,112,5
+433,SKU-00433,Huile d'olive vierge Atlas 500 g,Épicerie,24.73,0.55,0.00082,144,32
+434,SKU-00434,Huile d'olive vierge Nour 500 g,Épicerie,26.75,0.53,0.00069,114,12
+435,SKU-00435,Huile d'olive vierge Souss 5 L,Épicerie,175.95,4.83,0.00545,22,18
+436,SKU-00436,Huile d'olive vierge Atlas 1 L,Épicerie,50.27,0.96,0.00139,26,16
+437,SKU-00437,Huile d'olive vierge Nour 5 L,Épicerie,234.53,4.95,0.00624,192,11
+438,SKU-00438,Huile d'olive vierge Souss 1 kg,Épicerie,43.94,1.06,0.00108,183,39
+439,SKU-00439,Huile d'olive vierge Saïss 1 L,Épicerie,44.39,0.99,0.0013,125,35
+440,SKU-00440,Huile d'olive vierge Oasis 1 kg,Épicerie,39.56,1.09,0.00114,51,12
+441,SKU-00441,Huile d'olive vierge Sahara 500 g,Épicerie,30.27,0.55,0.00061,160,35
+442,SKU-00442,Huile d'olive vierge Zahra 1 L,Épicerie,50.55,0.97,0.00183,45,36
+443,SKU-00443,Huile d'olive vierge Nour 1 L,Épicerie,50.92,1.0,0.0014,87,27
+444,SKU-00444,Huile d'olive vierge Oasis 1 L,Épicerie,39.71,0.95,0.00112,79,29
+445,SKU-00445,Huile d'olive vierge Atlas 5 L,Épicerie,172.84,4.9,0.00493,22,47
+446,SKU-00446,Huile d'olive vierge Médina 1 L,Épicerie,37.42,0.97,0.00133,165,23
+447,SKU-00447,Huile de table Nour 1 kg,Épicerie,38.49,1.1,0.00201,111,20
+448,SKU-00448,Huile de table Saïss 500 g,Épicerie,21.23,0.55,0.0007,76,27
+449,SKU-00449,Huile de table Souss 500 g,Épicerie,20.72,0.55,0.00098,111,42
+450,SKU-00450,Huile de table Nour 250 g,Épicerie,16.99,0.27,0.00031,20,36
+451,SKU-00451,Huile de table Souss 250 g,Épicerie,12.04,0.28,0.00037,98,4
+452,SKU-00452,Huile de table Saïss 1 kg,Épicerie,39.38,1.08,0.00125,113,23
+453,SKU-00453,Huile de table Médina 500 g,Épicerie,28.73,0.54,0.00058,81,37
+454,SKU-00454,Huile de table Saïss 1 L,Épicerie,44.42,1.0,0.00123,169,12
+455,SKU-00455,Huile de table Atlas 250 g,Épicerie,15.82,0.28,0.00035,64,50
+456,SKU-00456,Huile de table Oasis 1 kg,Épicerie,49.85,1.07,0.00122,44,41
+457,SKU-00457,Huile de table Zahra 1 L,Épicerie,50.16,0.98,0.00106,114,43
+458,SKU-00458,Huile de table Zahra 1 kg,Épicerie,50.01,1.06,0.00113,179,5
+459,SKU-00459,Miel Zahra 1 L,Épicerie,43.32,0.97,0.00187,87,29
+460,SKU-00460,Miel Nour 1 kg,Épicerie,51.57,1.06,0.00136,28,27
+461,SKU-00461,Miel Atlas 5 L,Épicerie,199.55,4.82,0.00793,194,32
+462,SKU-00462,Miel Oasis 1 kg,Épicerie,43.87,1.1,0.00118,99,43
+463,SKU-00463,Miel Oasis 500 g,Épicerie,24.92,0.55,0.00067,51,18
+464,SKU-00464,Miel Médina 250 g,Épicerie,12.56,0.27,0.00038,130,27
+465,SKU-00465,Miel Saïss 1 kg,Épicerie,53.33,1.07,0.0018,77,34
+466,SKU-00466,Miel Nour 5 L,Épicerie,181.63,4.9,0.00732,188,38
+467,SKU-00467,Miel Souss 1 kg,Épicerie,39.82,1.08,0.00127,72,39
+468,SKU-00468,Miel Atlas 250 g,Épicerie,12.97,0.28,0.00046,119,17
+469,SKU-00469,Miel Nour 250 g,Épicerie,16.19,0.28,0.00051,117,50
+470,SKU-00470,Miel Oasis 1 L,Épicerie,39.67,0.97,0.00103,63,1
+471,SKU-00471,Miel Saïss 250 g,Épicerie,15.34,0.27,0.00031,109,25
+472,SKU-00472,Miel Zahra 250 g,Épicerie,16.26,0.28,0.00047,39,31
+473,SKU-00473,Pâte à tartiner Sahara 1 L,Épicerie,34.88,0.98,0.00152,135,4
+474,SKU-00474,Pâte à tartiner Oasis 1 kg,Épicerie,52.67,1.07,0.00109,156,23
+475,SKU-00475,Pâte à tartiner Souss 1 kg,Épicerie,43.06,1.08,0.00126,191,30
+476,SKU-00476,Pâte à tartiner Atlas 500 g,Épicerie,22.26,0.54,0.00067,78,31
+477,SKU-00477,Pâte à tartiner Atlas 5 L,Épicerie,222.73,4.88,0.00746,71,6
+478,SKU-00478,Pâte à tartiner Atlas 1 kg,Épicerie,55.71,1.07,0.00165,118,14
+479,SKU-00479,Pâte à tartiner Saïss 1 L,Épicerie,39.01,0.97,0.00187,144,13
+480,SKU-00480,Pâte à tartiner Atlas 250 g,Épicerie,14.71,0.27,0.00031,198,32
+481,SKU-00481,Pâte à tartiner Oasis 250 g,Épicerie,13.21,0.27,0.00052,24,17
+482,SKU-00482,Pâte à tartiner Sahara 1 kg,Épicerie,48.24,1.09,0.00217,62,29
+483,SKU-00483,Ras el hanout Oasis 250 g,Épicerie,15.0,0.28,0.00032,67,37
+484,SKU-00484,Ras el hanout Sahara 1 L,Épicerie,45.0,0.96,0.00099,65,40
+485,SKU-00485,Ras el hanout Nour 1 L,Épicerie,45.25,0.98,0.00112,103,10
+486,SKU-00486,Ras el hanout Atlas 1 kg,Épicerie,39.44,1.09,0.00148,177,46
+487,SKU-00487,Ras el hanout Saïss 5 L,Épicerie,223.18,4.86,0.00654,25,9
+488,SKU-00488,Ras el hanout Souss 1 L,Épicerie,46.22,0.99,0.00138,166,2
+489,SKU-00489,Ras el hanout Souss 5 L,Épicerie,222.13,5.02,0.00758,131,3
+490,SKU-00490,Ras el hanout Oasis 5 L,Épicerie,163.71,4.94,0.00649,130,11
+491,SKU-00491,Ras el hanout Atlas 500 g,Épicerie,24.7,0.55,0.00077,142,44
+492,SKU-00492,Sel fin Oasis 500 g,Épicerie,24.3,0.53,0.00066,40,11
+493,SKU-00493,Sel fin Atlas 1 L,Épicerie,35.05,0.99,0.00104,154,35
+494,SKU-00494,Sel fin Zahra 500 g,Épicerie,22.32,0.54,0.00054,64,21
+495,SKU-00495,Sel fin Médina 250 g,Épicerie,14.02,0.28,0.00052,112,2
+496,SKU-00496,Sel fin Sahara 250 g,Épicerie,15.65,0.28,0.0004,141,23
+497,SKU-00497,Sel fin Zahra 5 L,Épicerie,179.36,4.8,0.00813,128,2
+498,SKU-00498,Sel fin Nour 250 g,Épicerie,16.12,0.27,0.0004,78,24
+499,SKU-00499,Sel fin Zahra 1 L,Épicerie,43.77,0.98,0.00152,91,28
+500,SKU-00500,Sel fin Saïss 250 g,Épicerie,15.75,0.28,0.00048,105,27

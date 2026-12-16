@@ -1,0 +1,6 @@
+﻿id_entrepot,nom,localisation,ville,region,latitude,longitude,capacite
+1,Entrepôt Casablanca,"Zone industrielle Sidi Bernoussi, Casablanca",Casablanca,Casablanca-Settat,33.5731,-7.5898,9517
+2,Entrepôt Tanger,"Zone industrielle Gzenaya, Tanger",Tanger,Tanger-Tétouan-Al Hoceïma,35.7595,-5.834,21157
+3,Entrepôt Fès,"Zone industrielle Aïn Nokbi, Fès",Fès,Fès-Meknès,34.0331,-5.0003,19127
+4,Entrepôt Marrakech,"Zone industrielle Sidi Ghanem, Marrakech",Marrakech,Marrakech-Safi,31.6295,-7.9811,15460
+5,Entrepôt Oujda,"Zone industrielle Sidi Yahia, Oujda",Oujda,Oriental,34.6814,-1.9086,15361

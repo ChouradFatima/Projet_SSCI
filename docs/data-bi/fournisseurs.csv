@@ -1,0 +1,51 @@
+﻿id_fournisseur,nom,ville,delai,conditions,delai_paiement_jours,fiabilite
+1,Saïss Industries SARL AU,Casablanca,10,Paiement à 45 jours date de facture,45,0.79
+2,Doukkala Alimentaire SA,Meknès,6,Paiement à 90 jours fin de mois,90,0.78
+3,Tafilalet Hygiène SARL,Casablanca,8,Paiement à 30 jours fin de mois,30,0.76
+4,Doukkala Conserverie SARL AU,Casablanca,12,Paiement à 60 jours date de facture,60,0.76
+5,Atlas Laiterie SARL,Marrakech,16,Paiement à 60 jours date de facture,60,0.79
+6,Anfa Alimentaire SA,Meknès,13,Paiement à 45 jours fin de mois,45,0.76
+7,Souss Laiterie SARL AU,Casablanca,19,Paiement à 90 jours fin de mois,90,0.89
+8,Oasis Boissons SARL AU,Rabat,18,Paiement à 45 jours date de facture,45,0.91
+9,Souss Import-Export SARL AU,Oujda,16,Paiement à 90 jours fin de mois,90,0.84
+10,Oasis Import-Export SARL AU,El Jadida,13,Paiement à 45 jours fin de mois,45,0.83
+11,Al Baraka Conserverie SA,Fès,7,Paiement à 60 jours fin de mois,60,0.87
+12,Tafilalet Agro SARL,Casablanca,9,Paiement à 60 jours date de facture,60,0.96
+13,Chergui Négoce SARL AU,Casablanca,4,Paiement à 90 jours fin de mois,90,0.95
+14,Tafilalet Import-Export SARL AU,Rabat,9,Paiement à 45 jours fin de mois,45,0.76
+15,Zagora Distribution SARL,Casablanca,19,Paiement à 45 jours date de facture,45,0.79
+16,Nour Distribution SARL,Agadir,10,Paiement à 30 jours date de facture,30,0.81
+17,Atlas Distribution SA,Casablanca,4,Paiement à 45 jours fin de mois,45,0.81
+18,Nour Laiterie SA,Fès,14,Paiement à 90 jours date de facture,90,0.89
+19,Souss Hygiène SARL,Agadir,20,Paiement à 30 jours date de facture,30,0.85
+20,Souss Conserverie SARL,Marrakech,18,Paiement à 90 jours date de facture,90,0.76
+21,Saïss Conserverie SA,Casablanca,7,Paiement à 60 jours fin de mois,60,0.84
+22,Médina Hygiène SARL,Nador,10,Paiement à 30 jours fin de mois,30,0.88
+23,Tafilalet Négoce SA,Agadir,12,Paiement à 45 jours date de facture,45,0.77
+24,Saïss Alimentaire SARL,Oujda,6,Paiement à 60 jours fin de mois,60,0.95
+25,Zagora Boissons SA,Casablanca,7,Paiement à 45 jours date de facture,45,0.76
+26,Saïss Alimentaire SARL AU,Casablanca,6,Paiement à 30 jours fin de mois,30,0.97
+27,Oasis Laiterie SA,Tétouan,20,Paiement à 60 jours fin de mois,60,0.77
+28,Rif Distribution SARL,Tanger,16,Paiement à 60 jours fin de mois,60,0.95
+29,Oasis Import-Export SARL,Rabat,17,Paiement à 30 jours date de facture,30,0.97
+30,Zagora Conserverie SA,Fès,17,Paiement à 45 jours fin de mois,45,0.99
+31,Maroc Alimentaire SARL AU,Agadir,20,Paiement à 30 jours date de facture,30,0.94
+32,Atlas Alimentaire SARL,Tétouan,4,Paiement à 60 jours fin de mois,60,0.94
+33,Nour Agro SARL AU,Rabat,18,Paiement à 60 jours date de facture,60,0.9
+34,Al Baraka Laiterie SARL,Tétouan,3,Paiement à 60 jours date de facture,60,0.94
+35,Sahara Laiterie SARL,Casablanca,11,Paiement à 90 jours date de facture,90,0.78
+36,Sahara Alimentaire SARL,Marrakech,13,Paiement à 90 jours fin de mois,90,0.88
+37,Sahara Hygiène SA,Marrakech,8,Paiement à 45 jours date de facture,45,0.87
+38,Rif Agro SARL AU,Casablanca,4,Paiement à 30 jours fin de mois,30,0.96
+39,Saïss Industries SA,Casablanca,5,Paiement à 60 jours date de facture,60,0.86
+40,Médina Alimentaire SARL,Tanger,17,Paiement à 90 jours date de facture,90,0.84
+41,Anfa Agro SARL AU,El Jadida,8,Paiement à 90 jours fin de mois,90,0.9
+42,Tafilalet Alimentaire SA,Marrakech,7,Paiement à 30 jours date de facture,30,0.81
+43,Souss Agro SARL AU,Tétouan,19,Paiement à 30 jours fin de mois,30,0.78
+44,Zagora Distribution SARL AU,Nador,4,Paiement à 30 jours fin de mois,30,0.86
+45,Anfa Industries SA,Fès,19,Paiement à 30 jours date de facture,30,0.85
+46,Zagora Alimentaire SARL AU,Nador,19,Paiement à 60 jours date de facture,60,0.81
+47,Nour Négoce SARL,Casablanca,13,Paiement à 60 jours date de facture,60,0.84
+48,Médina Conserverie SARL,Casablanca,5,Paiement à 45 jours fin de mois,45,0.84
+49,Atlas Négoce SARL AU,Meknès,4,Paiement à 45 jours fin de mois,45,0.83
+50,Atlas Boissons SA,Nador,7,Paiement à 90 jours date de facture,90,0.84
