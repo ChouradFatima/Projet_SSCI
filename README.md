@@ -11,8 +11,7 @@ Plateforme intelligente de gestion et d'optimisation de la chaîne logistique (*
 | :--- | :--- | :--- |
 | Gestion des stocks et entrepôts | Oumaima Afkir | `feat/stocks` |
 | Gestion des commandes clients | Fatima Zahrae Slimani | `feat/commandes` |
-| Gestion des livraisons et transport | Nouhaila Achmid | `feat/livraisons` |
-| Optimisation des tournées (VRP) | Yassine Azdad | `feat/vrp` |
+| Gestion des livraisons et transport & Optimisation des tournées (VRP) | Nouhaila Achmid & Yassine Azdad | `feat/livraisons & vrp` |
 | Finance / FinTech & Contrats d'API | Nassrallah Kabdani | `feat/finance` |
 | Responsable Achat | Salma Elakhssassi | `feat/responsable-achat` |
 | Data Analytics, BI & Dataset initial | Mohamed Amine El Boutaybi | `feat/data-bi` |
@@ -20,9 +19,19 @@ Plateforme intelligente de gestion et d'optimisation de la chaîne logistique (*
 ## Structure du dépôt
 
 * `docs/conception/` : Livrables du Sprint 1 (Diagrammes UML, MLD, Architecture, Specs)
+
+  (Déposez ici les diagrammes UML (cas d'utilisation, classes, séquence), MLD et spécifications par services :
+    * `authentification/`
+    * `stocks/`
+    * `commandes/`
+    * `livraisons & vrp/`
+    * `finance/`
+    * `responsable-achat/`
+    * `data-bi/`
+
 * `backend/` : API & logique métier *(à venir — Sprint 2)*
 * `frontend/` : Interface utilisateur *(à venir — Sprint 2)*
-
+    )
 
 ## Workflow Git & Jira
 
