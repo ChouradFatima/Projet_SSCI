@@ -44,16 +44,16 @@ Scénarios et données de test :
 | Table | Source CSV |
 |---|---|
 | DIM_DATE | dim_date |
-| DIM_PRODUCT | produit |
-| DIM_CUSTOMER | client |
-| DIM_WAREHOUSE | entrepot |
-| DIM_SUPPLIER | fournisseur |
-| DIM_CARRIER | aucune source (vehicule comme substitut possible) |
-| FACT_ORDERS | commande_client + ligne_commande |
-| FACT_DELIVERIES | livraison |
-| FACT_INVENTORY | stock_entrepot + mouvement_stock |
+| DIM_PRODUIT | produit |
+| DIM_CLIENT | client |
+| DIM_ENTREPOT| entrepot |
+| DIM_FOURNISSEUR | fournisseur |
+| DIM_TRANSPORTEUR | aucune source (vehicule comme substitut possible) |
+| FACT_COMMANDE | commande_client + ligne_commande |
+| FACT_LIVRAISON | livraison |
+| FACT_STOCK | stock_entrepot + mouvement_stock |
 | FACT_TRANSPORT | livraison + vehicule (tournee après VRP) |
-| FACT_INVOICES | facture |
+| FACT_FACTURES | facture |
 
 ## 4. Règles de modélisation (d’après schema_postgresql.sql ; SSCI-17 à recontrôler)
 - Noms en minuscules, singulier, underscore ; PK id_<entité>. Types : INTEGER, DECIMAL, DATE, TIMESTAMP, VARCHAR, BOOLEAN ; statuts en majuscules. Les montants sont en DECIMAL(12,2).

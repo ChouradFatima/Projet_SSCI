@@ -14,7 +14,6 @@ Volumes : 500 produits, 1 000 clients, 50 fournisseurs, 5 entrepôts, 30 véhicu
 ## Limites connues
 
 - Les mots de passe sont des hash factices : les régénérer avant de tester la connexion.
-- Aucune table transporteur pour `DIM_CARRIER`.
 - Dates de livraison, stocks et factures comportent des incohérences à corriger.
 - Données arrêtées au 10/12/2026.
 
