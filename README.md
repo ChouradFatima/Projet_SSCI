@@ -14,7 +14,7 @@ Plateforme intelligente de gestion et d'optimisation de la chaîne logistique (*
 | Gestion des livraisons et transport | Nouhaila Achmid | `feat/livraisons` |
 | Optimisation des tournées (VRP) | Yassine Azdad | `feat/vrp` |
 | Finance / FinTech & Contrats d'API | Nassrallah Kabdani | `feat/finance` |
-| Approvisionnements et fournisseurs | Salma Elakhssassi | `feat/fournisseurs` |
+| Responsable Achat | Salma Elakhssassi | `feat/responsable-achat` |
 | Data Analytics, BI & Dataset initial | Mohamed Amine El Boutaybi | `feat/data-bi` |
 
 ## Structure du dépôt
