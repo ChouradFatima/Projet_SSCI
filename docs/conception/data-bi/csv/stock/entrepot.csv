@@ -1,0 +1,6 @@
+id_entrepot,code_entrepot,nom_entrepot,type_entrepot,nom_responsable,email,telephone,ville,region,adresse,code_postal,latitude,longitude,capacite_max,surface_m2,cout_stockage_mensuel,horaire_ouverture,actif
+1,ENT-CAS-01,Entrepôt Casa Sidi Maarouf,PRINCIPAL,Amine Lahlou,ent-cas-01@atlas-demo.ma,+212 5 00 68 49 48,Casablanca,Casablanca-Settat,"Zone Industrielle Sidi Maarouf, Lot 14",20270,33.531657,-7.638249,12000,5400,150000.0,07:00 - 19:00,True
+2,ENT-TAN-02,Entrepôt Tanger Gzenaya,REGIONAL,Ayoub El Amrani,ent-tan-02@atlas-demo.ma,+212 5 00 72 27 18,Tanger,Tanger-Tétouan-Al Hoceïma,"Zone Franche Gzenaya, Lot 8",90090,35.723927,-5.83471,8000,3600,100000.0,07:00 - 19:00,True
+3,ENT-FES-03,Entrepôt Fès Sidi Brahim,REGIONAL,Nadia Ouazzani,ent-fes-03@atlas-demo.ma,+212 5 00 75 77 73,Fès,Fès-Meknès,"Quartier Industriel Sidi Brahim, Lot 22",30050,34.018493,-4.972204,7500,3375,93750.0,07:00 - 19:00,True
+4,ENT-MAR-04,Entrepôt Marrakech Sidi Ghanem,REGIONAL,Sanae Benjelloun,ent-mar-04@atlas-demo.ma,+212 5 00 21 84 50,Marrakech,Marrakech-Safi,"Zone Industrielle Sidi Ghanem, Lot 45",40100,31.66157,-8.034835,7000,3150,87500.0,07:00 - 19:00,True
+5,ENT-AGA-05,Entrepôt Agadir Tassila,REGIONAL,Nadia Berrada,ent-aga-05@atlas-demo.ma,+212 5 00 26 92 79,Agadir,Souss-Massa,"Zone Industrielle Tassila, Lot 19",80040,30.382698,-9.520169,6500,2925,81250.0,07:00 - 19:00,True
