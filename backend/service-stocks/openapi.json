@@ -1,0 +1,1083 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Service Stocks",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/health": {
+      "get": {
+        "tags": [
+          "Système"
+        ],
+        "summary": "Health Check",
+        "operationId": "health_check_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/stock/produits": {
+      "get": {
+        "tags": [
+          "Stocks"
+        ],
+        "summary": "Lister Produits",
+        "operationId": "lister_produits_api_stock_produits_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/ProduitResponse"
+                  },
+                  "type": "array",
+                  "title": "Response Lister Produits Api Stock Produits Get"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Stocks"
+        ],
+        "summary": "Creer Produit",
+        "operationId": "creer_produit_api_stock_produits_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProduitCreate"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProduitResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/stock/entrepots": {
+      "get": {
+        "tags": [
+          "Stocks"
+        ],
+        "summary": "Lister Entrepots",
+        "operationId": "lister_entrepots_api_stock_entrepots_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/EntrepotResponse"
+                  },
+                  "type": "array",
+                  "title": "Response Lister Entrepots Api Stock Entrepots Get"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Stocks"
+        ],
+        "summary": "Creer Entrepot",
+        "operationId": "creer_entrepot_api_stock_entrepots_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EntrepotCreate"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EntrepotResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/stock": {
+      "post": {
+        "tags": [
+          "Stocks"
+        ],
+        "summary": "Creer Stock",
+        "operationId": "creer_stock_api_stock_post",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/StockCreate"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StockResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "Stocks"
+        ],
+        "summary": "Lister Stocks",
+        "operationId": "lister_stocks_api_stock_get",
+        "parameters": [
+          {
+            "name": "id_produit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Id Produit"
+            }
+          },
+          {
+            "name": "id_entrepot",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Id Entrepot"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/StockResponse"
+                  },
+                  "title": "Response Lister Stocks Api Stock Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/stock/mouvements": {
+      "get": {
+        "tags": [
+          "Stocks"
+        ],
+        "summary": "Lister Mouvements",
+        "operationId": "lister_mouvements_api_stock_mouvements_get",
+        "parameters": [
+          {
+            "name": "id_stock",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Id Stock"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/MouvementStockResponse"
+                  },
+                  "title": "Response Lister Mouvements Api Stock Mouvements Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/stock/reserve": {
+      "post": {
+        "tags": [
+          "Stocks"
+        ],
+        "summary": "Reserver Stock",
+        "operationId": "reserver_stock_api_stock_reserve_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReservationRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StockResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/stock/release": {
+      "post": {
+        "tags": [
+          "Stocks"
+        ],
+        "summary": "Liberer Stock",
+        "operationId": "liberer_stock_api_stock_release_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReservationRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StockResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/stock/in": {
+      "post": {
+        "tags": [
+          "Stocks"
+        ],
+        "summary": "Entree Stock",
+        "operationId": "entree_stock_api_stock_in_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MouvementEntreeSortieRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StockResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/stock/out": {
+      "post": {
+        "tags": [
+          "Stocks"
+        ],
+        "summary": "Sortie Stock",
+        "operationId": "sortie_stock_api_stock_out_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MouvementEntreeSortieRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StockResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/stock/transfers": {
+      "post": {
+        "tags": [
+          "Stocks"
+        ],
+        "summary": "Transferer Stock",
+        "operationId": "transferer_stock_api_stock_transfers_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TransfertStockCreate"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TransfertStockResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/stock/adjustments": {
+      "post": {
+        "tags": [
+          "Stocks"
+        ],
+        "summary": "Ajuster Stock",
+        "operationId": "ajuster_stock_api_stock_adjustments_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AjustementRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StockResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AjustementRequest": {
+        "properties": {
+          "id_produit": {
+            "type": "integer",
+            "title": "Id Produit"
+          },
+          "id_entrepot": {
+            "type": "integer",
+            "title": "Id Entrepot"
+          },
+          "quantite_comptee": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Quantite Comptee"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id_produit",
+          "id_entrepot",
+          "quantite_comptee"
+        ],
+        "title": "AjustementRequest"
+      },
+      "EntrepotCreate": {
+        "properties": {
+          "nom_entrepot": {
+            "type": "string",
+            "title": "Nom Entrepot"
+          },
+          "localisation": {
+            "type": "string",
+            "title": "Localisation"
+          },
+          "capacite": {
+            "type": "integer",
+            "exclusiveMinimum": 0.0,
+            "title": "Capacite"
+          },
+          "latitude": {
+            "type": "number",
+            "title": "Latitude"
+          },
+          "longitude": {
+            "type": "number",
+            "title": "Longitude"
+          }
+        },
+        "type": "object",
+        "required": [
+          "nom_entrepot",
+          "localisation",
+          "capacite",
+          "latitude",
+          "longitude"
+        ],
+        "title": "EntrepotCreate"
+      },
+      "EntrepotResponse": {
+        "properties": {
+          "nom_entrepot": {
+            "type": "string",
+            "title": "Nom Entrepot"
+          },
+          "localisation": {
+            "type": "string",
+            "title": "Localisation"
+          },
+          "capacite": {
+            "type": "integer",
+            "exclusiveMinimum": 0.0,
+            "title": "Capacite"
+          },
+          "latitude": {
+            "type": "number",
+            "title": "Latitude"
+          },
+          "longitude": {
+            "type": "number",
+            "title": "Longitude"
+          },
+          "id_entrepot": {
+            "type": "integer",
+            "title": "Id Entrepot"
+          }
+        },
+        "type": "object",
+        "required": [
+          "nom_entrepot",
+          "localisation",
+          "capacite",
+          "latitude",
+          "longitude",
+          "id_entrepot"
+        ],
+        "title": "EntrepotResponse"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "MouvementEntreeSortieRequest": {
+        "properties": {
+          "id_produit": {
+            "type": "integer",
+            "title": "Id Produit"
+          },
+          "id_entrepot": {
+            "type": "integer",
+            "title": "Id Entrepot"
+          },
+          "quantite": {
+            "type": "integer",
+            "exclusiveMinimum": 0.0,
+            "title": "Quantite"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id_produit",
+          "id_entrepot",
+          "quantite"
+        ],
+        "title": "MouvementEntreeSortieRequest"
+      },
+      "MouvementStockResponse": {
+        "properties": {
+          "id_mouvement": {
+            "type": "integer",
+            "title": "Id Mouvement"
+          },
+          "type_mouvement": {
+            "$ref": "#/components/schemas/TypeMouvement"
+          },
+          "quantite": {
+            "type": "integer",
+            "title": "Quantite"
+          },
+          "date_mouvement": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Date Mouvement"
+          },
+          "id_stock": {
+            "type": "integer",
+            "title": "Id Stock"
+          },
+          "id_transfert": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Id Transfert"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id_mouvement",
+          "type_mouvement",
+          "quantite",
+          "date_mouvement",
+          "id_stock"
+        ],
+        "title": "MouvementStockResponse"
+      },
+      "ProduitCreate": {
+        "properties": {
+          "reference": {
+            "type": "string",
+            "title": "Reference"
+          },
+          "nom": {
+            "type": "string",
+            "title": "Nom"
+          },
+          "categorie": {
+            "type": "string",
+            "title": "Categorie"
+          },
+          "prix": {
+            "type": "number",
+            "exclusiveMinimum": 0.0,
+            "title": "Prix"
+          },
+          "poids": {
+            "type": "number",
+            "minimum": 0.0,
+            "title": "Poids"
+          },
+          "volume": {
+            "type": "number",
+            "minimum": 0.0,
+            "title": "Volume"
+          }
+        },
+        "type": "object",
+        "required": [
+          "reference",
+          "nom",
+          "categorie",
+          "prix",
+          "poids",
+          "volume"
+        ],
+        "title": "ProduitCreate"
+      },
+      "ProduitResponse": {
+        "properties": {
+          "reference": {
+            "type": "string",
+            "title": "Reference"
+          },
+          "nom": {
+            "type": "string",
+            "title": "Nom"
+          },
+          "categorie": {
+            "type": "string",
+            "title": "Categorie"
+          },
+          "prix": {
+            "type": "number",
+            "exclusiveMinimum": 0.0,
+            "title": "Prix"
+          },
+          "poids": {
+            "type": "number",
+            "minimum": 0.0,
+            "title": "Poids"
+          },
+          "volume": {
+            "type": "number",
+            "minimum": 0.0,
+            "title": "Volume"
+          },
+          "id_produit": {
+            "type": "integer",
+            "title": "Id Produit"
+          }
+        },
+        "type": "object",
+        "required": [
+          "reference",
+          "nom",
+          "categorie",
+          "prix",
+          "poids",
+          "volume",
+          "id_produit"
+        ],
+        "title": "ProduitResponse"
+      },
+      "ReservationRequest": {
+        "properties": {
+          "id_produit": {
+            "type": "integer",
+            "title": "Id Produit"
+          },
+          "id_entrepot": {
+            "type": "integer",
+            "title": "Id Entrepot"
+          },
+          "quantite": {
+            "type": "integer",
+            "exclusiveMinimum": 0.0,
+            "title": "Quantite"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id_produit",
+          "id_entrepot",
+          "quantite"
+        ],
+        "title": "ReservationRequest"
+      },
+      "StatutTransfert": {
+        "type": "string",
+        "enum": [
+          "EN_ATTENTE",
+          "VALIDE",
+          "EXECUTE",
+          "ANNULE"
+        ],
+        "title": "StatutTransfert"
+      },
+      "StockCreate": {
+        "properties": {
+          "quantite": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Quantite",
+            "default": 0
+          },
+          "quantite_reservee": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Quantite Reservee",
+            "default": 0
+          },
+          "stock_securite": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Stock Securite",
+            "default": 0
+          },
+          "seuil_reappro": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Seuil Reappro",
+            "default": 0
+          },
+          "id_produit": {
+            "type": "integer",
+            "title": "Id Produit"
+          },
+          "id_entrepot": {
+            "type": "integer",
+            "title": "Id Entrepot"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id_produit",
+          "id_entrepot"
+        ],
+        "title": "StockCreate"
+      },
+      "StockResponse": {
+        "properties": {
+          "quantite": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Quantite",
+            "default": 0
+          },
+          "quantite_reservee": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Quantite Reservee",
+            "default": 0
+          },
+          "stock_securite": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Stock Securite",
+            "default": 0
+          },
+          "seuil_reappro": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Seuil Reappro",
+            "default": 0
+          },
+          "id_stock": {
+            "type": "integer",
+            "title": "Id Stock"
+          },
+          "id_produit": {
+            "type": "integer",
+            "title": "Id Produit"
+          },
+          "id_entrepot": {
+            "type": "integer",
+            "title": "Id Entrepot"
+          },
+          "quantite_disponible": {
+            "type": "integer",
+            "title": "Quantite Disponible"
+          },
+          "date_maj": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Date Maj"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id_stock",
+          "id_produit",
+          "id_entrepot",
+          "quantite_disponible",
+          "date_maj"
+        ],
+        "title": "StockResponse"
+      },
+      "TransfertStockCreate": {
+        "properties": {
+          "id_produit": {
+            "type": "integer",
+            "title": "Id Produit"
+          },
+          "id_entrepot_source": {
+            "type": "integer",
+            "title": "Id Entrepot Source"
+          },
+          "id_entrepot_destination": {
+            "type": "integer",
+            "title": "Id Entrepot Destination"
+          },
+          "quantite": {
+            "type": "integer",
+            "exclusiveMinimum": 0.0,
+            "title": "Quantite"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id_produit",
+          "id_entrepot_source",
+          "id_entrepot_destination",
+          "quantite"
+        ],
+        "title": "TransfertStockCreate"
+      },
+      "TransfertStockResponse": {
+        "properties": {
+          "id_transfert": {
+            "type": "integer",
+            "title": "Id Transfert"
+          },
+          "id_produit": {
+            "type": "integer",
+            "title": "Id Produit"
+          },
+          "id_entrepot_source": {
+            "type": "integer",
+            "title": "Id Entrepot Source"
+          },
+          "id_entrepot_destination": {
+            "type": "integer",
+            "title": "Id Entrepot Destination"
+          },
+          "quantite": {
+            "type": "integer",
+            "title": "Quantite"
+          },
+          "date_demande": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Date Demande"
+          },
+          "statut": {
+            "$ref": "#/components/schemas/StatutTransfert"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id_transfert",
+          "id_produit",
+          "id_entrepot_source",
+          "id_entrepot_destination",
+          "quantite",
+          "date_demande",
+          "statut"
+        ],
+        "title": "TransfertStockResponse"
+      },
+      "TypeMouvement": {
+        "type": "string",
+        "enum": [
+          "ENTREE",
+          "SORTIE",
+          "TRANSFERT",
+          "AJUSTEMENT",
+          "RESERVATION",
+          "LIBERATION"
+        ],
+        "title": "TypeMouvement"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}

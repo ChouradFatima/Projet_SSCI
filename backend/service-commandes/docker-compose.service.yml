@@ -1,0 +1,11 @@
+services:
+  service-commandes:
+    build:
+      context: ./backend/service-commandes
+      dockerfile: Dockerfile
+    container_name: smartsupply-service-commandes
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./backend/service-commandes/.env
+    restart: unless-stopped

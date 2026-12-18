@@ -1,0 +1,11 @@
+services:
+  service-stocks:
+    build:
+      context: ./backend/service-stocks
+      dockerfile: Dockerfile
+    container_name: smartsupply-service-stocks
+    ports:
+      - "8002:8002"
+    env_file:
+      - ./backend/service-stocks/.env
+    restart: unless-stopped
