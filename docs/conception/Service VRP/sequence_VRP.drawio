@@ -1,0 +1,312 @@
+<mxfile host="Electron">
+  <diagram name="Sequence VRP" id="0">
+    <mxGraphModel dx="1305" dy="841" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n1" parent="1" style="shape=umlLifeline;participant=umlActor;perimeter=lifelinePerimeter;size=50;html=1;verticalAlign=top;spacingTop=50;" value="Responsable&lt;br&gt;logistique" vertex="1">
+          <mxGeometry height="1880" width="30" x="75" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;size=50;html=1;whiteSpace=wrap;" value="Application web" vertex="1">
+          <mxGeometry height="1850" width="140" x="240" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;size=50;html=1;whiteSpace=wrap;" value="API Backend (VRP)" vertex="1">
+          <mxGeometry height="1850" width="140" x="490" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;size=50;html=1;whiteSpace=wrap;" value="Base de données" vertex="1">
+          <mxGeometry height="1850" width="140" x="710" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;size=50;html=1;whiteSpace=wrap;" value="«système»&lt;br&gt;OSRM" vertex="1">
+          <mxGeometry height="1850" width="140" x="880" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;size=50;html=1;whiteSpace=wrap;" value="«système»&lt;br&gt;OR-Tools" vertex="1">
+          <mxGeometry height="1850" width="140" x="1040" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n7" parent="1" style="rounded=0;html=1;" value="" vertex="1">
+          <mxGeometry height="1672" width="10" x="85" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="n8" parent="1" style="rounded=0;html=1;" value="" vertex="1">
+          <mxGeometry height="1672" width="10" x="305" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="n9" parent="1" style="rounded=0;html=1;" value="" vertex="1">
+          <mxGeometry height="1468" width="10" x="555" y="334" as="geometry" />
+        </mxCell>
+        <mxCell id="n10" parent="1" style="rounded=0;html=1;" value="" vertex="1">
+          <mxGeometry height="290" width="10" x="1105" y="1470" as="geometry" />
+        </mxCell>
+        <mxCell id="n11" parent="1" style="rounded=0;html=1;" value="" vertex="1">
+          <mxGeometry height="42" width="10" x="775" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="n12" parent="1" style="rounded=0;html=1;" value="" vertex="1">
+          <mxGeometry height="42" width="10" x="775" y="968" as="geometry" />
+        </mxCell>
+        <mxCell id="n13" parent="1" style="rounded=0;html=1;" value="" vertex="1">
+          <mxGeometry height="42" width="10" x="945" y="1224" as="geometry" />
+        </mxCell>
+        <mxCell id="n14" parent="1" style="shape=umlFrame;html=1;width=45;height=18;" value="loop" vertex="1">
+          <mxGeometry height="606" width="1172" x="20" y="194" as="geometry" />
+        </mxCell>
+        <mxCell id="n15" parent="1" style="text;html=1;align=left;fontStyle=1;" value="[tant que non authentifié]" vertex="1">
+          <mxGeometry height="18" width="220" x="72" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="n16" parent="1" style="shape=umlFrame;html=1;width=45;height=18;" value="alt" vertex="1">
+          <mxGeometry height="284" width="1140" x="40" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="n17" parent="1" style="text;html=1;align=left;fontStyle=1;" value="[identifiants invalides]" vertex="1">
+          <mxGeometry height="18" width="220" x="92" y="501" as="geometry" />
+        </mxCell>
+        <mxCell id="n18" parent="1" style="shape=umlFrame;html=1;width=45;height=18;" value="break" vertex="1">
+          <mxGeometry height="114" width="1172" x="20" y="1032" as="geometry" />
+        </mxCell>
+        <mxCell id="n19" parent="1" style="text;html=1;align=left;fontStyle=1;" value="[aucun véhicule disponible]" vertex="1">
+          <mxGeometry height="18" width="220" x="72" y="1033" as="geometry" />
+        </mxCell>
+        <mxCell id="n20" parent="1" style="shape=umlFrame;html=1;width=45;height=18;" value="alt" vertex="1">
+          <mxGeometry height="200" width="1172" x="20" y="1168" as="geometry" />
+        </mxCell>
+        <mxCell id="n21" parent="1" style="text;html=1;align=left;fontStyle=1;" value="[OSRM disponible]" vertex="1">
+          <mxGeometry height="18" width="220" x="72" y="1169" as="geometry" />
+        </mxCell>
+        <mxCell id="n22" parent="1" style="shape=umlFrame;html=1;width=45;height=18;" value="alt" vertex="1">
+          <mxGeometry height="368" width="1172" x="20" y="1492" as="geometry" />
+        </mxCell>
+        <mxCell id="n23" parent="1" style="text;html=1;align=left;fontStyle=1;" value="[solution trouvée]" vertex="1">
+          <mxGeometry height="18" width="220" x="72" y="1493" as="geometry" />
+        </mxCell>
+        <mxCell id="n24" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="616" as="sourcePoint" />
+            <mxPoint x="1180" y="616" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n25" parent="1" style="text;html=1;align=left;fontStyle=1;" value="[identifiants valides]" vertex="1">
+          <mxGeometry height="18" width="200" x="46" y="617" as="geometry" />
+        </mxCell>
+        <mxCell id="n26" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="1284" as="sourcePoint" />
+            <mxPoint x="1192" y="1284" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n27" parent="1" style="text;html=1;align=left;fontStyle=1;" value="[OSRM indisponible]" vertex="1">
+          <mxGeometry height="18" width="200" x="26" y="1285" as="geometry" />
+        </mxCell>
+        <mxCell id="n28" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="1710" as="sourcePoint" />
+            <mxPoint x="1192" y="1710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n29" parent="1" style="text;html=1;align=left;fontStyle=1;" value="[aucune solution]" vertex="1">
+          <mxGeometry height="18" width="200" x="26" y="1711" as="geometry" />
+        </mxCell>
+        <mxCell id="n30" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="ouvrir la page de connexion">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="95" y="172" as="sourcePoint" />
+            <mxPoint x="305" y="172" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n31" edge="1" parent="1" style="html=1;dashed=1;endArrow=open;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="afficher le formulaire de connexion">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="305" y="250" as="sourcePoint" />
+            <mxPoint x="95" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n32" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="saisir identifiant et mot de passe">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="95" y="292" as="sourcePoint" />
+            <mxPoint x="305" y="292" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n33" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="envoyer les identifiants">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="315" y="334" as="sourcePoint" />
+            <mxPoint x="555" y="334" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n34" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="&amp;nbsp;rechercher l&#39;utilisateur">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="565" y="376" as="sourcePoint" />
+            <mxPoint x="775" y="376" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n35" edge="1" parent="1" style="html=1;dashed=1;endArrow=open;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="&amp;nbsp;utilisateur, mot de passe haché, rôle">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="775" y="418" as="sourcePoint" />
+            <mxPoint x="565" y="418" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n36" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;rounded=0;align=left;labelBackgroundColor=#ffffff;" value="&amp;nbsp; vérifier le mot de passe">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="460" />
+              <mxPoint x="600" y="478" />
+            </Array>
+            <mxPoint x="565" y="460" as="sourcePoint" />
+            <mxPoint x="565" y="478" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n37" edge="1" parent="1" style="html=1;dashed=1;endArrow=open;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="erreur d&#39;authentification">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="555" y="556" as="sourcePoint" />
+            <mxPoint x="315" y="556" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n38" edge="1" parent="1" style="html=1;dashed=1;endArrow=open;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="&amp;nbsp;afficher « identifiants incorrects »">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="305" y="598" as="sourcePoint" />
+            <mxPoint x="95" y="598" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n39" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;rounded=0;align=left;labelBackgroundColor=#ffffff;" value="&amp;nbsp;générer le jeton d&#39;accès (token)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="666" />
+              <mxPoint x="600" y="684" />
+            </Array>
+            <mxPoint x="565" y="666" as="sourcePoint" />
+            <mxPoint x="565" y="684" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n40" edge="1" parent="1" style="html=1;dashed=1;endArrow=open;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value=". jeton, rôle">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="555" y="726" as="sourcePoint" />
+            <mxPoint x="315" y="726" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n41" edge="1" parent="1" style="html=1;dashed=1;endArrow=open;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="&amp;nbsp;afficher l&#39;interface selon le rôle">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="305" y="768" as="sourcePoint" />
+            <mxPoint x="95" y="768" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n42" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="&amp;nbsp;sélectionner les commandes">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="95" y="842" as="sourcePoint" />
+            <mxPoint x="305" y="842" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n43" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="&amp;nbsp;lancer l&#39;optimisation">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="95" y="884" as="sourcePoint" />
+            <mxPoint x="305" y="884" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n44" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="&amp;nbsp;POST (commandes, véhicules)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="315" y="926" as="sourcePoint" />
+            <mxPoint x="555" y="926" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n45" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="lire commandes, clients, dépôt, véhicules">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="565" y="968" as="sourcePoint" />
+            <mxPoint x="775" y="968" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n46" edge="1" parent="1" style="html=1;dashed=1;endArrow=open;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="&amp;nbsp;données et contraintes">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="775" y="1010" as="sourcePoint" />
+            <mxPoint x="565" y="1010" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n47" edge="1" parent="1" style="html=1;dashed=1;endArrow=open;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="&amp;nbsp;erreur : aucun véhicule disponible">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="555" y="1088" as="sourcePoint" />
+            <mxPoint x="315" y="1088" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n48" edge="1" parent="1" style="html=1;dashed=1;endArrow=open;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="&amp;nbsp;afficher le message d&#39;erreur">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="305" y="1130" as="sourcePoint" />
+            <mxPoint x="95" y="1130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n49" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="&amp;nbsp;demander la matrice distances/temps">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="565" y="1224" as="sourcePoint" />
+            <mxPoint x="945" y="1224" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n50" edge="1" parent="1" style="html=1;dashed=1;endArrow=open;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="&amp;nbsp;matrice distances/temps">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="945" y="1266" as="sourcePoint" />
+            <mxPoint x="565" y="1266" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n51" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;rounded=0;align=left;labelBackgroundColor=#ffffff;" value="&amp;nbsp;estimer la matrice&amp;nbsp;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="1334" />
+              <mxPoint x="600" y="1352" />
+            </Array>
+            <mxPoint x="565" y="1334" as="sourcePoint" />
+            <mxPoint x="565" y="1352" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n52" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;rounded=0;align=left;labelBackgroundColor=#ffffff;" value="&amp;nbsp;générer la tournée naïve">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="1410" />
+              <mxPoint x="600" y="1428" />
+            </Array>
+            <mxPoint x="565" y="1410" as="sourcePoint" />
+            <mxPoint x="565" y="1428" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n53" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="&amp;nbsp;résoudre (matrice, capacités, fenêtres horaires, coûts)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="565" y="1470" as="sourcePoint" />
+            <mxPoint x="1105" y="1470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n54" edge="1" parent="1" style="html=1;dashed=1;endArrow=open;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="&amp;nbsp;tournées optimisées">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1105" y="1548" as="sourcePoint" />
+            <mxPoint x="565" y="1548" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n55" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;rounded=0;align=left;labelBackgroundColor=#ffffff;" value="&amp;nbsp;comparer naïve / optimisée, calculer les indicateurs">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="1590" />
+              <mxPoint x="600" y="1608" />
+            </Array>
+            <mxPoint x="565" y="1590" as="sourcePoint" />
+            <mxPoint x="565" y="1608" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n56" edge="1" parent="1" style="html=1;dashed=1;endArrow=open;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value=". tournées, comparaison, indicateurs">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="555" y="1650" as="sourcePoint" />
+            <mxPoint x="315" y="1650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n57" edge="1" parent="1" style="html=1;dashed=1;endArrow=open;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="afficher carte, comparaison et indicateurs">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="305" y="1692" as="sourcePoint" />
+            <mxPoint x="95" y="1692" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n58" edge="1" parent="1" style="html=1;dashed=1;endArrow=open;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="&amp;nbsp;aucune solution">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1105" y="1760" as="sourcePoint" />
+            <mxPoint x="565" y="1760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n59" edge="1" parent="1" style="html=1;dashed=1;endArrow=open;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="&amp;nbsp;erreur : contraintes impossibles">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="555" y="1802" as="sourcePoint" />
+            <mxPoint x="315" y="1802" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n60" edge="1" parent="1" style="html=1;dashed=1;endArrow=open;verticalAlign=bottom;labelBackgroundColor=#ffffff;" value="&amp;nbsp;afficher le message d&#39;erreur">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="305" y="1844" as="sourcePoint" />
+            <mxPoint x="95" y="1844" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
