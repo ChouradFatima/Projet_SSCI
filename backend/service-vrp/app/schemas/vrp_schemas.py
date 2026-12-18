@@ -3,7 +3,7 @@
 from datetime import datetime, timezone
 from typing import Optional
 
-from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
+from pydantic import BaseModel, Field, field_validator, model_validator
 
 
 def _naif(dt: Optional[datetime]) -> Optional[datetime]:
@@ -59,79 +59,3 @@ class OptimisationRequest(BaseModel):
     @classmethod
     def _depart_naif(cls, v):
         return _naif(v)
-
-
-# ----------------------------- Sortie -----------------------------
-class EtapeOut(BaseModel):
-    model_config = ConfigDict(from_attributes=True)
-
-    id_etape_tournee: int
-    ordre_passage: int
-    id_commande: int
-    heure_arrivee: Optional[datetime]
-    respecte_fenetre: Optional[bool]
-
-
-class TourneeOut(BaseModel):
-    model_config = ConfigDict(from_attributes=True)
-
-    id_tournee: int
-    type_tournee: str
-    id_vehicule: int
-    heure_depart: Optional[datetime]
-    charge_totale: Optional[float]
-    distance_totale: Optional[float]
-    duree_totale_min: Optional[int]
-    cout_total: Optional[float]
-    etapes: list[EtapeOut]
-
-
-class IndicateursOut(BaseModel):
-    model_config = ConfigDict(from_attributes=True)
-
-    type_tournee: str
-    distance_totale: Optional[float]
-    cout_total: Optional[float]
-    nb_vehicules: Optional[int]
-    respect_capacites: Optional[bool]
-    taux_respect_fenetres: Optional[float]
-
-
-class ResultatOut(BaseModel):
-    indicateurs: Optional[IndicateursOut] = None
-    tournees: list[TourneeOut] = []
-
-
-class GainOut(BaseModel):
-    gain_distance_km: float
-    gain_distance_pct: float
-    gain_cout: float
-    gain_cout_pct: float
-    vehicules_economises: int
-
-
-class NonAffecteeOut(BaseModel):
-    id_commande: int
-    raison: str
-
-
-class SimulationOut(BaseModel):
-    id_simulation_vrp: int
-    date_simulation: datetime
-    statut: str
-    id_entrepot: int
-    source_matrice: Optional[str] = None
-    initiale: ResultatOut
-    optimisee: ResultatOut
-    gain: Optional[GainOut] = None
-    non_affectees: list[NonAffecteeOut] = []
-
-
-class SimulationResumeOut(BaseModel):
-    id_simulation_vrp: int
-    date_simulation: datetime
-    statut: str
-    id_entrepot: int
-    nb_commandes: int
-    gain_distance_pct: Optional[float] = None
-    gain_cout_pct: Optional[float] = None
