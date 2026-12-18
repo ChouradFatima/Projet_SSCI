@@ -1,20 +1,22 @@
 import os
 
-# Base SQLite en mémoire et solveur rapide pour les tests (avant l'import de l'application).
+# Base SQLite en mémoire, sans OSRM, pour des tests reproductibles (avant tout import de l'application).
 os.environ["DATABASE_URL"] = "sqlite://"
 os.environ["DB_SCHEMA"] = ""
 os.environ["OSRM_URL"] = ""
-os.environ["SOLVER_TIME_LIMIT_S"] = "1"
 
 import pytest
-from fastapi.testclient import TestClient
 
-from app.db.database import Base, engine
-from app.main import app
+from app.db.database import Base, SessionLocal, engine, init_db
 
 
 @pytest.fixture()
-def client():
-    with TestClient(app) as c:  # le lifespan crée les tables
-        yield c
-    Base.metadata.drop_all(bind=engine)
+def db():
+    """Session sur une base vierge (les 6 tables du MLD sont créées)."""
+    init_db()
+    session = SessionLocal()
+    try:
+        yield session
+    finally:
+        session.close()
+        Base.metadata.drop_all(bind=engine)
