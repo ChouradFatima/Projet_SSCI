@@ -1,0 +1,832 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "SmartSupply AI - Service Commandes",
+    "description": "Microservice de gestion des clients et des commandes.",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/clients": {
+      "get": {
+        "tags": [
+          "Clients"
+        ],
+        "summary": "Lister Clients",
+        "operationId": "lister_clients_api_clients_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/ClientReponse"
+                  },
+                  "type": "array",
+                  "title": "Response Lister Clients Api Clients Get"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Clients"
+        ],
+        "summary": "Creer Client",
+        "operationId": "creer_client_api_clients_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ClientCreation"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClientReponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/clients/{id_client}": {
+      "get": {
+        "tags": [
+          "Clients"
+        ],
+        "summary": "Obtenir Client",
+        "operationId": "obtenir_client_api_clients__id_client__get",
+        "parameters": [
+          {
+            "name": "id_client",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Id Client"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClientReponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Clients"
+        ],
+        "summary": "Modifier Client",
+        "operationId": "modifier_client_api_clients__id_client__put",
+        "parameters": [
+          {
+            "name": "id_client",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Id Client"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ClientModification"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClientReponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Clients"
+        ],
+        "summary": "Supprimer Client",
+        "operationId": "supprimer_client_api_clients__id_client__delete",
+        "parameters": [
+          {
+            "name": "id_client",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Id Client"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/orders": {
+      "get": {
+        "tags": [
+          "Commandes"
+        ],
+        "summary": "Lister Commandes",
+        "operationId": "lister_commandes_api_orders_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/CommandeReponse"
+                  },
+                  "type": "array",
+                  "title": "Response Lister Commandes Api Orders Get"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Commandes"
+        ],
+        "summary": "Creer Commande",
+        "operationId": "creer_commande_api_orders_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CommandeCreation"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommandeReponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/orders/{id_commande}": {
+      "get": {
+        "tags": [
+          "Commandes"
+        ],
+        "summary": "Obtenir Commande",
+        "operationId": "obtenir_commande_api_orders__id_commande__get",
+        "parameters": [
+          {
+            "name": "id_commande",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Id Commande"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommandeReponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/sante": {
+      "get": {
+        "tags": [
+          "Système"
+        ],
+        "summary": "Verifier Sante",
+        "operationId": "verifier_sante_sante_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ClientCreation": {
+        "properties": {
+          "nom": {
+            "type": "string",
+            "title": "Nom"
+          },
+          "region": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Region"
+          },
+          "adresse": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Adresse"
+          },
+          "segment": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Segment"
+          },
+          "telephone": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telephone"
+          },
+          "email": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Email"
+          },
+          "id_commercial": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Id Commercial"
+          }
+        },
+        "type": "object",
+        "required": [
+          "nom"
+        ],
+        "title": "ClientCreation"
+      },
+      "ClientModification": {
+        "properties": {
+          "nom": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Nom"
+          },
+          "region": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Region"
+          },
+          "adresse": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Adresse"
+          },
+          "segment": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Segment"
+          },
+          "telephone": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telephone"
+          },
+          "email": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Email"
+          },
+          "id_commercial": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Id Commercial"
+          }
+        },
+        "type": "object",
+        "title": "ClientModification"
+      },
+      "ClientReponse": {
+        "properties": {
+          "nom": {
+            "type": "string",
+            "title": "Nom"
+          },
+          "region": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Region"
+          },
+          "adresse": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Adresse"
+          },
+          "segment": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Segment"
+          },
+          "telephone": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Telephone"
+          },
+          "email": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Email"
+          },
+          "id_commercial": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Id Commercial"
+          },
+          "id_client": {
+            "type": "integer",
+            "title": "Id Client"
+          }
+        },
+        "type": "object",
+        "required": [
+          "nom",
+          "id_client"
+        ],
+        "title": "ClientReponse"
+      },
+      "CommandeCreation": {
+        "properties": {
+          "id_client": {
+            "type": "integer",
+            "title": "Id Client"
+          },
+          "lignes": {
+            "items": {
+              "$ref": "#/components/schemas/LigneCommandeCreation"
+            },
+            "type": "array",
+            "minItems": 1,
+            "title": "Lignes",
+            "description": "Au moins une ligne de commande est requise"
+          },
+          "id_utilisateur": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Id Utilisateur"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id_client",
+          "lignes"
+        ],
+        "title": "CommandeCreation"
+      },
+      "CommandeReponse": {
+        "properties": {
+          "id_commande": {
+            "type": "integer",
+            "title": "Id Commande"
+          },
+          "id_client": {
+            "type": "integer",
+            "title": "Id Client"
+          },
+          "date_commande": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Date Commande"
+          },
+          "statut": {
+            "$ref": "#/components/schemas/StatutCommande"
+          },
+          "montant_total": {
+            "type": "string",
+            "title": "Montant Total"
+          },
+          "lignes": {
+            "items": {
+              "$ref": "#/components/schemas/LigneCommandeReponse"
+            },
+            "type": "array",
+            "title": "Lignes",
+            "default": []
+          },
+          "historiques": {
+            "items": {
+              "$ref": "#/components/schemas/HistoriqueStatutReponse"
+            },
+            "type": "array",
+            "title": "Historiques",
+            "default": []
+          }
+        },
+        "type": "object",
+        "required": [
+          "id_commande",
+          "id_client",
+          "date_commande",
+          "statut",
+          "montant_total"
+        ],
+        "title": "CommandeReponse"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "HistoriqueStatutReponse": {
+        "properties": {
+          "id_historique": {
+            "type": "integer",
+            "title": "Id Historique"
+          },
+          "id_commande": {
+            "type": "integer",
+            "title": "Id Commande"
+          },
+          "ancien_statut": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/StatutCommande"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "nouveau_statut": {
+            "$ref": "#/components/schemas/StatutCommande"
+          },
+          "date_changement": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Date Changement"
+          },
+          "id_utilisateur": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Id Utilisateur"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id_historique",
+          "id_commande",
+          "nouveau_statut",
+          "date_changement"
+        ],
+        "title": "HistoriqueStatutReponse"
+      },
+      "LigneCommandeCreation": {
+        "properties": {
+          "id_produit": {
+            "type": "integer",
+            "title": "Id Produit"
+          },
+          "quantite": {
+            "type": "integer",
+            "exclusiveMinimum": 0.0,
+            "title": "Quantite",
+            "description": "La quantité doit être strictement positive"
+          },
+          "prix_unitaire": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Prix Unitaire"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id_produit",
+          "quantite",
+          "prix_unitaire"
+        ],
+        "title": "LigneCommandeCreation"
+      },
+      "LigneCommandeReponse": {
+        "properties": {
+          "id_produit": {
+            "type": "integer",
+            "title": "Id Produit"
+          },
+          "quantite": {
+            "type": "integer",
+            "exclusiveMinimum": 0.0,
+            "title": "Quantite",
+            "description": "La quantité doit être strictement positive"
+          },
+          "prix_unitaire": {
+            "type": "string",
+            "title": "Prix Unitaire"
+          },
+          "id_ligne": {
+            "type": "integer",
+            "title": "Id Ligne"
+          },
+          "id_commande": {
+            "type": "integer",
+            "title": "Id Commande"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id_produit",
+          "quantite",
+          "prix_unitaire",
+          "id_ligne",
+          "id_commande"
+        ],
+        "title": "LigneCommandeReponse"
+      },
+      "StatutCommande": {
+        "type": "string",
+        "enum": [
+          "EN_ATTENTE",
+          "CONFIRMEE",
+          "EN_PREPARATION",
+          "EXPEDIEE",
+          "LIVREE",
+          "ANNULEE"
+        ],
+        "title": "StatutCommande"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}
