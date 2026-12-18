@@ -119,7 +119,7 @@ def test_naif_signale_la_commande_qui_ne_tient_dans_aucun_camion():
 def test_naif_refuse_une_matrice_de_mauvaise_taille(distances, durees):
     with pytest.raises(ValueError, match="7x7"):
         resoudre_naif(COMMANDES, VEHICULES, distances, durees)
-=======
+
 from datetime import datetime
 
 from app.db.seed import donnees_demo
