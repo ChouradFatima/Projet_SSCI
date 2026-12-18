@@ -1,0 +1,74 @@
+CREATE SCHEMA IF NOT EXISTS approvisionnements;
+
+CREATE TABLE approvisionnements.fournisseur (
+    id_fournisseur         INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    ice                    VARCHAR(15)  NOT NULL UNIQUE,
+    nom                    VARCHAR(150) NOT NULL,
+    email                  VARCHAR(150),
+    telephone              VARCHAR(20),
+    adresse                VARCHAR(255),
+    ville                  VARCHAR(100),
+    region                 VARCHAR(100),
+    delai_livraison_jours  INTEGER      CHECK (delai_livraison_jours >= 0),
+    conditions_paiement    VARCHAR(255),
+    fiabilite              DECIMAL(5,2) CHECK (fiabilite BETWEEN 0 AND 100),
+    statut                 VARCHAR(20)  NOT NULL DEFAULT 'ACTIF'
+                           CHECK (statut IN ('ACTIF','SUSPENDU','INACTIF'))
+);
+
+CREATE TABLE approvisionnements.contrat (
+    id_contrat              INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    reference               VARCHAR(50)  NOT NULL UNIQUE,
+    objet                   VARCHAR(255) NOT NULL,
+    date_signature          DATE,
+    lieu_signature          VARCHAR(100),
+    devise                  CHAR(3)      NOT NULL DEFAULT 'MAD',
+    signataire_fournisseur  VARCHAR(150),
+    signataire_societe      VARCHAR(150),
+    date_debut              DATE         NOT NULL,
+    date_fin                DATE         NOT NULL,
+    delai_paiement_jours    INTEGER      NOT NULL DEFAULT 30,
+    conditions_paiement     VARCHAR(255),
+    chemin_document_pdf     VARCHAR(255),
+    id_fournisseur          INTEGER      NOT NULL REFERENCES approvisionnements.fournisseur (id_fournisseur),
+    CONSTRAINT ck_contrat_dates CHECK (date_fin >= date_debut)
+);
+
+CREATE TABLE approvisionnements.produit_fournisseur (
+    id_produit_fournisseur         INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    prix_achat                     DECIMAL(12,2) NOT NULL CHECK (prix_achat >= 0),
+    delai_approvisionnement_jours  INTEGER       CHECK (delai_approvisionnement_jours >= 0),
+    reference_fournisseur          VARCHAR(100),
+    quantite_min_commande          INTEGER       NOT NULL DEFAULT 1 CHECK (quantite_min_commande > 0),
+    disponible                     BOOLEAN       NOT NULL DEFAULT TRUE,
+    id_fournisseur                 INTEGER       NOT NULL REFERENCES approvisionnements.fournisseur (id_fournisseur) ON DELETE CASCADE,
+    id_produit                     INTEGER       NOT NULL,
+    CONSTRAINT uq_produit_fournisseur UNIQUE (id_fournisseur, id_produit)
+);
+
+CREATE TABLE approvisionnements.commande_fournisseur (
+    id_commande_fournisseur  INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    numero                   VARCHAR(50) NOT NULL UNIQUE,
+    date_commande            DATE        NOT NULL DEFAULT CURRENT_DATE,
+    date_livraison_prevue    DATE,
+    statut                   VARCHAR(20) NOT NULL DEFAULT 'BROUILLON'
+                             CHECK (statut IN ('BROUILLON','ENVOYEE','CONFIRMEE','REFUSEE','EXPEDIEE','EN_RETARD','LIVREE','ANNULEE')),
+    id_fournisseur           INTEGER     NOT NULL REFERENCES approvisionnements.fournisseur (id_fournisseur),
+    id_entrepot              INTEGER     NOT NULL,
+    id_responsable_achats    INTEGER     NOT NULL,
+    CONSTRAINT ck_cf_dates CHECK (date_livraison_prevue IS NULL OR date_livraison_prevue >= date_commande)
+);
+
+CREATE TABLE approvisionnements.ligne_commande_fournisseur (
+    id_ligne                 INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    quantite_commandee       INTEGER       NOT NULL CHECK (quantite_commandee > 0),
+    quantite_recue           INTEGER       NOT NULL DEFAULT 0 CHECK (quantite_recue >= 0),
+    prix_unitaire            DECIMAL(12,2) NOT NULL CHECK (prix_unitaire >= 0),
+    id_commande_fournisseur  INTEGER       NOT NULL REFERENCES approvisionnements.commande_fournisseur (id_commande_fournisseur) ON DELETE CASCADE,
+    id_produit               INTEGER       NOT NULL,
+    CONSTRAINT ck_ligne_recue CHECK (quantite_recue <= quantite_commandee)
+);
+
+CREATE INDEX idx_contrat_fournisseur ON approvisionnements.contrat (id_fournisseur);
+CREATE INDEX idx_cf_fournisseur      ON approvisionnements.commande_fournisseur (id_fournisseur);
+CREATE INDEX idx_lcf_commande        ON approvisionnements.ligne_commande_fournisseur (id_commande_fournisseur);
