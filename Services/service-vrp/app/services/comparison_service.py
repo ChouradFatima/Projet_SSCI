@@ -1,0 +1,1 @@
+"""Comparaison naïve vs optimisée."""
