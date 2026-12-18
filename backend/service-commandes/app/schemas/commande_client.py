@@ -14,6 +14,18 @@ class CommandeCreation(BaseModel):
     id_utilisateur: Optional[int] = None
 
 
+class CommandeModification(BaseModel):
+    """Modification d'une commande EN_ATTENTE. Si `lignes` est fourni, il remplace toutes les lignes."""
+
+    id_client: Optional[int] = None
+    lignes: Optional[List[LigneCommandeCreation]] = Field(None, min_length=1)
+
+
+class ChangementStatut(BaseModel):
+    nouveau_statut: StatutCommande
+    id_utilisateur: Optional[int] = None
+
+
 class CommandeReponse(BaseModel):
     id_commande: int
     id_client: int

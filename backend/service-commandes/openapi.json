@@ -57,6 +57,9 @@
               }
             }
           },
+          "409": {
+            "description": "Email déjà utilisé (EMAIL_DEJA_UTILISE)"
+          },
           "422": {
             "description": "Validation Error",
             "content": {
@@ -149,6 +152,9 @@
               }
             }
           },
+          "409": {
+            "description": "Email déjà utilisé (EMAIL_DEJA_UTILISE)"
+          },
           "422": {
             "description": "Validation Error",
             "content": {
@@ -181,6 +187,9 @@
         "responses": {
           "204": {
             "description": "Successful Response"
+          },
+          "409": {
+            "description": "Le client possède des commandes (CLIENT_A_DES_COMMANDES)"
           },
           "422": {
             "description": "Validation Error",
@@ -224,6 +233,7 @@
           "Commandes"
         ],
         "summary": "Creer Commande",
+        "description": "Crée la commande au statut EN_ATTENTE et réserve le stock dans service-stocks.",
         "operationId": "creer_commande_api_orders_post",
         "requestBody": {
           "content": {
@@ -245,6 +255,15 @@
                 }
               }
             }
+          },
+          "404": {
+            "description": "Commande, ligne ou client introuvable"
+          },
+          "409": {
+            "description": "Conflit métier (statut, transition, stock insuffisant...)"
+          },
+          "503": {
+            "description": "service-stocks injoignable (SERVICE_STOCKS_INDISPONIBLE)"
           },
           "422": {
             "description": "Validation Error",
@@ -299,6 +318,406 @@
             }
           }
         }
+      },
+      "put": {
+        "tags": [
+          "Commandes"
+        ],
+        "summary": "Modifier Commande",
+        "description": "Modifie une commande EN_ATTENTE (client et/ou remplacement complet des lignes).",
+        "operationId": "modifier_commande_api_orders__id_commande__put",
+        "parameters": [
+          {
+            "name": "id_commande",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Id Commande"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CommandeModification"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommandeReponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Commande, ligne ou client introuvable"
+          },
+          "409": {
+            "description": "Conflit métier (statut, transition, stock insuffisant...)"
+          },
+          "503": {
+            "description": "service-stocks injoignable (SERVICE_STOCKS_INDISPONIBLE)"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Commandes"
+        ],
+        "summary": "Supprimer Commande",
+        "description": "Supprime une commande EN_ATTENTE (stock libéré) ou ANNULEE.",
+        "operationId": "supprimer_commande_api_orders__id_commande__delete",
+        "parameters": [
+          {
+            "name": "id_commande",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Id Commande"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "404": {
+            "description": "Commande, ligne ou client introuvable"
+          },
+          "409": {
+            "description": "Conflit métier (statut, transition, stock insuffisant...)"
+          },
+          "503": {
+            "description": "service-stocks injoignable (SERVICE_STOCKS_INDISPONIBLE)"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/orders/{id_commande}/statut": {
+      "patch": {
+        "tags": [
+          "Commandes"
+        ],
+        "summary": "Changer Statut",
+        "description": "Fait évoluer le statut (avec historique). ANNULEE libère le stock, EXPEDIEE le sort.",
+        "operationId": "changer_statut_api_orders__id_commande__statut_patch",
+        "parameters": [
+          {
+            "name": "id_commande",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Id Commande"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ChangementStatut"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommandeReponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Commande, ligne ou client introuvable"
+          },
+          "409": {
+            "description": "Conflit métier (statut, transition, stock insuffisant...)"
+          },
+          "503": {
+            "description": "service-stocks injoignable (SERVICE_STOCKS_INDISPONIBLE)"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/orders/{id_commande}/lignes": {
+      "get": {
+        "tags": [
+          "Commandes"
+        ],
+        "summary": "Lister Lignes",
+        "operationId": "lister_lignes_api_orders__id_commande__lignes_get",
+        "parameters": [
+          {
+            "name": "id_commande",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Id Commande"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/LigneCommandeReponse"
+                  },
+                  "title": "Response Lister Lignes Api Orders  Id Commande  Lignes Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Commandes"
+        ],
+        "summary": "Ajouter Ligne",
+        "description": "Ajoute une ligne à une commande EN_ATTENTE et renvoie la commande recalculée.",
+        "operationId": "ajouter_ligne_api_orders__id_commande__lignes_post",
+        "parameters": [
+          {
+            "name": "id_commande",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Id Commande"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LigneCommandeCreation"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommandeReponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Commande, ligne ou client introuvable"
+          },
+          "409": {
+            "description": "Conflit métier (statut, transition, stock insuffisant...)"
+          },
+          "503": {
+            "description": "service-stocks injoignable (SERVICE_STOCKS_INDISPONIBLE)"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/orders/{id_commande}/lignes/{id_ligne}": {
+      "put": {
+        "tags": [
+          "Commandes"
+        ],
+        "summary": "Modifier Ligne",
+        "operationId": "modifier_ligne_api_orders__id_commande__lignes__id_ligne__put",
+        "parameters": [
+          {
+            "name": "id_commande",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Id Commande"
+            }
+          },
+          {
+            "name": "id_ligne",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Id Ligne"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LigneCommandeModification"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommandeReponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Commande, ligne ou client introuvable"
+          },
+          "409": {
+            "description": "Conflit métier (statut, transition, stock insuffisant...)"
+          },
+          "503": {
+            "description": "service-stocks injoignable (SERVICE_STOCKS_INDISPONIBLE)"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Commandes"
+        ],
+        "summary": "Supprimer Ligne",
+        "description": "Supprime une ligne (au moins une ligne doit rester) et renvoie la commande recalculée.",
+        "operationId": "supprimer_ligne_api_orders__id_commande__lignes__id_ligne__delete",
+        "parameters": [
+          {
+            "name": "id_commande",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Id Commande"
+            }
+          },
+          {
+            "name": "id_ligne",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Id Ligne"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommandeReponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Commande, ligne ou client introuvable"
+          },
+          "409": {
+            "description": "Conflit métier (statut, transition, stock insuffisant...)"
+          },
+          "503": {
+            "description": "service-stocks injoignable (SERVICE_STOCKS_INDISPONIBLE)"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
       }
     },
     "/sante": {
@@ -323,6 +742,29 @@
   },
   "components": {
     "schemas": {
+      "ChangementStatut": {
+        "properties": {
+          "nouveau_statut": {
+            "$ref": "#/components/schemas/StatutCommande"
+          },
+          "id_utilisateur": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Id Utilisateur"
+          }
+        },
+        "type": "object",
+        "required": [
+          "nouveau_statut"
+        ],
+        "title": "ChangementStatut"
+      },
       "ClientCreation": {
         "properties": {
           "nom": {
@@ -603,6 +1045,39 @@
         ],
         "title": "CommandeCreation"
       },
+      "CommandeModification": {
+        "properties": {
+          "id_client": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Id Client"
+          },
+          "lignes": {
+            "anyOf": [
+              {
+                "items": {
+                  "$ref": "#/components/schemas/LigneCommandeCreation"
+                },
+                "type": "array",
+                "minItems": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Lignes"
+          }
+        },
+        "type": "object",
+        "title": "CommandeModification",
+        "description": "Modification d'une commande EN_ATTENTE. Si `lignes` est fourni, il remplace toutes les lignes."
+      },
       "CommandeReponse": {
         "properties": {
           "id_commande": {
@@ -746,6 +1221,50 @@
           "prix_unitaire"
         ],
         "title": "LigneCommandeCreation"
+      },
+      "LigneCommandeModification": {
+        "properties": {
+          "id_produit": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Id Produit"
+          },
+          "quantite": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Quantite"
+          },
+          "prix_unitaire": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Prix Unitaire"
+          }
+        },
+        "type": "object",
+        "title": "LigneCommandeModification"
       },
       "LigneCommandeReponse": {
         "properties": {

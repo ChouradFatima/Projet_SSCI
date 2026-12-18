@@ -25,9 +25,11 @@ class CommandeClient(Base):
         "LigneCommande",
         back_populates="commande",
         cascade="all, delete-orphan",
+        order_by="LigneCommande.id_ligne",
     )
     historiques = relationship(
         "HistoriqueStatut",
         back_populates="commande",
         cascade="all, delete-orphan",
+        order_by="HistoriqueStatut.id_historique",
     )

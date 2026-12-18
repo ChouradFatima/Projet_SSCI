@@ -1,4 +1,6 @@
 from decimal import Decimal
+from typing import Optional
+
 from pydantic import BaseModel, ConfigDict, Field
 
 
@@ -10,6 +12,12 @@ class LigneCommandeBase(BaseModel):
 
 class LigneCommandeCreation(LigneCommandeBase):
     pass
+
+
+class LigneCommandeModification(BaseModel):
+    id_produit: Optional[int] = None
+    quantite: Optional[int] = Field(None, gt=0)
+    prix_unitaire: Optional[Decimal] = Field(None, ge=0, decimal_places=2)
 
 
 class LigneCommandeReponse(LigneCommandeBase):
