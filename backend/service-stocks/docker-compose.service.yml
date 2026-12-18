@@ -1,11 +1,38 @@
+# Snippet du service-stocks (+ sa base PostgreSQL).
+# Les chemins sont relatifs à CE fichier : il fonctionne avec
+#   docker compose -f backend/service-stocks/docker-compose.service.yml up --build
+# ou depuis le docker-compose.yml global via `include:` (voir le snippet de service-commandes).
 services:
+  db-stocks:
+    image: postgres:16-alpine
+    container_name: smartsupply-db-stocks
+    environment:
+      POSTGRES_USER: ${STOCKS_DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${STOCKS_DB_PASSWORD:-postgres}
+      POSTGRES_DB: smartsupply_stocks
+    volumes:
+      - db-stocks-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d smartsupply_stocks"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
   service-stocks:
     build:
-      context: ./backend/service-stocks
+      context: .
       dockerfile: Dockerfile
     container_name: smartsupply-service-stocks
     ports:
       - "8002:8002"
-    env_file:
-      - ./backend/service-stocks/.env
+    environment:
+      APP_NAME: Service Stocks
+      DATABASE_URL: postgresql://${STOCKS_DB_USER:-postgres}:${STOCKS_DB_PASSWORD:-postgres}@db-stocks:5432/smartsupply_stocks
+    depends_on:
+      db-stocks:
+        condition: service_healthy
     restart: unless-stopped
+
+volumes:
+  db-stocks-data:

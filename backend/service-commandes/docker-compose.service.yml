@@ -1,11 +1,46 @@
+# Snippet du service-commandes (+ sa base PostgreSQL).
+# Les chemins sont relatifs à CE fichier : il fonctionne avec
+#   docker compose -f backend/service-commandes/docker-compose.service.yml up --build
+# ou depuis le docker-compose.yml global via :
+#   include:
+#     - backend/service-stocks/docker-compose.service.yml
+#     - backend/service-commandes/docker-compose.service.yml
+# Lancé seul (sans service-stocks), utiliser : STOCKS_ACTIVE=false docker compose -f ... up
 services:
+  db-commandes:
+    image: postgres:16-alpine
+    container_name: smartsupply-db-commandes
+    environment:
+      POSTGRES_USER: ${COMMANDES_DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${COMMANDES_DB_PASSWORD:-postgres}
+      POSTGRES_DB: smartsupply_commandes
+    volumes:
+      - db-commandes-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d smartsupply_commandes"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
   service-commandes:
     build:
-      context: ./backend/service-commandes
+      context: .
       dockerfile: Dockerfile
     container_name: smartsupply-service-commandes
     ports:
       - "8000:8000"
-    env_file:
-      - ./backend/service-commandes/.env
+    environment:
+      APP_NAME: Service Commandes - SmartSupply AI
+      DATABASE_URL: postgresql://${COMMANDES_DB_USER:-postgres}:${COMMANDES_DB_PASSWORD:-postgres}@db-commandes:5432/smartsupply_commandes
+      DEBUG: "false"
+      STOCKS_ACTIVE: ${STOCKS_ACTIVE:-true}
+      STOCKS_URL: ${STOCKS_URL:-http://service-stocks:8002}
+      STOCKS_ID_ENTREPOT: ${STOCKS_ID_ENTREPOT:-1}
+    depends_on:
+      db-commandes:
+        condition: service_healthy
     restart: unless-stopped
+
+volumes:
+  db-commandes-data:

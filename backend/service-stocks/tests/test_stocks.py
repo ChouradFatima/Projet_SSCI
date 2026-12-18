@@ -227,3 +227,147 @@ def test_workflow_complet_stock(client: TestClient):
         "AJUSTEMENT",
     }.issubset(set(types_mouvements))
     assert types_mouvements.count("TRANSFERT") == 2
+
+
+# --- Scénario de démo Sprint Review ---------------------------------------------
+def _creer_medina_et_entrepot_fes(client: TestClient, quantite_initiale: int = 1000):
+    resp_produit = client.post(
+        "/api/stock/produits",
+        json={
+            "reference": "EAU-MEDINA-1.5L",
+            "nom": "Eau minérale Medina 1,5 L",
+            "categorie": "Boissons",
+            "prix": 5.50,
+            "poids": 1.5,
+            "volume": 0.0015,
+        },
+    )
+    assert resp_produit.status_code == 201
+    id_produit = resp_produit.json()["id_produit"]
+
+    resp_entrepot = client.post(
+        "/api/stock/entrepots",
+        json={
+            "nom_entrepot": "Entrepôt Fès",
+            "localisation": "Fès",
+            "capacite": 20000,
+            "latitude": 34.0331,
+            "longitude": -5.0003,
+        },
+    )
+    assert resp_entrepot.status_code == 201
+    id_entrepot = resp_entrepot.json()["id_entrepot"]
+
+    resp_stock = client.post(
+        "/api/stock",
+        json={"id_produit": id_produit, "id_entrepot": id_entrepot, "quantite": quantite_initiale},
+    )
+    assert resp_stock.status_code == 201
+    return id_produit, id_entrepot
+
+
+def test_scenario_demo_reservation_300_eau_medina(client: TestClient):
+    """Commande Restaurant Zitouna Fès : réservation de 300 bouteilles d'eau Medina."""
+    id_produit, id_entrepot = _creer_medina_et_entrepot_fes(client, quantite_initiale=1000)
+    requete = {"id_produit": id_produit, "id_entrepot": id_entrepot, "quantite": 300}
+
+    resp_reserve = client.post("/api/stock/reserve", json=requete)
+    assert resp_reserve.status_code == 200
+    stock = resp_reserve.json()
+    assert stock["quantite"] == 1000
+    assert stock["quantite_reservee"] == 300
+    assert stock["quantite_disponible"] == 700
+
+    mouvements = client.get("/api/stock/mouvements", params={"id_stock": stock["id_stock"]}).json()
+    assert [(m["type_mouvement"], m["quantite"]) for m in mouvements] == [("RESERVATION", 300)]
+
+    # Annulation de la commande -> libération
+    resp_release = client.post("/api/stock/release", json=requete)
+    assert resp_release.status_code == 200
+    assert resp_release.json()["quantite_reservee"] == 0
+    assert resp_release.json()["quantite_disponible"] == 1000
+
+
+def test_reservation_300_stock_insuffisant(client: TestClient):
+    id_produit, id_entrepot = _creer_medina_et_entrepot_fes(client, quantite_initiale=250)
+    resp = client.post(
+        "/api/stock/reserve",
+        json={"id_produit": id_produit, "id_entrepot": id_entrepot, "quantite": 300},
+    )
+    assert resp.status_code == 409
+    assert resp.json()["detail"] == "STOCK_INSUFFISANT"
+
+
+# --- Cas limites --------------------------------------------------------------------
+def test_cas_limites_stocks(client: TestClient):
+    id_produit, id_entrepot = _creer_medina_et_entrepot_fes(client, quantite_initiale=100)
+    base = {"id_produit": id_produit, "id_entrepot": id_entrepot}
+
+    # Stock inexistant pour ce couple produit / entrepôt
+    resp_404 = client.post("/api/stock/reserve", json={"id_produit": 999, "id_entrepot": id_entrepot, "quantite": 1})
+    assert resp_404.status_code == 404
+
+    # Quantité nulle ou négative
+    assert client.post("/api/stock/reserve", json={**base, "quantite": 0}).status_code == 422
+    assert client.post("/api/stock/release", json={**base, "quantite": -5}).status_code == 422
+
+    # Libérer plus que réservé
+    resp_release = client.post("/api/stock/release", json={**base, "quantite": 1})
+    assert resp_release.status_code == 409
+    assert resp_release.json()["detail"] == "RESERVATION_INSUFFISANTE"
+
+    # Sortie sans réservation préalable
+    resp_out = client.post("/api/stock/out", json={**base, "quantite": 1})
+    assert resp_out.status_code == 409
+    assert resp_out.json()["detail"] == "STOCK_INCOHERENT"
+
+    # Ajustement sous le niveau réservé
+    client.post("/api/stock/reserve", json={**base, "quantite": 40})
+    resp_ajust = client.post("/api/stock/adjustments", json={**base, "quantite_comptee": 30})
+    assert resp_ajust.status_code == 409
+    assert resp_ajust.json()["detail"] == "QUANTITE_INFERIEURE_AUX_RESERVATIONS"
+
+    # Transfert vers le même entrepôt / plus que le disponible
+    transfert = {"id_produit": id_produit, "id_entrepot_source": id_entrepot, "quantite": 10}
+    assert client.post("/api/stock/transfers", json={**transfert, "id_entrepot_destination": id_entrepot}).status_code == 400
+    resp_transfert = client.post(
+        "/api/stock/transfers",
+        json={**transfert, "id_entrepot_destination": 999, "quantite": 61},
+    )
+    assert resp_transfert.status_code == 409  # disponible = 100 - 40 = 60
+    assert (
+        client.post("/api/stock/transfers", json={**transfert, "id_entrepot_destination": 999}).status_code
+        == 404
+    )
+
+
+def test_doublons_et_incoherences_a_la_creation(client: TestClient):
+    id_produit, id_entrepot = _creer_medina_et_entrepot_fes(client)
+
+    resp_doublon_produit = client.post(
+        "/api/stock/produits",
+        json={"reference": "EAU-MEDINA-1.5L", "nom": "X", "categorie": "Y", "prix": 1, "poids": 1, "volume": 1},
+    )
+    assert resp_doublon_produit.status_code == 409
+
+    resp_doublon_stock = client.post("/api/stock", json={"id_produit": id_produit, "id_entrepot": id_entrepot})
+    assert resp_doublon_stock.status_code == 409
+
+    resp_produit_inconnu = client.post("/api/stock", json={"id_produit": 999, "id_entrepot": id_entrepot})
+    assert resp_produit_inconnu.status_code == 404
+
+    resp_e2 = client.post(
+        "/api/stock/entrepots",
+        json={"nom_entrepot": "Meknès", "localisation": "Meknès", "capacite": 100, "latitude": 33.9, "longitude": -5.5},
+    )
+    resp_incoherent = client.post(
+        "/api/stock",
+        json={
+            "id_produit": id_produit,
+            "id_entrepot": resp_e2.json()["id_entrepot"],
+            "quantite": 5,
+            "quantite_reservee": 10,
+        },
+    )
+    assert resp_incoherent.status_code == 409
+    assert resp_incoherent.json()["detail"] == "STOCK_INCOHERENT"

@@ -22,12 +22,21 @@ def obtenir_client(id_client: int, db: Session = Depends(obtenir_db)):
     return client
 
 
-@router.post("", response_model=ClientReponse, status_code=status.HTTP_201_CREATED)
+@router.post(
+    "",
+    response_model=ClientReponse,
+    status_code=status.HTTP_201_CREATED,
+    responses={409: {"description": "Email déjà utilisé (EMAIL_DEJA_UTILISE)"}},
+)
 def creer_client(donnees: ClientCreation, db: Session = Depends(obtenir_db)):
     return service_client.creer_client(db, donnees)
 
 
-@router.put("/{id_client}", response_model=ClientReponse)
+@router.put(
+    "/{id_client}",
+    response_model=ClientReponse,
+    responses={409: {"description": "Email déjà utilisé (EMAIL_DEJA_UTILISE)"}},
+)
 def modifier_client(id_client: int, donnees: ClientModification, db: Session = Depends(obtenir_db)):
     client = service_client.modifier_client(db, id_client, donnees)
     if not client:
@@ -35,7 +44,11 @@ def modifier_client(id_client: int, donnees: ClientModification, db: Session = D
     return client
 
 
-@router.delete("/{id_client}", status_code=status.HTTP_204_NO_CONTENT)
+@router.delete(
+    "/{id_client}",
+    status_code=status.HTTP_204_NO_CONTENT,
+    responses={409: {"description": "Le client possède des commandes (CLIENT_A_DES_COMMANDES)"}},
+)
 def supprimer_client(id_client: int, db: Session = Depends(obtenir_db)):
     supprime = service_client.supprimer_client(db, id_client)
     if not supprime:
