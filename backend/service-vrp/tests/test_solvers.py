@@ -13,6 +13,7 @@ from app.services.naive_solver import (
     Vehicule,
     resoudre_naif,
 )
+from app.services.ortools_solver import resoudre_ortools
 
 from app.services.ortools_solver import resoudre_ortools
 from app.services.persistence_service import sauvegarder_tournees
@@ -201,6 +202,7 @@ def test_ortools_refuse_une_matrice_de_mauvaise_taille():
         optimiser(COMMANDES, VEHICULES, DISTANCES[:6], DUREES)
 
 
+
 DEPART = datetime(2026, 1, 5, 23, 50)
 
 
@@ -268,3 +270,4 @@ def test_sauvegarde_laisse_l_appelant_valider_la_transaction(db, simulation):
 
     assert db.query(models.Tournee).count() == 0
     assert db.query(models.EtapeTournee).count() == 0
+
