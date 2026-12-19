@@ -1,8 +1,11 @@
-"""Tests des solveurs (naïf et OR-Tools)."""
+"""Tests des solveurs (naïf et OR-Tools) et de la sauvegarde des tournées."""
 
+
+from datetime import datetime
 
 import pytest
 
+from app.db import models
 from app.services.naive_solver import (
     Commande,
     Etape,
@@ -11,6 +14,9 @@ from app.services.naive_solver import (
     resoudre_naif,
 )
 from app.services.ortools_solver import resoudre_ortools
+
+from app.services.ortools_solver import resoudre_ortools
+from app.services.persistence_service import sauvegarder_tournees
 
 # Dépôt (index 0) + 6 commandes réparties en deux zones : les commandes impaires
 # à l'est, les paires à l'ouest. L'ordre d'arrivée alterne donc entre les zones.
@@ -194,3 +200,74 @@ def test_ortools_signale_une_flotte_insuffisante(vehicules):
 def test_ortools_refuse_une_matrice_de_mauvaise_taille():
     with pytest.raises(ValueError, match="7x7"):
         optimiser(COMMANDES, VEHICULES, DISTANCES[:6], DUREES)
+
+
+
+DEPART = datetime(2026, 1, 5, 23, 50)
+
+
+@pytest.fixture()
+def simulation(db):
+    simulation = models.SimulationVRP(id_entrepot=1)
+    db.add(simulation)
+    db.commit()
+    return simulation
+
+
+def tournee_calculee(type_tournee="NAIVE", vehicule_id=7):
+    return Tournee(
+        type=type_tournee,
+        vehicule_id=vehicule_id,
+        etapes=[Etape(1, 102, 90), Etape(2, 101, 900)],
+        distance_m=7234,
+        duree_s=1000,
+        charge_kg=700.5,
+        cout=25.32,
+    )
+
+
+def test_sauvegarde_convertit_la_tournee_aux_unites_de_la_base(db, simulation):
+    sauvegarder_tournees(db, simulation.id_simulation_vrp, [tournee_calculee()], DEPART)
+    db.commit()
+
+    relue = db.query(models.Tournee).one()
+    assert relue.id_simulation_vrp == simulation.id_simulation_vrp
+    assert relue.type_tournee == "INITIALE"
+    assert relue.id_vehicule == 7
+    assert relue.heure_depart == DEPART
+    assert float(relue.distance_totale) == 7.23
+    assert relue.duree_totale_min == 17
+    assert float(relue.charge_totale) == 700.5
+    assert float(relue.cout_total) == 25.32
+
+
+def test_sauvegarde_les_etapes_dans_l_ordre_avec_leur_heure_d_arrivee(db, simulation):
+    sauvegarder_tournees(db, simulation.id_simulation_vrp, [tournee_calculee()], DEPART)
+    db.commit()
+
+    etapes = db.query(models.Tournee).one().etapes
+    assert [(e.ordre_passage, e.id_commande, e.heure_arrivee) for e in etapes] == [
+        (1, 102, datetime(2026, 1, 5, 23, 51, 30)),
+        (2, 101, datetime(2026, 1, 6, 0, 5)),
+    ]
+
+
+def test_sauvegarde_retourne_les_tournees_avec_leur_id(db, simulation):
+    naive, optimisee = sauvegarder_tournees(
+        db,
+        simulation.id_simulation_vrp,
+        [tournee_calculee("NAIVE", 1), tournee_calculee("OPTIMISEE", 2)],
+        DEPART,
+    )
+
+    assert db.get(models.Tournee, naive.id_tournee).type_tournee == "INITIALE"
+    assert db.get(models.Tournee, optimisee.id_tournee).type_tournee == "OPTIMISEE"
+
+
+def test_sauvegarde_laisse_l_appelant_valider_la_transaction(db, simulation):
+    sauvegarder_tournees(db, simulation.id_simulation_vrp, [tournee_calculee()], DEPART)
+    db.rollback()
+
+    assert db.query(models.Tournee).count() == 0
+    assert db.query(models.EtapeTournee).count() == 0
+
