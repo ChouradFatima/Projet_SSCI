@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Démo service VRP</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 system-ui, sans-serif; color: #1c2733; background: #f3f5f7; }
+  header { padding: 18px 24px 0; }
+  h1 { margin: 0; font-size: 22px; }
+  h2 { margin: 0 0 8px; font-size: 16px; }
+  h3 { margin: 16px 0 6px; font-size: 15px; }
+  p { margin: 4px 0; color: #52606d; }
+  nav { display: flex; gap: 8px; margin-top: 12px; }
+  nav button[aria-pressed="true"] { color: #fff; background: #155e75; border-color: #155e75; }
+  main { display: grid; grid-template-columns: 320px 1fr; gap: 20px; padding: 18px 24px; align-items: start; }
+  section, .resultat { background: #fff; border: 1px solid #d9dfe5; border-radius: 8px; padding: 14px; }
+  form { display: grid; gap: 16px; }
+  .resultats { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th { text-align: left; font-size: 12px; font-weight: 600; color: #52606d; }
+  td { padding: 2px 4px 2px 0; }
+  input { width: 100%; padding: 5px 6px; font: inherit; border: 1px solid #b8c2cc; border-radius: 5px; }
+  button { font: inherit; padding: 6px 10px; border: 1px solid #b8c2cc; border-radius: 5px; background: #fff; cursor: pointer; }
+  button:hover { background: #eef2f5; }
+  button.principal { padding: 10px; font-weight: 600; color: #fff; background: #155e75; border-color: #155e75; }
+  button:disabled { opacity: .6; cursor: wait; }
+  :focus-visible { outline: 2px solid #155e75; outline-offset: 2px; }
+  svg { display: block; width: 100%; background: #fafbfc; border: 1px solid #e4e8ec; border-radius: 6px; cursor: crosshair; }
+  svg text { font: 600 .55px system-ui, sans-serif; text-anchor: middle; pointer-events: none; }
+  .total { margin: 10px 0; font-size: 22px; font-weight: 700; color: #1c2733; }
+  .total small { font-size: 14px; font-weight: 400; color: #52606d; }
+  .tournee { padding: 8px 0 8px 10px; border-left: 4px solid; margin-top: 8px; }
+  .erreur { color: #a61b1b; font-weight: 600; }
+  #bilan { grid-column: 1 / -1; font-size: 17px; font-weight: 600; min-height: 25px; color: #1c2733; }
+  #tests { max-width: 900px; margin: 0 auto; padding: 18px 24px; }
+  #resume-tests { font-size: 20px; font-weight: 700; margin: 12px 0; }
+  .ok { color: #15803d; }
+  .ko { color: #a61b1b; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { display: flex; gap: 8px; align-items: baseline; padding: 4px 0; border-top: 1px solid #eef1f4; }
+  li .nom { flex: 1; }
+  li .statut { font-weight: 600; white-space: nowrap; }
+  li .duree { color: #52606d; font-variant-numeric: tabular-nums; }
+  details { margin: 4px 0 8px 22px; }
+  pre { margin: 6px 0 0; padding: 8px; overflow: auto; font-size: 12px; background: #f6e9e9; border-radius: 5px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 1000px) { main, .resultats { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Démo service VRP</h1>
+  <nav>
+    <button type="button" id="onglet-comparer" aria-pressed="true">Comparer les solvers</button>
+    <button type="button" id="onglet-tests" aria-pressed="false">Tests de l'application</button>
+  </nav>
+</header>
+
+<div id="vue-comparer">
+<main>
+  <form id="form">
+    <section>
+      <h2>Camions</h2>
+      <table><thead><tr><th>N°</th><th>Capacité (kg)</th><th>Coût/km</th><th></th></tr></thead><tbody id="vehicules"></tbody></table>
+      <button type="button" id="ajouter-camion">Ajouter un camion</button>
+    </section>
+    <section>
+      <h2>Commandes, par ordre d'arrivée</h2>
+      <table><thead><tr><th>N°</th><th>Poids (kg)</th><th>x</th><th>y</th><th></th></tr></thead><tbody id="commandes"></tbody></table>
+      <button type="button" id="hasard">10 commandes au hasard</button>
+      <button type="button" id="exemple">Revenir à l'exemple</button>
+    </section>
+    <label>Temps de calcul OR-Tools (s) <input id="temps" type="number" min="1" max="10" value="2" required></label>
+    <button class="principal" id="calculer">Comparer les solvers</button>
+  </form>
+  <div class="resultats">
+    <div id="bilan" role="status"></div>
+    <div class="resultat"><h2>Naïve</h2><svg id="carte-naive" viewBox="-10.5 -10.5 21 21" role="img" aria-label="Carte de la tournée naïve"></svg><div id="detail-naive"></div></div>
+    <div class="resultat"><h2>OR-Tools</h2><svg id="carte-optimisee" viewBox="-10.5 -10.5 21 21" role="img" aria-label="Carte de la tournée optimisée"></svg><div id="detail-optimisee"></div></div>
+  </div>
+</main>
+<p style="padding: 0 24px 18px">Cliquez sur une carte pour ajouter une commande. Le carré noir est le dépôt, un carreau vaut 1 km.</p>
+</div>
+
+<div id="vue-tests" hidden>
+<div id="tests">
+  <h2>Tests de l'application</h2>
+  <p>Lance tous les tests pytest du service. Ils utilisent une base SQLite en mémoire : PostgreSQL n'est pas touchée.</p>
+  <button class="principal" id="lancer-tests" type="button">Lancer les tests</button>
+  <div id="resume-tests" role="status"></div>
+  <div id="liste-tests"></div>
+</div>
+</div>
+
+<script>
+const COULEURS = ["#c2410c", "#1d4ed8", "#15803d", "#a21caf", "#a16207", "#0e7490"];
+const SOLVERS = ["naive", "optimisee"];
+const CHAMPS = { vehicules: ["capacite_kg", "cout_km"], commandes: ["poids_kg", "x", "y"] };
+const LIMITES = {
+  capacite_kg: 'min="0.01" step="any"', cout_km: 'min="0" step="any"', poids_kg: 'min="0.01" step="any"',
+  x: 'min="-10" max="10" step="any"', y: 'min="-10" max="10" step="any"',
+};
+const LIBELLES = { capacite_kg: "Capacité", cout_km: "Coût par km", poids_kg: "Poids", x: "Position x", y: "Position y" };
+const GROUPES_TESTS = { naif: "Solver naïve", ortools: "Solver OR-Tools", sauvegarde: "Sauvegarde en base" };
+const STATUTS = { reussi: ["✓ Réussi", "ok"], echec: ["✗ Échec", "ko"], ignore: ["– Ignoré", ""] };
+const $ = (id) => document.getElementById(id);
+const nombre = (n) => n.toLocaleString("fr-FR", { maximumFractionDigits: 2 });
+const echapper = (texte) => texte.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+
+let etat, resultats, version = 0;
+
+function exemple() {
+  return {
+    vehicules: [{ id: 1, capacite_kg: 1000, cout_km: 4 }, { id: 2, capacite_kg: 1000, cout_km: 5 }],
+    commandes: [[300, 4, 1], [400, -4, 1], [300, 5, 2], [200, -5, 2], [350, 4, 3], [250, -4, 3]]
+      .map(([poids_kg, x, y], i) => ({ id: 101 + i, poids_kg, x, y })),
+  };
+}
+
+const idSuivant = (liste, debut) => Math.max(debut - 1, ...liste.map((e) => e.id)) + 1;
+
+function modifier() {
+  version++;
+  resultats = null;
+  $("bilan").textContent = "";
+  for (const s of SOLVERS) $("detail-" + s).innerHTML = "";
+  dessinerCartes();
+}
+
+function afficherTables() {
+  for (const [liste, champs] of Object.entries(CHAMPS)) {
+    $(liste).innerHTML = etat[liste].map((e, i) => `<tr><td>${e.id}</td>${champs.map((c) =>
+      `<td><input type="number" required ${LIMITES[c]} data-liste="${liste}" data-i="${i}" data-champ="${c}" value="${e[c]}" aria-label="${LIBELLES[c]} ${e.id}"></td>`).join("")}
+      <td><button type="button" data-liste="${liste}" data-supprimer="${i}" aria-label="Supprimer ${e.id}">×</button></td></tr>`).join("");
+  }
+}
+
+function toutAfficher() { afficherTables(); modifier(); }
+
+function dessinerCartes() {
+  const grille = Array.from({ length: 21 }, (_, i) => i - 10)
+    .map((v) => `<path d="M${v} -10V10M-10 ${v}H10" stroke="#e4e8ec" stroke-width=".03"/>`).join("");
+  const position = new Map(etat.commandes.map((c) => [c.id, c]));
+  for (const s of SOLVERS) {
+    const couleur = new Map();
+    const trajets = (resultats?.[s].tournees ?? []).map((t) => {
+      const teinte = COULEURS[(t.vehicule_id - 1) % COULEURS.length];
+      const points = t.etapes.map((e) => { couleur.set(e.commande_id, teinte); return position.get(e.commande_id); });
+      return `<polygon points="0,0 ${points.map((p) => `${p.x},${-p.y}`).join(" ")}" fill="none" stroke="${teinte}" stroke-width=".14" stroke-linejoin="round"/>`;
+    }).join("");
+    const commandes = etat.commandes.map((c) =>
+      `<circle cx="${c.x}" cy="${-c.y}" r=".62" fill="${couleur.get(c.id) ?? "#52606d"}"/><text x="${c.x}" y="${-c.y + .2}" fill="#fff">${c.id}</text>`).join("");
+    $("carte-" + s).innerHTML = grille + trajets + commandes + `<rect x="-.45" y="-.45" width=".9" height=".9" fill="#1c2733"/>`;
+  }
+}
+
+const somme = (tournees, champ) => tournees.reduce((total, t) => total + t[champ], 0);
+
+function afficherResultats() {
+  dessinerCartes();
+  for (const s of SOLVERS) {
+    const { tournees, erreur } = resultats[s];
+    $("detail-" + s).innerHTML = erreur ? `<p class="erreur">${echapper(erreur)}</p>` :
+      `<p class="total">${nombre(somme(tournees, "cout"))} MAD <small>${nombre(somme(tournees, "distance_m") / 1000)} km</small></p>` +
+      tournees.map((t) => `<div class="tournee" style="border-color:${COULEURS[(t.vehicule_id - 1) % COULEURS.length]}">
+        <strong>Camion ${t.vehicule_id}</strong> : dépôt → ${t.etapes.map((e) => e.commande_id).join(" → ")} → dépôt
+        <p>${nombre(t.distance_m / 1000)} km, ${Math.round(t.duree_s / 60)} min, ${nombre(t.charge_kg)} kg, ${nombre(t.cout)} MAD</p></div>`).join("");
+  }
+  const [naive, optimisee] = SOLVERS.map((s) => resultats[s].tournees && somme(resultats[s].tournees, "cout"));
+  $("bilan").textContent = naive && optimisee !== undefined
+    ? `Gain d'OR-Tools : ${nombre(naive - optimisee)} MAD, soit ${nombre((1 - optimisee / naive) * 100)} %` : "";
+}
+
+$("form").addEventListener("input", ({ target }) => {
+  const { liste, i, champ } = target.dataset;
+  if (champ) etat[liste][i][champ] = target.valueAsNumber || 0;
+  modifier();
+});
+
+$("form").addEventListener("click", ({ target }) => {
+  const { liste, supprimer } = target.dataset;
+  if (supprimer === undefined) return;
+  etat[liste].splice(supprimer, 1);
+  toutAfficher();
+});
+
+$("ajouter-camion").onclick = () => {
+  if (etat.vehicules.length >= 20) return;
+  etat.vehicules.push({ id: idSuivant(etat.vehicules, 1), capacite_kg: 1000, cout_km: 4 });
+  toutAfficher();
+};
+
+function ajouterCommande(x, y, poids_kg = 100) {
+  if (etat.commandes.length >= 100) return;
+  etat.commandes.push({ id: idSuivant(etat.commandes, 101), poids_kg, x, y });
+}
+
+$("hasard").onclick = () => {
+  etat.commandes = [];
+  for (let i = 0; i < 10; i++) {
+    ajouterCommande(Math.round(Math.random() * 20 - 10), Math.round(Math.random() * 20 - 10), 50 + Math.floor(Math.random() * 11) * 10);
+  }
+  toutAfficher();
+};
+
+$("exemple").onclick = () => { etat = exemple(); toutAfficher(); };
+
+for (const s of SOLVERS) {
+  $("carte-" + s).onclick = ({ currentTarget, clientX, clientY }) => {
+    const p = new DOMPoint(clientX, clientY).matrixTransform(currentTarget.getScreenCTM().inverse());
+    const borner = (v) => Math.max(-10, Math.min(10, Math.round(v))) || 0;
+    ajouterCommande(borner(p.x), borner(-p.y));
+    toutAfficher();
+  };
+}
+
+$("form").onsubmit = async (evenement) => {
+  evenement.preventDefault();
+  const demande = version;
+  $("calculer").disabled = true;
+  $("calculer").textContent = "Calcul en cours…";
+  try {
+    const reponse = await fetch("/comparer", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ ...etat, temps_s: $("temps").valueAsNumber }),
+    });
+    if (!reponse.ok) throw new Error(`le serveur a répondu ${reponse.status}`);
+    const donnees = await reponse.json();
+    if (demande === version) { resultats = donnees; afficherResultats(); }
+  } catch (erreur) {
+    $("bilan").textContent = `Calcul impossible : ${erreur.message}`;
+  } finally {
+    $("calculer").disabled = false;
+    $("calculer").textContent = "Comparer les solvers";
+  }
+};
+
+function choisirOnglet(tests) {
+  $("vue-comparer").hidden = tests;
+  $("vue-tests").hidden = !tests;
+  $("onglet-comparer").setAttribute("aria-pressed", String(!tests));
+  $("onglet-tests").setAttribute("aria-pressed", String(tests));
+}
+$("onglet-comparer").onclick = () => choisirOnglet(false);
+$("onglet-tests").onclick = () => choisirOnglet(true);
+
+function titreGroupe(test) {
+  const mot = test.nom.replace(/^test_/, "").split("_")[0];
+  return GROUPES_TESTS[mot] ?? test.fichier;
+}
+
+function lisible(nom) {
+  const texte = nom.replace(/^test_/, "").replace(/_/g, " ");
+  return texte.charAt(0).toUpperCase() + texte.slice(1);
+}
+
+function afficherTests(tests) {
+  const groupes = new Map();
+  for (const t of tests) {
+    const titre = titreGroupe(t);
+    groupes.set(titre, [...(groupes.get(titre) ?? []), t]);
+  }
+  const echecs = tests.filter((t) => t.statut === "echec").length;
+  const duree = tests.reduce((total, t) => total + t.duree_s, 0);
+  const resume = $("resume-tests");
+  resume.className = echecs ? "ko" : "ok";
+  resume.textContent = echecs
+    ? `${echecs} test(s) en échec sur ${tests.length}`
+    : `${tests.length} tests sur ${tests.length} réussis (${nombre(duree)} s)`;
+  $("liste-tests").innerHTML = [...groupes].map(([titre, liste]) => `
+    <h3>${echapper(titre)} <small>(${liste.filter((t) => t.statut === "reussi").length}/${liste.length})</small></h3>
+    <ul>${liste.map((t) => {
+      const [libelle, classe] = STATUTS[t.statut];
+      return `<li><span class="nom" title="${echapper(t.nom)}">${echapper(lisible(t.nom))}</span>
+        <span class="statut ${classe}">${libelle}</span><span class="duree">${Math.round(t.duree_s * 1000)} ms</span></li>` +
+        (t.message ? `<details open><summary>Détail de l'échec</summary><pre>${echapper(t.message)}</pre></details>` : "");
+    }).join("")}</ul>`).join("");
+}
+
+$("lancer-tests").onclick = async () => {
+  const bouton = $("lancer-tests");
+  bouton.disabled = true;
+  bouton.textContent = "Tests en cours…";
+  $("resume-tests").className = "";
+  $("resume-tests").textContent = "";
+  try {
+    const reponse = await fetch("/tests/lancer", { method: "POST" });
+    if (!reponse.ok) throw new Error((await reponse.json()).detail ?? `le serveur a répondu ${reponse.status}`);
+    afficherTests(await reponse.json());
+  } catch (erreur) {
+    $("resume-tests").className = "ko";
+    $("resume-tests").textContent = `Impossible de lancer les tests : ${erreur.message}`;
+  } finally {
+    bouton.disabled = false;
+    bouton.textContent = "Relancer les tests";
+  }
+};
+
+etat = exemple();
+toutAfficher();
+</script>
+</body>
+</html>

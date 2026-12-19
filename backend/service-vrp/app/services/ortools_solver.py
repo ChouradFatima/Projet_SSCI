@@ -1,82 +1,82 @@
 """Optimisation OR-Tools (capacité, coût)."""
 
+from collections.abc import Sequence
+
 from ortools.constraint_solver import pywrapcp, routing_enums_pb2
 
-from app.config import settings
-from app.schemas.vrp_schemas import CommandeIn, VehiculeIn
-from app.services.types import Route
-
-ECHELLE_POIDS = 100  # poids en centièmes de kg (OR-Tools travaille en entiers)
-PENALITE = 100_000_000  # coût d'une commande non livrée (centimes de MAD)
-PENALITE_URGENTE = 10 * PENALITE
+from app.services.naive_solver import (
+    Commande,
+    Matrice,
+    Tournee,
+    Vehicule,
+    construire_tournee,
+    verifier_matrices,
+)
 
 
 def resoudre_ortools(
-    commandes: list[CommandeIn],
-    vehicules: list[VehiculeIn],
-    distances_km: list[list[float]],
-    temps_limite_s: float | None = None,
-):
-    """CVRP : minimise le coût (distance x coût/km du véhicule) sous contrainte de capacité.
+    commandes: Sequence[Commande],
+    vehicules: Sequence[Vehicule],
+    distance_matrix: Matrice,
+    duration_matrix: Matrice,
+    time_limit_s: int = 5,
+) -> list[Tournee]:
+    
+    verifier_matrices(len(commandes), distance_matrix, duration_matrix)
+    if not commandes:
+        return []
+    aucune_solution = ValueError(
+        "Aucune solution : capacité de la flotte insuffisante ou temps de calcul écoulé."
+    )
+    if not vehicules:
+        raise aucune_solution
 
-    Retourne (routes, ids_commandes_non_affectees).
-    """
-    n = len(commandes) + 1
-    nb_vehicules = len(vehicules)
-    manager = pywrapcp.RoutingIndexManager(n, nb_vehicules, 0)
+    manager = pywrapcp.RoutingIndexManager(len(distance_matrix), len(vehicules), 0)
     routing = pywrapcp.RoutingModel(manager)
 
-    # Coût d'un arc, propre à chaque véhicule (coût/km différent).
-    def fabrique_cout(cout_km: float):
-        facteur = max(cout_km, 0.01) * 100  # centimes de MAD
+    
+    for v, vehicule in enumerate(vehicules):
+        centimes_km = _centiemes(vehicule.cout_km)
+        couts = [[metres * centimes_km for metres in ligne] for ligne in distance_matrix]
+        routing.SetArcCostEvaluatorOfVehicle(routing.RegisterTransitMatrix(couts), v)
 
-        def cout(i, j):
-            return int(round(distances_km[manager.IndexToNode(i)][manager.IndexToNode(j)] * facteur))
-
-        return cout
-
-    for k, v in enumerate(vehicules):
-        idx = routing.RegisterTransitCallback(fabrique_cout(v.cout_km))
-        routing.SetArcCostEvaluatorOfVehicle(idx, k)
-
-    # Contrainte de capacité.
-    def demande(i):
-        noeud = manager.IndexToNode(i)
-        return 0 if noeud == 0 else int(round(commandes[noeud - 1].poids_total * ECHELLE_POIDS))
-
-    idx_demande = routing.RegisterUnaryTransitCallback(demande)
+    poids = [0] + [_centiemes(commande.poids_kg) for commande in commandes]
     routing.AddDimensionWithVehicleCapacity(
-        idx_demande, 0, [int(round(v.capacite * ECHELLE_POIDS)) for v in vehicules], True, "Capacite"
+        routing.RegisterUnaryTransitVector(poids),
+        0,
+        [_centiemes(vehicule.capacite_kg) for vehicule in vehicules],
+        True,
+        "Capacite",
     )
 
-    # Une commande peut rester non livrée (avec pénalité) plutôt que rendre le problème infaisable.
-    for noeud in range(1, n):
-        urgente = commandes[noeud - 1].urgente
-        routing.AddDisjunction([manager.NodeToIndex(noeud)], PENALITE_URGENTE if urgente else PENALITE)
+    parametres = pywrapcp.DefaultRoutingSearchParameters()
+    parametres.first_solution_strategy = (
+        routing_enums_pb2.FirstSolutionStrategy.PATH_CHEAPEST_ARC
+    )
+    parametres.local_search_metaheuristic = (
+        routing_enums_pb2.LocalSearchMetaheuristic.GUIDED_LOCAL_SEARCH
+    )
+    parametres.time_limit.FromSeconds(time_limit_s)
 
-    params = pywrapcp.DefaultRoutingSearchParameters()
-    params.first_solution_strategy = routing_enums_pb2.FirstSolutionStrategy.PATH_CHEAPEST_ARC
-    params.local_search_metaheuristic = routing_enums_pb2.LocalSearchMetaheuristic.GUIDED_LOCAL_SEARCH
-    limite = settings.SOLVER_TIME_LIMIT_S if temps_limite_s is None else temps_limite_s
-    params.time_limit.FromMilliseconds(int(limite * 1000))
-
-    solution = routing.SolveWithParameters(params)
+    solution = routing.SolveWithParameters(parametres)
     if solution is None:
-        return [], [c.id_commande for c in commandes]
+        raise aucune_solution
 
-    routes: list[Route] = []
-    servies: set[int] = set()
-    for k, v in enumerate(vehicules):
-        index = routing.Start(k)
-        noeuds: list[int] = []
+    tournees: list[Tournee] = []
+    for v, vehicule in enumerate(vehicules):
+        arrets: list[int] = []
+        index = solution.Value(routing.NextVar(routing.Start(v)))
         while not routing.IsEnd(index):
-            noeud = manager.IndexToNode(index)
-            if noeud != 0:
-                noeuds.append(noeud)
-                servies.add(noeud)
+            arrets.append(manager.IndexToNode(index))
             index = solution.Value(routing.NextVar(index))
-        if noeuds:
-            routes.append(Route(v.id_vehicule, v.capacite, v.cout_km, noeuds))
+        if arrets:
+            tournees.append(
+                construire_tournee(
+                    "OPTIMISEE", vehicule, arrets, commandes, distance_matrix, duration_matrix
+                )
+            )
+    return tournees
 
-    non_affectees = [c.id_commande for i, c in enumerate(commandes, start=1) if i not in servies]
-    return routes, non_affectees
+
+def _centiemes(valeur: float) -> int:
+    return round(valeur * 100)
