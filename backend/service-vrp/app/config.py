@@ -20,6 +20,10 @@ class Settings:
     SOLVER_TIME_LIMIT_S: float = float(os.getenv("SOLVER_TIME_LIMIT_S", "5"))
     # Temps de service par arrêt (minutes).
     SERVICE_MIN: int = int(os.getenv("SERVICE_MIN", "10"))
+    # Environnement : "production" désactive les routes de développement (POST /seed).
+    APP_ENV: str = os.getenv("APP_ENV", "dev")
+    # Origines CORS autorisées, séparées par des virgules. "*" = toutes (défaut, dev).
+    CORS_ORIGINS: list[str] = [o.strip() for o in os.getenv("CORS_ORIGINS", "*").split(",") if o.strip()]
 
 
 settings = Settings()

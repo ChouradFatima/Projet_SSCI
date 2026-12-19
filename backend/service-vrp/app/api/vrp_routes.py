@@ -6,9 +6,12 @@ from sqlalchemy.orm import Session
 
 from app.db.database import get_db
 from app.db.models import Indicateurs, MatriceDistanceTemps, SimulationCommande, SimulationVRP, Tournee
+from app.config import settings
 from app.db.seed import donnees_demo
 from app.schemas.vrp_schemas import (
+    CarteOut,
     GainOut,
+    IndicateursComparaisonOut,
     IndicateursOut,
     OptimisationRequest,
     ResultatOut,
@@ -103,7 +106,7 @@ def detail_simulation(id: int, db: Session = Depends(get_db)):
     return _construire_sortie(_charger_simulation(db, id))
 
 
-@router.get("/simulations/{id}/carte")
+@router.get("/simulations/{id}/carte", response_model=CarteOut)
 def carte_simulation(id: int, db: Session = Depends(get_db)):
     """Coordonnées et tracés pour Leaflet."""
     sim = _charger_simulation(db, id)
@@ -138,7 +141,7 @@ def carte_simulation(id: int, db: Session = Depends(get_db)):
     return {"depot": depot, "tournees": tournees}
 
 
-@router.get("/simulations/{id}/indicateurs")
+@router.get("/simulations/{id}/indicateurs", response_model=IndicateursComparaisonOut)
 def indicateurs_simulation(id: int, db: Session = Depends(get_db)):
     """KPIs (% gain km, coût)."""
     sim = _charger_simulation(db, id)
@@ -162,6 +165,8 @@ def feuille_de_route(id: int, db: Session = Depends(get_db)):
 @router.post("/seed", response_model=SimulationOut, status_code=201)
 def remplir_donnees_test(db: Session = Depends(get_db)):
     """Remplit la base de données de test (dev/test uniquement)."""
+    if settings.APP_ENV.lower() == "production":
+        raise HTTPException(status_code=403, detail="Seed désactivé en production")
     return _lancer(donnees_demo(), db)
 
 

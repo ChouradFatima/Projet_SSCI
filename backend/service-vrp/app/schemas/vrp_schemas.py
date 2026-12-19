@@ -127,6 +127,42 @@ class SimulationOut(BaseModel):
     non_affectees: list[NonAffecteeOut] = []
 
 
+class IndicateursComparaisonOut(BaseModel):
+    """Réponse de GET /simulations/{id}/indicateurs : les deux tournées et le gain."""
+
+    initiale: Optional[IndicateursOut] = None
+    optimisee: Optional[IndicateursOut] = None
+    gain: Optional[GainOut] = None
+
+
+# ----------------------------- Carte (Leaflet) -----------------------------
+class DepotCarteOut(BaseModel):
+    type: str
+    id: int  # id de l'entrepôt
+    latitude: float
+    longitude: float
+
+
+class PointCarteOut(BaseModel):
+    ordre: int
+    id_commande: int
+    latitude: float
+    longitude: float
+
+
+class TourneeCarteOut(BaseModel):
+    id_tournee: int
+    type_tournee: str
+    id_vehicule: int
+    points: list[PointCarteOut]
+    trace: list[list[float]]  # [[lat, lng], ...] dépôt -> arrêts -> dépôt, prêt pour L.polyline
+
+
+class CarteOut(BaseModel):
+    depot: DepotCarteOut
+    tournees: list[TourneeCarteOut]
+
+
 class SimulationResumeOut(BaseModel):
     id_simulation_vrp: int
     date_simulation: datetime
