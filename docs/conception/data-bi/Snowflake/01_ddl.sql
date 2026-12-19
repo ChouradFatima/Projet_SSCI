@@ -1,0 +1,121 @@
+CREATE DATABASE SMARTSUPPLY_DW;
+CREATE SCHEMA SMARTSUPPLY_DW.BI;
+USE SCHEMA SMARTSUPPLY_DW.BI;
+CREATE OR REPLACE FILE FORMAT ff_csv TYPE=CSV SKIP_HEADER=1 FIELD_OPTIONALLY_ENCLOSED_BY='"' EMPTY_FIELD_AS_NULL=TRUE;
+CREATE OR REPLACE STAGE stg FILE_FORMAT=ff_csv;
+CREATE OR REPLACE TABLE DIM_CLIENT (
+  id_client INTEGER,
+  nom_client VARCHAR(250),
+  region VARCHAR(250),
+  adresse VARCHAR(250),
+  segment VARCHAR(250),
+  PRIMARY KEY (id_client)
+);
+CREATE OR REPLACE TABLE DIM_DATE (
+  id_date INTEGER,
+  date_complete DATE,
+  annee INTEGER,
+  mois INTEGER,
+  jour INTEGER,
+  trimestre VARCHAR(250),
+  PRIMARY KEY (id_date)
+);
+CREATE OR REPLACE TABLE DIM_ENTREPOT (
+  id_entrepot INTEGER,
+  localisation VARCHAR(250),
+  capacite INTEGER,
+  PRIMARY KEY (id_entrepot)
+);
+CREATE OR REPLACE TABLE DIM_FOURNISSEUR (
+  id_fournisseur INTEGER,
+  nom_fournisseur VARCHAR(250),
+  delai_livraison INTEGER,
+  conditions VARCHAR(250),
+  fiabilite DECIMAL(14,2),
+  PRIMARY KEY (id_fournisseur)
+);
+CREATE OR REPLACE TABLE DIM_PRODUIT (
+  id_produit INTEGER,
+  reference VARCHAR(250),
+  nom VARCHAR(250),
+  categorie VARCHAR(250),
+  prix DECIMAL(14,2),
+  poids DECIMAL(14,2),
+  volume DECIMAL(14,2),
+  seuil_stock INTEGER,
+  PRIMARY KEY (id_produit)
+);
+CREATE OR REPLACE TABLE DIM_TRANSPORTEUR (
+  id_transporteur INTEGER,
+  nom_transporteur VARCHAR(250),
+  capacite_vehicule INTEGER,
+  cout_km DECIMAL(14,2),
+  disponibilite BOOLEAN,
+  statut VARCHAR(250),
+  PRIMARY KEY (id_transporteur)
+);
+CREATE OR REPLACE TABLE FAIT_COMMANDES (
+  id_fait INTEGER,
+  id_client INTEGER,
+  id_produit INTEGER,
+  id_date INTEGER,
+  id_entrepot INTEGER,
+  quantite INTEGER,
+  montant_total DECIMAL(14,2),
+  cout_logistique DECIMAL(14,2),
+  PRIMARY KEY (id_fait)
+);
+CREATE OR REPLACE TABLE FAIT_FACTURES (
+  id_fait INTEGER,
+  id_client INTEGER,
+  id_date INTEGER,
+  montant DECIMAL(14,2),
+  PRIMARY KEY (id_fait)
+);
+CREATE OR REPLACE TABLE FAIT_LIVRAISONS (
+  id_fait INTEGER,
+  id_client INTEGER,
+  id_date INTEGER,
+  id_transporteur INTEGER,
+  id_entrepot INTEGER,
+  delai INTEGER,
+  cout_livraison DECIMAL(14,2),
+  PRIMARY KEY (id_fait)
+);
+CREATE OR REPLACE TABLE FAIT_STOCK (
+  id_fait INTEGER,
+  id_produit INTEGER,
+  id_entrepot INTEGER,
+  id_date INTEGER,
+  id_fournisseur INTEGER,
+  quantite_disponible INTEGER,
+  taux_rupture DECIMAL(14,2),
+  PRIMARY KEY (id_fait)
+);
+CREATE OR REPLACE TABLE FAIT_TRANSPORT (
+  id_fait INTEGER,
+  id_transporteur INTEGER,
+  id_entrepot INTEGER,
+  id_date INTEGER,
+  distance_km DECIMAL(14,2),
+  cout_transport DECIMAL(14,2),
+  duree DECIMAL(14,2),
+  PRIMARY KEY (id_fait)
+);
+ALTER TABLE FAIT_COMMANDES ADD FOREIGN KEY (id_client) REFERENCES DIM_CLIENT(id_client);
+ALTER TABLE FAIT_COMMANDES ADD FOREIGN KEY (id_produit) REFERENCES DIM_PRODUIT(id_produit);
+ALTER TABLE FAIT_COMMANDES ADD FOREIGN KEY (id_date) REFERENCES DIM_DATE(id_date);
+ALTER TABLE FAIT_COMMANDES ADD FOREIGN KEY (id_entrepot) REFERENCES DIM_ENTREPOT(id_entrepot);
+ALTER TABLE FAIT_FACTURES ADD FOREIGN KEY (id_client) REFERENCES DIM_CLIENT(id_client);
+ALTER TABLE FAIT_FACTURES ADD FOREIGN KEY (id_date) REFERENCES DIM_DATE(id_date);
+ALTER TABLE FAIT_LIVRAISONS ADD FOREIGN KEY (id_client) REFERENCES DIM_CLIENT(id_client);
+ALTER TABLE FAIT_LIVRAISONS ADD FOREIGN KEY (id_date) REFERENCES DIM_DATE(id_date);
+ALTER TABLE FAIT_LIVRAISONS ADD FOREIGN KEY (id_transporteur) REFERENCES DIM_TRANSPORTEUR(id_transporteur);
+ALTER TABLE FAIT_LIVRAISONS ADD FOREIGN KEY (id_entrepot) REFERENCES DIM_ENTREPOT(id_entrepot);
+ALTER TABLE FAIT_STOCK ADD FOREIGN KEY (id_produit) REFERENCES DIM_PRODUIT(id_produit);
+ALTER TABLE FAIT_STOCK ADD FOREIGN KEY (id_entrepot) REFERENCES DIM_ENTREPOT(id_entrepot);
+ALTER TABLE FAIT_STOCK ADD FOREIGN KEY (id_date) REFERENCES DIM_DATE(id_date);
+ALTER TABLE FAIT_STOCK ADD FOREIGN KEY (id_fournisseur) REFERENCES DIM_FOURNISSEUR(id_fournisseur);
+ALTER TABLE FAIT_TRANSPORT ADD FOREIGN KEY (id_transporteur) REFERENCES DIM_TRANSPORTEUR(id_transporteur);
+ALTER TABLE FAIT_TRANSPORT ADD FOREIGN KEY (id_entrepot) REFERENCES DIM_ENTREPOT(id_entrepot);
+ALTER TABLE FAIT_TRANSPORT ADD FOREIGN KEY (id_date) REFERENCES DIM_DATE(id_date);
